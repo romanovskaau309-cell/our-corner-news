@@ -9,9 +9,21 @@ concurrency: daily-news
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install argostranslate
+      - name: Install English-Russian model
+        run: |
+          python - <<'PY'
+          import argostranslate.package as p
+          p.update_package_index()
+          model = next(x for x in p.get_available_packages() if x.from_code == 'en' and x.to_code == 'ru')
+          p.install_from_path(model.download())
+          PY
       - run: python3 tools/news.py
       - run: |
           git config user.name 'news-bot'

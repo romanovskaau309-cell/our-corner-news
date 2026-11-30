@@ -1,125 +1,105 @@
 {
-  "updated": "2026-11-30T10:16:39.566921+00:00",
+  "updated": "2026-11-30T10:32:02.137307+00:00",
   "items": [
     {
-      "id": "rss-b956f21da7e503a34b872edc",
-      "source": "Psychology Today",
+      "id": "rss-344dfcda4c750f082a476bf7",
+      "source": "Лайфхакер",
       "category": "Психология и отношения",
-      "title": "Почему отдых может быть эмоционально сложным",
-      "summary": "Мы можем ошибаться, если говорим, что мы «ненавидим праздники», поскольку то, что нам действительно не нравится, — это эмоции, активируемые в дни, которые обозначены как культурные особенности.",
-      "url": "https://www.psychologytoday.com/us/blog/intense-emotions-and-strong-feelings/202611/why-holidays-can-be-emotionally-difficult",
-      "time": "29.11.2026",
-      "published": "2026-11-29T16:48:20+00:00",
-      "originalTitle": "Why Holidays Can Be Emotionally Difficult",
-      "originalSummary": "We can be wrong if we say we “hate holidays,” since what we actually dislike is the emotion activated on days that are designated as culturally special."
-    },
-    {
-      "id": "rss-59a9294f47a5ec2c22a0f027",
-      "source": "ScienceDaily",
-      "category": "Наука и открытия",
-      "title": "Ученые обнаружили микроскопический «драконовый шар» внутри загадочного глубоководного существа",
-      "summary": "Таинственное глубоководное существо развило замечательную клеточную структуру, которая содержит питательные бактерии, что позволяет ему выживать в средах, почти полностью лишенных кислорода. Открытие этой специализированной органеллы, прозванной «драконовым шаром», может открыть новое понимание эволюции сложной жизни.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261128014301.htm",
+      "title": "Как распознать в себе манипулятора и перестать им быть",
+      "summary": "Узнали у психолога, как выстраивать прямую и здоровую коммуникацию.",
+      "url": "https://lifehacker.ru/kak-perestat-manipulirovat-lyudmi/",
       "time": "30.11.2026",
-      "published": "2026-11-30T02:03:01+00:00",
-      "originalTitle": "Scientists discover a microscopic “dragon ball” inside a mysterious deep-sea creature",
-      "originalSummary": "A mysterious deep-sea creature has evolved a remarkable cellular structure that houses nutrient-producing bacteria, allowing it to survive in environments almost entirely devoid of oxygen. The discovery of this specialized organelle, nicknamed the “dragon ball,” could reveal new insights into the evolution of complex life."
+      "published": "2026-11-30T10:00:00+00:00"
     },
     {
-      "id": "rss-ae1e2b094076044ef85ede5d",
-      "source": "TechCrunch",
+      "id": "rss-07d237df1373ff3dab455b1d",
+      "source": "Хабр",
       "category": "Технологии и искусственный интеллект",
-      "title": "От умных контактных линз до умных повязок — технологии становятся все ближе к человеческому телу",
-      "summary": "Два стартапа изучают следующий рубеж носимых технологий, привнося электронику непосредственно в человеческий глаз и кожу.",
-      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
-      "time": "29.11.2026",
-      "published": "2026-11-29T21:54:57+00:00",
-      "originalTitle": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
-      "originalSummary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin."
+      "title": "Я не программист, но собрал воркфлоу с ИИ-узлом на n8n за час. Тестирую ИИ-агента Nod",
+      "summary": "В ноябре n8n Labs представила новый продукт — персонального ИИ-агента Nod. В документации к приложению указано, что Nod может взаимодействовать с платформой n8n ( что такое n8n и как с ним работать ). Именно эта функция меня заинтересовала. Установил приложение на Windows 11 и протестировал на нескольких задачах: оплата сервера и создание воркфлоу на n8n. Первая часть статьи посвящена краткому обзору приложения, во второй части представлен тест на задачах, в том числе задача в связке с n8n.",
+      "url": "https://habr.com/ru/companies/bothub/articles/1112778/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1112778",
+      "time": "30.11.2026",
+      "published": "2026-11-30T10:25:57+00:00"
     },
     {
-      "id": "rss-0ba4bebe2b1f0f02c0219e50",
-      "source": "The Guardian",
+      "id": "rss-e387723d2f5b2836a756c381",
+      "source": "Лента.ру",
       "category": "Путешествия и интересные места",
-      "title": "Зима в Черногории: альпийский побег без лыжных толп на неприрученном севере",
-      "summary": "Мир вдали от туристического юга страны, национальный парк Дурмитор - это впечатляющая пустыня озер, вершин и теплого гостеприимства, ступая в гостиную с сосновыми панелями, нам предлагается держать наши влажные ботинки, несмотря на наши протесты и хозяев, носящих свои вязаные носки. Маленькая кухня / гостиная / столовая уютная, подогреваемая деревянной духовкой. На одном конце дивана сидит Милка, матриарх, ее белые волосы покрыты синим платком; ее сын, Гойко, курит свертки на другом конце. Иисус благожелательно смотрит из настенного календаря.",
-      "url": "https://www.theguardian.com/travel/2026/nov/29/winter-in-montenegro-escape-northern-mountains-wthout-ski-crowds",
-      "time": "29.11.2026",
-      "published": "2026-11-29T07:00:03+00:00",
-      "originalTitle": "Winter in Montenegro: an Alpine escape without the ski crowds in the untamed north",
-      "originalSummary": "A world away from the touristy south of the country, Durmitor national park is a spectacular wilderness of lakes, peaks and warm hospitality Stepping into the pine-panelled living room, we are encouraged to keep our wet boots on, despite our protests and the hosts wearing their handknitted socks. The small kitchen/living room/dining room is cosy, heated by a wood-fed oven. At one end of a sofa sits Milka, the matriarch, her white hair covered by a blue headscarf; her son, Gojko, smokes roll-ups at the other end. Jesus stares out benevolently from a wall calendar."
-    },
-    {
-      "id": "rss-fba20173f8b22fe1e050f65b",
-      "source": "The Guardian",
-      "category": "Кино, сериалы и культура",
-      "title": "Глубоко волнующее интервью Педро Паскаля становится вирусным. Редкое напоминание о забытом корабле",
-      "summary": "Мы слишком привыкли смотреть, как звезды едят горячие крылья, обнимают щенков и болтают на подкастах своих друзей. Но это не журналистика; это развлечение Журналистам не обязательно нравятся люди, с которыми они беседуют, но это, безусловно, помогает быть любопытными о них. Как человек, который берет интервью у многих известных людей, я обнаружил, что это помогает никогда не беспокоиться, если они тоже любят вас; как писатель-искусствовед, я никогда не допрашиваю военных преступников, но никогда не стоит притворяться, что интервью - это естественный разговор между друзьями.",
-      "url": "https://www.theguardian.com/film/2026/nov/30/pedro-pascal-moving-interview-nyt-mother-trauma",
+      "title": "57-летней туристке отказали в заселении в отеле Китая из-за ее возраста",
+      "summary": "Подробнее в оригинальной публикации.",
+      "url": "https://lenta.ru/news/2026/11/30/57-letney-turistke-otkazali-v-zaselenii-v-otele-kitaya-iz-za-ee-vozrasta/",
       "time": "30.11.2026",
-      "published": "2026-11-30T05:19:08+00:00",
-      "originalTitle": "Pedro Pascal’s deeply moving interview is going viral. It’s a rare reminder of a forgotten craft",
-      "originalSummary": "We’ve grown too used to watching stars eat hot wings, hug puppies and chat on their friends’ podcasts. But that’s not journalism; it’s entertainment Journalists don’t have to like the people they interview, but it sure helps to be curious about them. As someone who interviews a lot of famous people, I have found it helps to never care if they like you either; as an arts writer it is not like I am ever interrogating war criminals, but it’s never good to pretend that an interview is a natural conversation between mates."
+      "published": "2026-11-30T10:27:22+00:00"
     },
     {
-      "id": "rss-08f5c65041b8a614031c89ae",
-      "source": "UPI",
-      "category": "Юмор и необычные события",
-      "title": "Странный День благодарения: 5 историй необычных семей",
-      "summary": "Отпразднуйте День благодарения, оглянувшись на пять историй семей, чьи странные достижения включают в себя обмен днями рождения и побивание рекордов.",
-      "url": "https://www.upi.com/Odd_News/2026/11/25/odd-thanksgiving-families-listice/8431795630403/",
-      "time": "25.11.2026",
-      "published": "2026-11-25T18:28:27+00:00",
-      "originalTitle": "Odd Thanksgiving: 5 stories of unusual families",
-      "originalSummary": "Celebrate Thanksgiving by looking back on five stories of families whose odd accomplishments include sharing birthdays and breaking records."
+      "id": "rss-02478ca5aa67eba6d0f94777",
+      "source": "Лента.ру",
+      "category": "Кино, сериалы и культура",
+      "title": "Путин поздравил актера Миронова",
+      "summary": "Подробнее в оригинальной публикации.",
+      "url": "https://lenta.ru/news/2026/11/29/putin-pozdravil-aktera-mironova/",
+      "time": "29.11.2026",
+      "published": "2026-11-29T10:06:00+00:00"
     },
     {
-      "id": "rss-dbc66960ac93c6adf90b0df5",
-      "source": "The Guardian",
+      "id": "rss-a0c757b1fdc8ca5867a461a7",
+      "source": "Лайфхакер",
       "category": "Здоровье и образ жизни",
-      "title": "Новый старт после 60: я планировал на пять часов - и установил мировой рекорд в 61 год",
-      "summary": "Донна Джин Уайльд обнаружил планки после того, как травма остановила ее бег, а затем написал целую книгу в положении доски. После своего последнего достижения она чувствует себя сильнее, чем когда-либо, Донна Джин Уайльд сделала свою первую доску 15 лет назад. Она любила бегать и, не имея возможности заниматься спортом, обнаружила, что может отдохнуть от гипса, отлитого на полу, и уложиться в сердце. В прошлом месяце в 61 год она установила новый мировой рекорд для женщин: пять часов — на полчаса лучше, чем в предыдущий раз. «Я никогда не планировала побить мировой рекорд», — говорит она. Но я влюбилась в планки. Поначалу она могла справиться только минуту-другую.",
-      "url": "https://www.theguardian.com/lifeandstyle/2026/nov/30/a-new-start-after-60-planking-61-world-record",
+      "title": "Эрекция, простата, тестостерон: 9 вопросов урологу, которые мужчины стесняются задать (а зря)",
+      "summary": "Разобрали основные страхи и проблемы с мужским здоровьем вместе с экспертом медицинского холдинга «СМ-Клиника», врачом — урологом-андрологом Романом Хромовым .",
+      "url": "https://lifehacker.ru/voprosy-urologu/",
       "time": "30.11.2026",
-      "published": "2026-11-30T06:55:30+00:00",
-      "originalTitle": "A new start after 60: I planked for five hours – and set a world record at 61",
-      "originalSummary": "DonnaJean Wilde discovered planking after an injury stopped her running, then wrote a whole book in plank position. After her latest achievement, she feels stronger than ever DonnaJean Wilde did her first plank 15 years ago, after she broke her arm. She loved to run and, unable to exercise, she found she could rest the plaster cast on the floor and plank away to her heart’s content. Last month, at 61, she set a new world record for women: five hours – a half-hour better than her previous time. “I wasn’t ever planning on breaking a world record,” she says. “But I fell in love with planking.” At first, she could only manage a minute or two."
+      "published": "2026-11-30T09:51:18+00:00"
     },
     {
-      "id": "rss-baedf1770371832c6dab5e91",
-      "source": "ScienceDaily",
-      "category": "Интересные факты",
-      "title": "Черные птицы могут распознавать ядовитых змей, даже не встречая их.",
-      "summary": "Краснокрылые черные птицы могут обладать замечательной способностью отличать опасных змей от относительно безвредных, даже без предыдущего опыта их встречи. Исследователи из Университета штата Орегон обнаружили, что эти яростно защищающие птицы регулярно нападали на живые модели неядовитых змей-гоферов, но почти никогда физически не нападали на гремучих змей.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261126063328.htm",
-      "time": "29.11.2026",
-      "published": "2026-11-29T03:18:11+00:00",
-      "originalTitle": "Blackbirds may recognize venomous snakes without ever encountering them",
-      "originalSummary": "Red-winged blackbirds may possess a remarkable ability to distinguish dangerous snakes from relatively harmless ones, even without previous experience encountering them. Researchers at Oregon State University discovered that these fiercely protective birds routinely attacked lifelike models of nonvenomous gopher snakes but almost never physically struck rattlesnakes."
-    },
-    {
-      "id": "rss-9b12af3efea8f8cd5cdbca26",
-      "source": "Good News Network",
-      "category": "Добрые новости",
-      "title": "Семья благодарна своему ребенку, который неделями живет в канун Рождества, теперь без рака мозга",
-      "summary": "Маленькая девочка с неделями жизни от агрессивного рака мозга полностью выздоровела после того, как ее случай прибыл на стол больницы, которая только что закончила тщательное исследование ее формы рака. Судебный процесс проходил в детской больнице Святого Иуды — одном из 15 учреждений, куда семья отправила детей. Семья благодарна своему ребенку, учитывая недели, чтобы жить в канун Рождества, теперь без рака мозга появилась сначала в сети хороших новостей.",
-      "url": "https://www.goodnewsnetwork.org/girl-given-weeks-to-live-on-christmas-eve-makes-miracle-recovery-after-serendipitous-call-to-st-jude/",
-      "time": "26.11.2026",
-      "published": "2026-11-26T14:00:54+00:00",
-      "originalTitle": "Family Is Thankful Their Baby, Given Weeks to Live on Christmas Eve, Now Brain Cancer-Free",
-      "originalSummary": "An infant girl with weeks to live from aggressive brain cancer has made a full recovery after her case arrived at the desk of a hospital which had just finished a rigorous study on her form of cancer. The trial had run at St. Jude Children’s Hospital—one of 15 institutions that the family sent the […] The post Family Is Thankful Their Baby, Given Weeks to Live on Christmas Eve, Now Brain Cancer-Free appeared first on Good News Network ."
-    },
-    {
-      "id": "rss-1878f74e91e43049441491b5",
-      "source": "The Guardian",
-      "category": "Кино, сериалы и культура",
-      "title": "Все встряхнулись: голливудская «королева движения» о том, как транслировать Элвиса, Фредди Меркьюри и The Beatles",
-      "summary": "С такими хитами, как Bohemian Rhapsody и Saltburn, Полли Беннетт стала режиссером киноиндустрии. Она объясняет, как ее роль часто упускается из виду и неправильно понимается Нет никакого способа, чтобы Рами Малек выиграл Оскар без Полли Беннетт. Не мог Остин Батлер превратиться в качающего бедра Элвиса, а Тимоти Шаламе — в Боба Дилана. У нас не было бы культового финального танца Барри Кеоган в Солтберне. Беннетт является директором голливудского движения магических преобразований, но большинство зрителей не знают ее имени или того, что делает директор движения.",
-      "url": "https://www.theguardian.com/stage/2026/nov/30/movement-director-polly-bennett-saltburn-bohemian-rhapsody-elvis-beatles",
+      "id": "rss-5eda8264443e6833847b82af",
+      "source": "Коммерсантъ",
+      "category": "Политика и мировые события",
+      "title": "Песков заявил о планах России развивать партнерские отношения с КНДР",
+      "summary": "Россия и КНДР дорожат дружественными двусторонними отношениями, заявил пресс-секретарь президента РФ Дмитрий Песков. Он заверил, что Москва продолжит развивать отношения с Пхеньяном.",
+      "url": "https://www.kommersant.ru/doc/9145870",
       "time": "30.11.2026",
-      "published": "2026-11-30T05:00:29+00:00",
-      "originalTitle": "All shook up: Hollywood’s ‘queen of movement’ on how to channel Elvis, Freddie Mercury and the Beatles",
-      "originalSummary": "With hits including Bohemian Rhapsody and Saltburn, Polly Bennett has become the film industry’s go-to movement director. She explains how her role is often overlooked and misunderstood There’s no way Rami Malek would have won an Oscar without Polly Bennett. Nor could Austin Butler have turned into a hip-swinging Elvis, or Timothée Chalamet become Bob Dylan. We wouldn’t have had Barry Keoghan’s iconic final dance in Saltburn, either. Bennett is Hollywood’s go-to movement director for magical transformations, but most viewers wouldn’t know her name, or what a movement director even does – which goes for many people in the industry too."
+      "published": "2026-11-30T10:19:21+00:00"
+    },
+    {
+      "id": "rss-f986823f69026d7a1ab5994c",
+      "source": "Psychologies",
+      "category": "Психология и отношения",
+      "title": "Он обещал развестись и попросил денег: как романтические отношения используются в мошеннических схемах — объясняет юрист",
+      "summary": "Где проходит граница между несбывшимся обещанием и обманом, какие доказательства нужно сохранить и можно ли вернуть переданные деньги?",
+      "url": "https://www.psychologies.ru/articles/on-obeshal-razvestis-i-poprosil-deneg-kak-romanticheskie-otnosheniya-ispolzuyutsya-v/",
+      "time": "30.11.2026",
+      "published": "2026-11-30T08:00:00+00:00"
+    },
+    {
+      "id": "rss-0266420cf3f3bb686223d4f2",
+      "source": "Hi-Tech Mail",
+      "category": "Технологии и искусственный интеллект",
+      "title": "Можно ли отличить домашнюю работу ребенка от текста нейросети: ответ эксперта",
+      "summary": "Hi-Tech Mail узнал советы у академического директора онлайн-школы подготовки к ЕГЭ и ОГЭ «Умскул» Алексея Конобеева. Отличить домашнюю работу школьника от результата работы нейросети можно, если текст значительно отличается от манеры общения ребенка. Об этом Hi-Tech Mail заявил Алексей Конобеев, кандидат педагогических наук, академический директор онлайн-школы подготовки к ЕГЭ и ОГЭ «Умскул». Он отметил, что нейросети непрерывно совершенствуются. Тексты, написанные ИИ, выглядят все более естественными. Однако найти разницу между сгенерированными работами и написанными детьми все же можно.",
+      "url": "https://hi-tech.mail.ru/news/162001-mozhno-li-otlichit-domashnyuyu-rabotu-rebenka-ot-teksta-nejroseti-otvet-eksperta/",
+      "time": "30.11.2026",
+      "published": "2026-11-30T10:20:04+00:00"
+    },
+    {
+      "id": "rss-472b414147686cc3714f7051",
+      "source": "Интерфакс",
+      "category": "Политика и мировые события",
+      "title": "В Думу внесли законопроекты о правах детей, рожденных после смерти родителей",
+      "summary": "В Госдуму внесли три законопроекта о правах детей, рожденных в результате применения вспомогательных репродуктивных технологий после смерти их родителей.",
+      "url": "https://www.interfax.ru/russia/1132266",
+      "time": "30.11.2026",
+      "published": "2026-11-30T10:17:00+00:00"
+    },
+    {
+      "id": "rss-d58a2f2bbd69235455a2c570",
+      "source": "Хабр",
+      "category": "Технологии и искусственный интеллект",
+      "title": "Что останется автору, когда первый черновик пишет ИИ?",
+      "summary": "Редакция присылает автору черновик от модели и просит «только сверить цифры и причесать». Редактору надо понять, дешевле ли так выпускать тексты. Автору — оценить заказ и договориться, входят ли в цену работа с источниками, переписка с клиентом и правки после согласования. Предлагаю провести такую проверку на своих материалах. Один и тот же кейс готовим вручную и в двух прогонах с моделью — со всеми исходниками в запросе и с поиском по файлам. На примере с кодом разбираем ошибку в одном факте и считаем, сколько стоит довести текст до приёмки. По этому расчёту редакция может решить, что поручить модели и за что платить автору.",
+      "url": "https://habr.com/ru/companies/bothub/articles/1113980/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113980",
+      "time": "30.11.2026",
+      "published": "2026-11-30T10:10:46+00:00"
     }
   ],
   "archive": [
@@ -342,6 +322,106 @@
       "published": "2026-11-30T05:00:29+00:00",
       "originalTitle": "All shook up: Hollywood’s ‘queen of movement’ on how to channel Elvis, Freddie Mercury and the Beatles",
       "originalSummary": "With hits including Bohemian Rhapsody and Saltburn, Polly Bennett has become the film industry’s go-to movement director. She explains how her role is often overlooked and misunderstood There’s no way Rami Malek would have won an Oscar without Polly Bennett. Nor could Austin Butler have turned into a hip-swinging Elvis, or Timothée Chalamet become Bob Dylan. We wouldn’t have had Barry Keoghan’s iconic final dance in Saltburn, either. Bennett is Hollywood’s go-to movement director for magical transformations, but most viewers wouldn’t know her name, or what a movement director even does – which goes for many people in the industry too."
+    },
+    {
+      "id": "rss-344dfcda4c750f082a476bf7",
+      "source": "Лайфхакер",
+      "category": "Психология и отношения",
+      "title": "Как распознать в себе манипулятора и перестать им быть",
+      "summary": "Узнали у психолога, как выстраивать прямую и здоровую коммуникацию.",
+      "url": "https://lifehacker.ru/kak-perestat-manipulirovat-lyudmi/",
+      "time": "30.11.2026",
+      "published": "2026-11-30T10:00:00+00:00"
+    },
+    {
+      "id": "rss-07d237df1373ff3dab455b1d",
+      "source": "Хабр",
+      "category": "Технологии и искусственный интеллект",
+      "title": "Я не программист, но собрал воркфлоу с ИИ-узлом на n8n за час. Тестирую ИИ-агента Nod",
+      "summary": "В ноябре n8n Labs представила новый продукт — персонального ИИ-агента Nod. В документации к приложению указано, что Nod может взаимодействовать с платформой n8n ( что такое n8n и как с ним работать ). Именно эта функция меня заинтересовала. Установил приложение на Windows 11 и протестировал на нескольких задачах: оплата сервера и создание воркфлоу на n8n. Первая часть статьи посвящена краткому обзору приложения, во второй части представлен тест на задачах, в том числе задача в связке с n8n.",
+      "url": "https://habr.com/ru/companies/bothub/articles/1112778/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1112778",
+      "time": "30.11.2026",
+      "published": "2026-11-30T10:25:57+00:00"
+    },
+    {
+      "id": "rss-e387723d2f5b2836a756c381",
+      "source": "Лента.ру",
+      "category": "Путешествия и интересные места",
+      "title": "57-летней туристке отказали в заселении в отеле Китая из-за ее возраста",
+      "summary": "Подробнее в оригинальной публикации.",
+      "url": "https://lenta.ru/news/2026/11/30/57-letney-turistke-otkazali-v-zaselenii-v-otele-kitaya-iz-za-ee-vozrasta/",
+      "time": "30.11.2026",
+      "published": "2026-11-30T10:27:22+00:00"
+    },
+    {
+      "id": "rss-02478ca5aa67eba6d0f94777",
+      "source": "Лента.ру",
+      "category": "Кино, сериалы и культура",
+      "title": "Путин поздравил актера Миронова",
+      "summary": "Подробнее в оригинальной публикации.",
+      "url": "https://lenta.ru/news/2026/11/29/putin-pozdravil-aktera-mironova/",
+      "time": "29.11.2026",
+      "published": "2026-11-29T10:06:00+00:00"
+    },
+    {
+      "id": "rss-a0c757b1fdc8ca5867a461a7",
+      "source": "Лайфхакер",
+      "category": "Здоровье и образ жизни",
+      "title": "Эрекция, простата, тестостерон: 9 вопросов урологу, которые мужчины стесняются задать (а зря)",
+      "summary": "Разобрали основные страхи и проблемы с мужским здоровьем вместе с экспертом медицинского холдинга «СМ-Клиника», врачом — урологом-андрологом Романом Хромовым .",
+      "url": "https://lifehacker.ru/voprosy-urologu/",
+      "time": "30.11.2026",
+      "published": "2026-11-30T09:51:18+00:00"
+    },
+    {
+      "id": "rss-5eda8264443e6833847b82af",
+      "source": "Коммерсантъ",
+      "category": "Политика и мировые события",
+      "title": "Песков заявил о планах России развивать партнерские отношения с КНДР",
+      "summary": "Россия и КНДР дорожат дружественными двусторонними отношениями, заявил пресс-секретарь президента РФ Дмитрий Песков. Он заверил, что Москва продолжит развивать отношения с Пхеньяном.",
+      "url": "https://www.kommersant.ru/doc/9145870",
+      "time": "30.11.2026",
+      "published": "2026-11-30T10:19:21+00:00"
+    },
+    {
+      "id": "rss-f986823f69026d7a1ab5994c",
+      "source": "Psychologies",
+      "category": "Психология и отношения",
+      "title": "Он обещал развестись и попросил денег: как романтические отношения используются в мошеннических схемах — объясняет юрист",
+      "summary": "Где проходит граница между несбывшимся обещанием и обманом, какие доказательства нужно сохранить и можно ли вернуть переданные деньги?",
+      "url": "https://www.psychologies.ru/articles/on-obeshal-razvestis-i-poprosil-deneg-kak-romanticheskie-otnosheniya-ispolzuyutsya-v/",
+      "time": "30.11.2026",
+      "published": "2026-11-30T08:00:00+00:00"
+    },
+    {
+      "id": "rss-0266420cf3f3bb686223d4f2",
+      "source": "Hi-Tech Mail",
+      "category": "Технологии и искусственный интеллект",
+      "title": "Можно ли отличить домашнюю работу ребенка от текста нейросети: ответ эксперта",
+      "summary": "Hi-Tech Mail узнал советы у академического директора онлайн-школы подготовки к ЕГЭ и ОГЭ «Умскул» Алексея Конобеева. Отличить домашнюю работу школьника от результата работы нейросети можно, если текст значительно отличается от манеры общения ребенка. Об этом Hi-Tech Mail заявил Алексей Конобеев, кандидат педагогических наук, академический директор онлайн-школы подготовки к ЕГЭ и ОГЭ «Умскул». Он отметил, что нейросети непрерывно совершенствуются. Тексты, написанные ИИ, выглядят все более естественными. Однако найти разницу между сгенерированными работами и написанными детьми все же можно.",
+      "url": "https://hi-tech.mail.ru/news/162001-mozhno-li-otlichit-domashnyuyu-rabotu-rebenka-ot-teksta-nejroseti-otvet-eksperta/",
+      "time": "30.11.2026",
+      "published": "2026-11-30T10:20:04+00:00"
+    },
+    {
+      "id": "rss-472b414147686cc3714f7051",
+      "source": "Интерфакс",
+      "category": "Политика и мировые события",
+      "title": "В Думу внесли законопроекты о правах детей, рожденных после смерти родителей",
+      "summary": "В Госдуму внесли три законопроекта о правах детей, рожденных в результате применения вспомогательных репродуктивных технологий после смерти их родителей.",
+      "url": "https://www.interfax.ru/russia/1132266",
+      "time": "30.11.2026",
+      "published": "2026-11-30T10:17:00+00:00"
+    },
+    {
+      "id": "rss-d58a2f2bbd69235455a2c570",
+      "source": "Хабр",
+      "category": "Технологии и искусственный интеллект",
+      "title": "Что останется автору, когда первый черновик пишет ИИ?",
+      "summary": "Редакция присылает автору черновик от модели и просит «только сверить цифры и причесать». Редактору надо понять, дешевле ли так выпускать тексты. Автору — оценить заказ и договориться, входят ли в цену работа с источниками, переписка с клиентом и правки после согласования. Предлагаю провести такую проверку на своих материалах. Один и тот же кейс готовим вручную и в двух прогонах с моделью — со всеми исходниками в запросе и с поиском по файлам. На примере с кодом разбираем ошибку в одном факте и считаем, сколько стоит довести текст до приёмки. По этому расчёту редакция может решить, что поручить модели и за что платить автору.",
+      "url": "https://habr.com/ru/companies/bothub/articles/1113980/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113980",
+      "time": "30.11.2026",
+      "published": "2026-11-30T10:10:46+00:00"
     }
   ]
 }

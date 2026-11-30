@@ -59,3 +59,43 @@ def get(feed):
 def main():
  p=Path('news.json'); old=json.loads(p.read_text(encoding='utf-8')) if p.exists() else {}
  previous=old.get('archive',[])+old.get('items',[])
+ from zoneinfo import ZoneInfo
+ moscow=ZoneInfo('Europe/Moscow')
+ today=NOW.astimezone(moscow).date()
+ def same_day(x):
+  try: return datetime.fromisoformat(x).astimezone(moscow).date()==today
+  except (ValueError,TypeError): return False
+ # Повторный запуск в тот же день может сохранить уже отобранные российские статьи.
+ allowed_sources={source for _,source,_ in feeds}
+ current=[x for x in old.get('items',[]) if same_day(old.get('updated','')) and x.get('source') in allowed_sources and x.get('category') in C]
+ current_ids={x['id'] for x in current}
+ seen={x['id'] for x in previous}-current_ids
+ def norm(x): return re.sub(r'\W+',' ',x['title'].lower().replace('ё','е')).strip()
+ seen_titles={norm(x) for x in previous if x['id'] not in current_ids}
+ with ThreadPoolExecutor(max_workers=12) as pool: groups=list(pool.map(get,feeds))
+ candidates=sorted([x for g in groups for x in g if x['id'] not in seen and norm(x) not in seen_titles]+current,key=lambda x:(x['published'],x['id']),reverse=True)
+ chosen=[]; ids=set(); titles=set()
+ def add(x):
+  t=norm(x)
+  if x['id'] in ids or t in titles: return False
+  chosen.append(x); ids.add(x['id']); titles.add(t); return True
+ # Сначала самые дефицитные категории, чтобы общие RSS не забрали их статьи.
+ order=sorted(C,key=lambda c:len({x['id'] for x in candidates if x['category']==c}))
+ for c in order:
+  for x in sorted(candidates,key=lambda x:sum(y['source']==x['source'] for y in chosen)):
+   if x['category']==c and add(x): break
+ for x in sorted(candidates,key=lambda x:sum(y['source']==x['source'] for y in chosen)):
+  if x['category']==C[0] and add(x): break
+ # Не более двух статей одной категории, даже если подборка будет короче.
+ for x in candidates:
+  if len(chosen)>=10: break
+  if sum(y['category']==x['category'] for y in chosen)<2: add(x)
+ chosen.sort(key=lambda x:C.index(x['category']))
+ for c in C:
+  print(f'CATEGORY {c}: {sum(x["category"]==c for x in chosen)} selected',flush=True)
+ if not chosen: raise SystemExit('No new matching articles; previous file preserved')
+ archive={x['id']:x for x in previous+chosen}
+ result={'updated':NOW.isoformat(),'items':chosen,'archive':list(archive.values())[-2000:]}
+ tmp=p.with_suffix('.tmp'); tmp.write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding='utf-8'); tmp.replace(p)
+ print('Selected',len(chosen),'categories',len({x['category'] for x in chosen}))
+if __name__=='__main__': main()

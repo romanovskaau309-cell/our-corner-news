@@ -1,61 +1,67 @@
 {
-  "updated": "2026-11-30T10:40:59.777224+00:00",
+  "updated": "2026-11-30T11:28:47.088964+00:00",
   "items": [
     {
-      "id": "rss-05c339d57191ebc3a15d898a",
-      "source": "Лента.ру",
+      "id": "rss-352e6907f33d348b93ce63c4",
+      "source": "Psychologies",
       "category": "Психология и отношения",
-      "title": "Психолог подсказала волнующимся перед праздниками людям успокаивающее упражнение",
-      "summary": "Подробнее в оригинальной публикации.",
-      "url": "https://lenta.ru/news/2026/11/30/psiholog-podskazala-volnuyuschimsya-pered-prazdnikami-lyudyam-uspokaivayuschee-uprazhnenie/",
+      "title": "«Сколько вы стоите?»: как перестать соглашаться на базовый минимум и начать ценить свой труд",
+      "image": "https://n1s1.hsmedia.ru/e5/ae/88/e5ae8818e39073b3a0c9ee086cecd723/809x607_0xwnTcFkyR_2816465894702427170.jpg",
+      "summary": "Почему одни коучи уверенно называют высокую цену за свои услуги, а другие соглашаются на меньшие деньги, даже когда их опыт и квалификация позволяют рассчитывать на большее? Психолог делится своим мнением о том, как формируется внутренний «ценник» и почему повысить его бывает сложнее, чем кажется.",
+      "url": "https://www.psychologies.ru/standpoint/skolko-vy-stoite-kak-perestat-soglashatsya-na-bazovyi-minimum-i-nachat-cenit-svoi-trud/",
       "time": "30.11.2026",
-      "published": "2026-11-30T10:35:00+00:00"
+      "published": "2026-11-30T06:00:39+00:00"
     },
     {
-      "id": "rss-3b0aa2056d40926714f86eca",
-      "source": "Лента.ру",
+      "id": "rss-e763b8195624b07abe71ffb1",
+      "source": "Psychologies",
       "category": "Психология и отношения",
-      "title": "Женщины назвали неочевидные признаки хорошего партнера",
-      "summary": "Подробнее в оригинальной публикации.",
-      "url": "https://lenta.ru/news/2026/11/30/zhenschiny-nazvali-neochevidnye-priznaki-horoshego-partnera/",
+      "title": "«Девушка то любит, то хочет расстаться. Боюсь на эмоциях натворить что-то не то»",
+      "image": "https://n1s1.hsmedia.ru/55/2f/51/552f516284ca3e99033ddd6a9ae0e36c/1706x1280_0xsWFmUutf_7166470587810117407.jpg",
+      "summary": "«Девушка говорит, что любит, но в тоже время хочет расстаться.",
+      "url": "https://www.psychologies.ru/story/devushka-to-lyubit-to-khochet-rasstatsya-boyus-na-emociyakh-natvorit-chto-to-ne-to/",
       "time": "30.11.2026",
-      "published": "2026-11-30T08:33:00+00:00"
+      "published": "2026-11-30T00:00:15+00:00"
     },
     {
-      "id": "rss-07d237df1373ff3dab455b1d",
+      "id": "rss-b67a6d7c80da88ea0e6c7608",
       "source": "Хабр",
       "category": "Технологии и искусственный интеллект",
-      "title": "Я не программист, но собрал воркфлоу с ИИ-узлом на n8n за час. Тестирую ИИ-агента Nod",
-      "summary": "В ноябре n8n Labs представила новый продукт — персонального ИИ-агента Nod. В документации к приложению указано, что Nod может взаимодействовать с платформой n8n ( что такое n8n и как с ним работать ). Именно эта функция меня заинтересовала. Установил приложение на Windows 11 и протестировал на нескольких задачах: оплата сервера и создание воркфлоу на n8n. Первая часть статьи посвящена краткому обзору приложения, во второй части представлен тест на задачах, в том числе задача в связке с n8n.",
-      "url": "https://habr.com/ru/companies/bothub/articles/1112778/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1112778",
+      "title": "ИИ-агенты, SEO, GEO, AEO, LLM и инференс – новые книги в предзаказе",
+      "image": "",
+      "summary": "Привет, Хаброжители! ИИ-агент уже умеет выполнять задачи, но как сделать его работу предсказуемой? LLM отвечает на запросы, но как снизить задержки и стоимость инференса, когда нагрузка растет? А как сделать так, чтобы контент компании находили не только поисковики, но и ChatGPT, Perplexity и другие ИИ-системы?",
+      "url": "https://habr.com/ru/companies/piter/articles/1113344/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113344",
       "time": "30.11.2026",
-      "published": "2026-11-30T10:25:57+00:00"
+      "published": "2026-11-30T11:25:33+00:00"
     },
     {
-      "id": "rss-e387723d2f5b2836a756c381",
+      "id": "rss-92dd5db6e6fa41a347f2c496",
       "source": "Лента.ру",
       "category": "Путешествия и интересные места",
-      "title": "57-летней туристке отказали в заселении в отеле Китая из-за ее возраста",
+      "title": "Десятки туристов пострадали во время поездки в Турцию на автобусе",
+      "image": "https://icdn.lenta.ru/images/2026/11/30/11/20261130113605837/pic_c1a5651dc82b2e162cf9628ab3233e70.jpg",
       "summary": "Подробнее в оригинальной публикации.",
-      "url": "https://lenta.ru/news/2026/11/30/57-letney-turistke-otkazali-v-zaselenii-v-otele-kitaya-iz-za-ee-vozrasta/",
+      "url": "https://lenta.ru/news/2026/11/30/desyatki-turistov-postradali-vo-vremya-poezdki-v-turtsiyu-na-avtobuse/",
       "time": "30.11.2026",
-      "published": "2026-11-30T10:27:22+00:00"
+      "published": "2026-11-30T11:01:00+00:00"
     },
     {
-      "id": "rss-42621313b176bcc08db1c8e6",
+      "id": "rss-67dd0b7aaa38f6ee1cc90c88",
       "source": "Лента.ру",
       "category": "Кино, сериалы и культура",
-      "title": "Сбер выпустит датасет культурного кода для языков народов РФ",
+      "title": "Театр Маяковского назвал имя нового директора",
+      "image": "https://icdn.lenta.ru/images/2026/11/30/13/20261130133917188/pic_81069e5dc128d9eb77e41a9d05cdec7e.jpg",
       "summary": "Подробнее в оригинальной публикации.",
-      "url": "https://lenta.ru/news/2026/11/30/sber-vypustit-dataset-kulturnogo-koda-dlya-yazykov-narodov-rf/",
+      "url": "https://lenta.ru/news/2026/11/30/teatr-mayakovskogo-nazval-imya-novogo-direktora/",
       "time": "30.11.2026",
-      "published": "2026-11-30T09:23:00+00:00"
+      "published": "2026-11-30T10:44:00+00:00"
     },
     {
       "id": "rss-baa745527938d48899a4ffbf",
       "source": "Лента.ру",
       "category": "Юмор и необычные события",
       "title": "Неожиданная реакция россиянина на штраф попала на видео",
+      "image": "https://icdn.lenta.ru/images/2026/11/30/12/20261130122218370/pic_08255e21af4d6a4b212ebf8b7cbf188f.jpg",
       "summary": "Подробнее в оригинальной публикации.",
       "url": "https://lenta.ru/news/2026/11/30/neozhidannaya-reaktsiya-rossiyanina-na-shtraf-popala-na-video/",
       "time": "30.11.2026",
@@ -66,6 +72,7 @@
       "source": "Лайфхакер",
       "category": "Здоровье и образ жизни",
       "title": "Как распознать в себе манипулятора и перестать им быть",
+      "image": "",
       "summary": "Узнали у психолога, как выстраивать прямую и здоровую коммуникацию.",
       "url": "https://lifehacker.ru/kak-perestat-manipulirovat-lyudmi/",
       "time": "30.11.2026",
@@ -76,30 +83,33 @@
       "source": "Лайфхакер",
       "category": "Интересные факты",
       "title": "Одна из самых необычных ИИ-функций iPhone появится на смартфонах Samsung Galaxy",
+      "image": "",
       "summary": "Правда, на каких именно, пока не известно.",
       "url": "https://lifehacker.ru/odna-iz-samyx-neobychnyx-ii-funkcij-iphone-poyavitsya-na-smartfonax-samsung-galaxy/",
       "time": "30.11.2026",
       "published": "2026-11-30T07:12:08+00:00"
     },
     {
-      "id": "rss-6482feeb436713ee8c3975a7",
+      "id": "rss-b03ef5c58d45c62ae5b6d75f",
       "source": "Лента.ру",
       "category": "Добрые новости",
-      "title": "96-летний миллиардер ускорил передачу средств на благотворительность из-за возраста детей",
+      "title": "В российском регионе спасли замерзающего на пруду лебедя со сломанным крылом",
+      "image": "https://icdn.lenta.ru/images/2026/11/30/13/20261130134757260/pic_5e0c176ade26fdb0079bac732d0a9fed.jpg",
       "summary": "Подробнее в оригинальной публикации.",
-      "url": "https://lenta.ru/news/2026/11/30/96-letniy-milliarder-uskoril-peredachu-sredstv-na-blagotvoritelnost-iz-za-vozrasta-detey/",
+      "url": "https://lenta.ru/news/2026/11/30/v-rossiyskom-regione-spasli-zamerzayuschego-na-prudu-lebedya-so-slomannym-krylom/",
       "time": "30.11.2026",
-      "published": "2026-11-30T08:52:00+00:00"
+      "published": "2026-11-30T11:05:03+00:00"
     },
     {
-      "id": "rss-4b7b5a04194fdb27831a2366",
-      "source": "РБК",
+      "id": "rss-85166eac7037726308b7b19a",
+      "source": "Коммерсантъ",
       "category": "Политика и мировые события",
-      "title": "Пашинян признал неизбежность проведения референдума по вопросу ЕС и ЕАЭС",
-      "summary": "Премьер-министр Армении Никол Пашинян признал, что референдум, на котором гражданам страны предложат выбрать между Европейским союзом (ЕС) и Евразийским экономическим союзом (ЕАЭС), состоится.",
-      "url": "https://www.rbc.ru/rbcfreenews/6b0d36f98c27dfe946161cc8",
+      "title": "Песков анонсировал два международных звонка Путина",
+      "image": "",
+      "summary": "Президент России Владимир Путин сегодня проведет два международных телефонных разговора. Об этом сообщил пресс-секретарь главы государства Дмитрий Песков.",
+      "url": "https://www.kommersant.ru/doc/9145952",
       "time": "30.11.2026",
-      "published": "2026-11-30T10:40:08+00:00"
+      "published": "2026-11-30T11:23:05+00:00"
     }
   ],
   "archive": [
@@ -328,6 +338,7 @@
       "source": "Лайфхакер",
       "category": "Здоровье и образ жизни",
       "title": "Как распознать в себе манипулятора и перестать им быть",
+      "image": "",
       "summary": "Узнали у психолога, как выстраивать прямую и здоровую коммуникацию.",
       "url": "https://lifehacker.ru/kak-perestat-manipulirovat-lyudmi/",
       "time": "30.11.2026",
@@ -458,6 +469,7 @@
       "source": "Лента.ру",
       "category": "Юмор и необычные события",
       "title": "Неожиданная реакция россиянина на штраф попала на видео",
+      "image": "https://icdn.lenta.ru/images/2026/11/30/12/20261130122218370/pic_08255e21af4d6a4b212ebf8b7cbf188f.jpg",
       "summary": "Подробнее в оригинальной публикации.",
       "url": "https://lenta.ru/news/2026/11/30/neozhidannaya-reaktsiya-rossiyanina-na-shtraf-popala-na-video/",
       "time": "30.11.2026",
@@ -468,6 +480,7 @@
       "source": "Лайфхакер",
       "category": "Интересные факты",
       "title": "Одна из самых необычных ИИ-функций iPhone появится на смартфонах Samsung Galaxy",
+      "image": "",
       "summary": "Правда, на каких именно, пока не известно.",
       "url": "https://lifehacker.ru/odna-iz-samyx-neobychnyx-ii-funkcij-iphone-poyavitsya-na-smartfonax-samsung-galaxy/",
       "time": "30.11.2026",
@@ -492,6 +505,83 @@
       "url": "https://www.rbc.ru/rbcfreenews/6b0d36f98c27dfe946161cc8",
       "time": "30.11.2026",
       "published": "2026-11-30T10:40:08+00:00"
+    },
+    {
+      "id": "rss-352e6907f33d348b93ce63c4",
+      "source": "Psychologies",
+      "category": "Психология и отношения",
+      "title": "«Сколько вы стоите?»: как перестать соглашаться на базовый минимум и начать ценить свой труд",
+      "image": "https://n1s1.hsmedia.ru/e5/ae/88/e5ae8818e39073b3a0c9ee086cecd723/809x607_0xwnTcFkyR_2816465894702427170.jpg",
+      "summary": "Почему одни коучи уверенно называют высокую цену за свои услуги, а другие соглашаются на меньшие деньги, даже когда их опыт и квалификация позволяют рассчитывать на большее? Психолог делится своим мнением о том, как формируется внутренний «ценник» и почему повысить его бывает сложнее, чем кажется.",
+      "url": "https://www.psychologies.ru/standpoint/skolko-vy-stoite-kak-perestat-soglashatsya-na-bazovyi-minimum-i-nachat-cenit-svoi-trud/",
+      "time": "30.11.2026",
+      "published": "2026-11-30T06:00:39+00:00"
+    },
+    {
+      "id": "rss-e763b8195624b07abe71ffb1",
+      "source": "Psychologies",
+      "category": "Психология и отношения",
+      "title": "«Девушка то любит, то хочет расстаться. Боюсь на эмоциях натворить что-то не то»",
+      "image": "https://n1s1.hsmedia.ru/55/2f/51/552f516284ca3e99033ddd6a9ae0e36c/1706x1280_0xsWFmUutf_7166470587810117407.jpg",
+      "summary": "«Девушка говорит, что любит, но в тоже время хочет расстаться.",
+      "url": "https://www.psychologies.ru/story/devushka-to-lyubit-to-khochet-rasstatsya-boyus-na-emociyakh-natvorit-chto-to-ne-to/",
+      "time": "30.11.2026",
+      "published": "2026-11-30T00:00:15+00:00"
+    },
+    {
+      "id": "rss-b67a6d7c80da88ea0e6c7608",
+      "source": "Хабр",
+      "category": "Технологии и искусственный интеллект",
+      "title": "ИИ-агенты, SEO, GEO, AEO, LLM и инференс – новые книги в предзаказе",
+      "image": "",
+      "summary": "Привет, Хаброжители! ИИ-агент уже умеет выполнять задачи, но как сделать его работу предсказуемой? LLM отвечает на запросы, но как снизить задержки и стоимость инференса, когда нагрузка растет? А как сделать так, чтобы контент компании находили не только поисковики, но и ChatGPT, Perplexity и другие ИИ-системы?",
+      "url": "https://habr.com/ru/companies/piter/articles/1113344/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113344",
+      "time": "30.11.2026",
+      "published": "2026-11-30T11:25:33+00:00"
+    },
+    {
+      "id": "rss-92dd5db6e6fa41a347f2c496",
+      "source": "Лента.ру",
+      "category": "Путешествия и интересные места",
+      "title": "Десятки туристов пострадали во время поездки в Турцию на автобусе",
+      "image": "https://icdn.lenta.ru/images/2026/11/30/11/20261130113605837/pic_c1a5651dc82b2e162cf9628ab3233e70.jpg",
+      "summary": "Подробнее в оригинальной публикации.",
+      "url": "https://lenta.ru/news/2026/11/30/desyatki-turistov-postradali-vo-vremya-poezdki-v-turtsiyu-na-avtobuse/",
+      "time": "30.11.2026",
+      "published": "2026-11-30T11:01:00+00:00"
+    },
+    {
+      "id": "rss-67dd0b7aaa38f6ee1cc90c88",
+      "source": "Лента.ру",
+      "category": "Кино, сериалы и культура",
+      "title": "Театр Маяковского назвал имя нового директора",
+      "image": "https://icdn.lenta.ru/images/2026/11/30/13/20261130133917188/pic_81069e5dc128d9eb77e41a9d05cdec7e.jpg",
+      "summary": "Подробнее в оригинальной публикации.",
+      "url": "https://lenta.ru/news/2026/11/30/teatr-mayakovskogo-nazval-imya-novogo-direktora/",
+      "time": "30.11.2026",
+      "published": "2026-11-30T10:44:00+00:00"
+    },
+    {
+      "id": "rss-b03ef5c58d45c62ae5b6d75f",
+      "source": "Лента.ру",
+      "category": "Добрые новости",
+      "title": "В российском регионе спасли замерзающего на пруду лебедя со сломанным крылом",
+      "image": "https://icdn.lenta.ru/images/2026/11/30/13/20261130134757260/pic_5e0c176ade26fdb0079bac732d0a9fed.jpg",
+      "summary": "Подробнее в оригинальной публикации.",
+      "url": "https://lenta.ru/news/2026/11/30/v-rossiyskom-regione-spasli-zamerzayuschego-na-prudu-lebedya-so-slomannym-krylom/",
+      "time": "30.11.2026",
+      "published": "2026-11-30T11:05:03+00:00"
+    },
+    {
+      "id": "rss-85166eac7037726308b7b19a",
+      "source": "Коммерсантъ",
+      "category": "Политика и мировые события",
+      "title": "Песков анонсировал два международных звонка Путина",
+      "image": "",
+      "summary": "Президент России Владимир Путин сегодня проведет два международных телефонных разговора. Об этом сообщил пресс-секретарь главы государства Дмитрий Песков.",
+      "url": "https://www.kommersant.ru/doc/9145952",
+      "time": "30.11.2026",
+      "published": "2026-11-30T11:23:05+00:00"
     }
   ]
 }

@@ -4,7 +4,7 @@ from datetime import datetime, timezone, timedelta
 from email.utils import parsedate_to_datetime
 from html import unescape
 from concurrent.futures import ThreadPoolExecutor
-from urllib.parse import urlsplit, urlunsplit
+from urllib.parse import urlsplit, urlunsplit, urljoin
 
 C=['Психология и отношения','Технологии и искусственный интеллект','Путешествия и интересные места','Кино, сериалы и культура','Юмор и необычные события','Здоровье и образ жизни','Интересные факты','Добрые новости','Политика и мировые события']
 feeds=[(0,'Лайфхакер','https://lifehacker.ru/feed/'),(0,'Psychologies','https://www.psychologies.ru/rss/'),(1,'Хабр','https://habr.com/ru/rss/all/all/?fl=ru'),(1,'Hi-Tech Mail','https://hi-tech.mail.ru/rss/all/'),(2,'Лента.ру','https://lenta.ru/rss/news/travel/'),(2,'РИА Новости','https://ria.ru/export/rss2/tourism/index.xml'),(3,'Культура.РФ','https://www.culture.ru/rss'),(3,'Лента.ру','https://lenta.ru/rss/news/culture/'),(4,'Лента.ру','https://lenta.ru/rss/news/iz_zhizni/'),(5,'Лайфхакер','https://lifehacker.ru/feed/'),(5,'Здоровье Mail','https://health.mail.ru/rss/all/'),(6,'Вокруг света','https://www.vokrugsveta.ru/rss/'),(6,'Моя Планета','https://myplanet.ru/rss'),(7,'АСИ','https://asi.org.ru/feed/'),(7,'Добро.Медиа','https://dobro.press/feed/'),(8,'РБК','https://rssexport.rbc.ru/rbcnews/news/30/full.rss'),(8,'Коммерсантъ','https://www.kommersant.ru/RSS/news.xml'),(8,'Интерфакс','https://www.interfax.ru/rss.asp')]
@@ -26,13 +26,21 @@ def summary(s):
  for sentence in sentences:
   if len(out)+len(sentence)>650: break
   if sentence.endswith(('.', '!', '?')): out=(out+' '+sentence).strip()
- return out
+ return out or (s if len(s)<=650 else s[:647].rsplit(" ",1)[0]+"…")
+
+def image_of(x, link):
+ for e in x.iter():
+  tag=e.tag.split("}")[-1]; u=e.get("url", "")
+  if tag in ("thumbnail","content","enclosure") and u and (tag=="thumbnail" or e.get("medium")=="image" or e.get("type", "").startswith("image/")):
+   u=urljoin(link,u)
+   if u.startswith("https://"): return u
+ return ""
 
 def get(feed):
  i,source,url=feed
  try:
   req=urllib.request.Request(url,headers={'User-Agent':'Mozilla/5.0 OurCornerRSS/1.1'})
-  with urllib.request.urlopen(req,timeout=18) as r: root=ET.fromstring(r.read(4000000))
+  with urllib.request.urlopen(req,timeout=18) as r: root=ET.fromstring(r.read(4000000).lstrip())
   out=[]
   for x in root.findall('.//item'):
    link=(x.findtext('link') or '').strip(); title=clean(x.findtext('title')); desc=clean(x.findtext('description')); date=x.findtext('pubDate')
@@ -44,50 +52,10 @@ def get(feed):
    if re.search(r'реклама|партн[её]рский материал|промокод|спонсорский материал|на правах рекламы|erid:',title+' '+desc,re.I): continue
    if i!=8 and re.search(r'убийств|погиб|теракт|обстрел|военн|криминал|президент|санкци|изнасил|мошенник|катастроф',title,re.I): continue
    u=urlsplit(link); canonical=urlunsplit((u.scheme,u.netloc,u.path,'',''))
-   out.append(dict(id='rss-'+hashlib.sha256(canonical.encode()).hexdigest()[:24],source=source,category=C[i],title=title,summary=summary(x.findtext('description')) or 'Подробнее в оригинальной публикации.',url=link,time=dt.strftime('%d.%m.%Y'),published=dt.isoformat()))
+   out.append(dict(id='rss-'+hashlib.sha256(canonical.encode()).hexdigest()[:24],source=source,category=C[i],title=title,image=image_of(x,link),summary=summary(x.findtext('description') or x.findtext('{http://purl.org/rss/1.0/modules/content/}encoded')) or 'Подробнее в оригинальной публикации.',url=link,time=dt.strftime('%d.%m.%Y'),published=dt.isoformat()))
   print(f'OK {source} | {C[i]} | {url} | accepted={len(out)}',flush=True); return out
  except Exception as e: print(f'ERROR {source} | {C[i]} | {url} | {e}',flush=True); return []
 
 def main():
  p=Path('news.json'); old=json.loads(p.read_text(encoding='utf-8')) if p.exists() else {}
  previous=old.get('archive',[])+old.get('items',[])
- from zoneinfo import ZoneInfo
- moscow=ZoneInfo('Europe/Moscow')
- today=NOW.astimezone(moscow).date()
- def same_day(x):
-  try: return datetime.fromisoformat(x).astimezone(moscow).date()==today
-  except (ValueError,TypeError): return False
- # Повторный запуск в тот же день может сохранить уже отобранные российские статьи.
- allowed_sources={source for _,source,_ in feeds}
- current=[x for x in old.get('items',[]) if same_day(old.get('updated','')) and x.get('source') in allowed_sources and x.get('category') in C]
- current_ids={x['id'] for x in current}
- seen={x['id'] for x in previous}-current_ids
- def norm(x): return re.sub(r'\W+',' ',x['title'].lower().replace('ё','е')).strip()
- seen_titles={norm(x) for x in previous if x['id'] not in current_ids}
- with ThreadPoolExecutor(max_workers=12) as pool: groups=list(pool.map(get,feeds))
- candidates=sorted([x for g in groups for x in g if x['id'] not in seen and norm(x) not in seen_titles]+current,key=lambda x:(x['published'],x['id']),reverse=True)
- chosen=[]; ids=set(); titles=set()
- def add(x):
-  t=norm(x)
-  if x['id'] in ids or t in titles: return False
-  chosen.append(x); ids.add(x['id']); titles.add(t); return True
- # Сначала самые дефицитные категории, чтобы общие RSS не забрали их статьи.
- order=sorted(C,key=lambda c:len({x['id'] for x in candidates if x['category']==c}))
- for c in order:
-  for x in candidates:
-   if x['category']==c and add(x): break
- for x in candidates:
-  if x['category']==C[0] and add(x): break
- # Не более двух статей одной категории, даже если подборка будет короче.
- for x in candidates:
-  if len(chosen)>=10: break
-  if sum(y['category']==x['category'] for y in chosen)<2: add(x)
- chosen.sort(key=lambda x:C.index(x['category']))
- for c in C:
-  print(f'CATEGORY {c}: {sum(x["category"]==c for x in chosen)} selected',flush=True)
- if not chosen: raise SystemExit('No new matching articles; previous file preserved')
- archive={x['id']:x for x in previous+chosen}
- result={'updated':NOW.isoformat(),'items':chosen,'archive':list(archive.values())[-2000:]}
- tmp=p.with_suffix('.tmp'); tmp.write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding='utf-8'); tmp.replace(p)
- print('Selected',len(chosen),'categories',len({x['category'] for x in chosen}))
-if __name__=='__main__': main()

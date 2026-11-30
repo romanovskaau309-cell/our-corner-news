@@ -6,10 +6,9 @@ from html import unescape
 from concurrent.futures import ThreadPoolExecutor
 from urllib.parse import urlsplit, urlunsplit
 
-G='https://www.theguardian.com/'
-C=['Психология и отношения','Наука и открытия','Технологии и искусственный интеллект','Путешествия и интересные места','Кино, сериалы и культура','Юмор и необычные события','Здоровье и образ жизни','Интересные факты','Добрые новости']
-feeds=[(0,'The Guardian',G+'lifeandstyle/relationships/rss'),(0,'Psychology Today','https://www.psychologytoday.com/us/front/feed'),(1,'ScienceDaily','https://www.sciencedaily.com/rss/top/science.xml'),(1,'MIT News','https://news.mit.edu/rss/topic/research'),(2,'MIT News','https://news.mit.edu/rss/topic/artificial-intelligence2'),(2,'TechCrunch','https://techcrunch.com/category/artificial-intelligence/feed/'),(3,'The Guardian',G+'travel/rss'),(4,'The Guardian',G+'film/rss'),(4,'The Guardian',G+'culture/rss'),(5,'UPI','https://rss.upi.com/news/odd_news.rss'),(5,'AP','https://apnews.com/hub/oddities.rss'),(6,'ScienceDaily','https://www.sciencedaily.com/rss/health_medicine.xml'),(6,'The Guardian',G+'lifeandstyle/health-and-wellbeing/rss'),(7,'ScienceDaily','https://www.sciencedaily.com/rss/strange_offbeat.xml'),(7,'Smithsonian','https://www.smithsonianmag.com/rss/science-nature/'),(8,'Positive News','https://www.positive.news/feed/'),(8,'Good News Network','https://www.goodnewsnetwork.org/feed/')]
-patterns=[r'relation|partner|couple|marriage|friendship|psycholog|emotion|lonel|parent|love|attachment',r'study|research|scientist|discover|experiment|fossil|species|physics|astronom|planet|genetic|biology',r'artificial intelligence|\bai\b|machine learning|robot|algorithm|software|comput|technology|chip',r'travel|touris|destination|holiday|vacation|hiking|hotel|island|museum|national park',r'film|cinema|movie|series|television|actor|director|music|theatre|theater|art|festival|book',r'odd|unusual|weird|funny|record|surpris|unexpected|bizarre|strange',r'health|sleep|exercise|nutrition|diet|fitness|medical|disease|wellbeing|well-being|mental|brain',r'discover|research|study|animal|species|history|ancient|fossil|nature|unusual|scientist',r'rescu|recover|protect|restore|help|donat|volunteer|success|hope|kindness|breakthrough|save|conservation|improv']
+C=['Психология и отношения','Технологии и искусственный интеллект','Путешествия и интересные места','Кино, сериалы и культура','Юмор и необычные события','Здоровье и образ жизни','Интересные факты','Добрые новости','Политика и мировые события']
+feeds=[(0,'Лайфхакер','https://lifehacker.ru/feed/'),(0,'Psychologies','https://www.psychologies.ru/rss/'),(1,'Хабр','https://habr.com/ru/rss/all/all/?fl=ru'),(1,'Hi-Tech Mail','https://hi-tech.mail.ru/rss/all/'),(2,'Лента.ру','https://lenta.ru/rss/news/travel/'),(2,'РИА Новости','https://ria.ru/export/rss2/tourism/index.xml'),(3,'Культура.РФ','https://www.culture.ru/rss'),(3,'Лента.ру','https://lenta.ru/rss/news/culture/'),(4,'Лента.ру','https://lenta.ru/rss/news/iz_zhizni/'),(5,'Лайфхакер','https://lifehacker.ru/feed/'),(5,'Здоровье Mail','https://health.mail.ru/rss/all/'),(6,'Вокруг света','https://www.vokrugsveta.ru/rss/'),(6,'Моя Планета','https://myplanet.ru/rss'),(7,'АСИ','https://asi.org.ru/feed/'),(7,'Добро.Медиа','https://dobro.press/feed/'),(8,'РБК','https://rssexport.rbc.ru/rbcnews/news/30/full.rss'),(8,'Коммерсантъ','https://www.kommersant.ru/RSS/news.xml'),(8,'Интерфакс','https://www.interfax.ru/rss.asp')]
+patterns=[r'отношени|партн[её]р|психолог|эмоци|любов|семь[яеи]|дружб|брак',r'искусственн.{0,15}интеллект|нейросет|\bИИ\b|робот|технолог|алгоритм|гаджет',r'турис|путешеств|курорт|маршрут|отел|достопримечательност',r'кино|фильм|сериал|театр|музе|акт[её]р|режисс[её]р|выставк|культур',r'необыч|забав|смешн|курь[её]з|удив|рекорд',r'здоров|питани|сон|сна|трениров|фитнес|врач|витамин',r'факт|необыч|истори|природ|животн|традици|загад',r'волонт[её]р|благотвор|помощ|помог|спас|доброволь|пожертв',r'президент|правительств|парламент|дипломат|министр|закон|выбор|переговор|политик|санкци']
 NOW=datetime.now(timezone.utc)
 def clean(s): return ' '.join(unescape(re.sub(r'<[^>]*>',' ',s or '')).split())
 def summary(s):
@@ -29,14 +28,15 @@ def get(feed):
   out=[]
   for x in root.findall('.//item'):
    link=(x.findtext('link') or '').strip(); title=clean(x.findtext('title')); desc=clean(x.findtext('description')); date=x.findtext('pubDate')
-   if not link.startswith('https://') or not title or not date: continue
+   if not link.startswith('https://') or not title or not date or not re.search(r'[А-Яа-яЁё]',title): continue
    try: dt=parsedate_to_datetime(date).astimezone(timezone.utc)
    except (ValueError,TypeError,OverflowError): continue
    if not NOW-timedelta(days=7)<=dt<=NOW+timedelta(hours=1): continue
    if not re.search(patterns[i],title+' '+desc,re.I): continue
-   if re.search(r'gas bills|train disruption|rail disruption|traffic disruption',title,re.I): continue
+   if re.search(r'реклама|партн[её]рский материал|промокод',title+' '+desc,re.I): continue
+   if i!=8 and re.search(r'убийств|погиб|теракт|обстрел|военн|криминал|президент|санкци',title,re.I): continue
    u=urlsplit(link); canonical=urlunsplit((u.scheme,u.netloc,u.path,'',''))
-   out.append(dict(id='rss-'+hashlib.sha256(canonical.encode()).hexdigest()[:24],source=source,category=C[i],title=title,summary=summary(x.findtext('description')),url=link,time=dt.strftime('%d.%m.%Y'),published=dt.isoformat()))
+   out.append(dict(id='rss-'+hashlib.sha256(canonical.encode()).hexdigest()[:24],source=source,category=C[i],title=title,summary=summary(x.findtext('description')) or 'Подробнее в оригинальной публикации.',url=link,time=dt.strftime('%d.%m.%Y'),published=dt.isoformat()))
   print(source,C[i],len(out),flush=True); return out
  except Exception as e: print(source,C[i],str(e),flush=True); return []
 
@@ -53,15 +53,13 @@ def main():
  for c in C:
   for x in candidates:
    if x['category']==c and add(x): break
+ if len(chosen)<10:
+  for x in candidates:
+   if x['category']==C[0] and add(x): break
  for x in candidates:
   if len(chosen)>=10: break
   add(x)
  if not chosen: raise SystemExit('No new matching articles; previous file preserved')
- import argostranslate.translate as tr
- for x in chosen:
-  x['originalTitle']=x['title']; x['originalSummary']=x['summary']
-  x['title']=tr.translate(x['title'],'en','ru')
-  x['summary']=tr.translate(x['summary'],'en','ru') if x['summary'] else 'Описание доступно в оригинальной публикации.'
  archive={x['id']:x for x in previous+chosen}
  result={'updated':NOW.isoformat(),'items':chosen,'archive':list(archive.values())[-2000:]}
  tmp=p.with_suffix('.tmp'); tmp.write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding='utf-8'); tmp.replace(p)

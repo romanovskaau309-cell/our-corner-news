@@ -1,115 +1,115 @@
 {
-  "updated": "2026-11-30T11:28:47.088964+00:00",
+  "updated": "2026-12-01T05:10:32.084679+00:00",
   "items": [
     {
-      "id": "rss-352e6907f33d348b93ce63c4",
+      "id": "rss-bfdb182bcf5414a1201ce5b5",
       "source": "Psychologies",
       "category": "Психология и отношения",
-      "title": "«Сколько вы стоите?»: как перестать соглашаться на базовый минимум и начать ценить свой труд",
-      "image": "https://n1s1.hsmedia.ru/e5/ae/88/e5ae8818e39073b3a0c9ee086cecd723/809x607_0xwnTcFkyR_2816465894702427170.jpg",
-      "summary": "Почему одни коучи уверенно называют высокую цену за свои услуги, а другие соглашаются на меньшие деньги, даже когда их опыт и квалификация позволяют рассчитывать на большее? Психолог делится своим мнением о том, как формируется внутренний «ценник» и почему повысить его бывает сложнее, чем кажется.",
-      "url": "https://www.psychologies.ru/standpoint/skolko-vy-stoite-kak-perestat-soglashatsya-na-bazovyi-minimum-i-nachat-cenit-svoi-trud/",
-      "time": "30.11.2026",
-      "published": "2026-11-30T06:00:39+00:00"
+      "title": "Тест: Готовы ли вы выйти на пенсию?",
+      "image": "https://n1s1.hsmedia.ru/f7/d9/34/f7d93462e2b0c4bc5cd26cbd2e174adc/1708x1281_0xHh292vec_7761255260591580526.jpg",
+      "summary": "Одни мечтают о пенсии, чтобы наконец высыпаться и жить в свое удовольствие. Другие не представляют, чем заполнять дни без рабочих совещаний, дедлайнов и привычного коллектива. А вы готовы к тому, что однажды будильник можно будет отключить навсегда? Ответьте на десять вопросов и узнайте, насколько вы психологически готовы к новому этапу жизни.",
+      "url": "https://www.psychologies.ru/wellbeing/test-gotovy-li-vy-vyiti-na-pensiyu/",
+      "time": "01.12.2026",
+      "published": "2026-12-01T03:00:10+00:00"
     },
     {
-      "id": "rss-e763b8195624b07abe71ffb1",
+      "id": "rss-2e2ab0b107cc5f4e6ccc5ac9",
       "source": "Psychologies",
       "category": "Психология и отношения",
-      "title": "«Девушка то любит, то хочет расстаться. Боюсь на эмоциях натворить что-то не то»",
-      "image": "https://n1s1.hsmedia.ru/55/2f/51/552f516284ca3e99033ddd6a9ae0e36c/1706x1280_0xsWFmUutf_7166470587810117407.jpg",
-      "summary": "«Девушка говорит, что любит, но в тоже время хочет расстаться.",
-      "url": "https://www.psychologies.ru/story/devushka-to-lyubit-to-khochet-rasstatsya-boyus-na-emociyakh-natvorit-chto-to-ne-to/",
+      "title": "«Что я ищу в спутнице жизни в свои 54 года»: откровенный разговор с мужчиной и размышления психолога",
+      "image": "https://n1s1.hsmedia.ru/bd/d1/d0/bdd1d0b633878a91ab13ebb9fd5a47c3/1440x1080_0xwyoW6aDL_9677000503859196285.jpg",
+      "summary": "Наш герой многое прошел, успешен в бизнесе, за плечами — развод. Он не скрывает, что ищет девушку существенно моложе, с которой хотел бы создать семью и иметь детей.",
+      "url": "https://www.psychologies.ru/articles/chto-ya-ishu-v-sputnice-zhizni-v-svoi-54-goda-otkrovennyi-razgovor-s-muzhchinoi-i-razmyshleniya/",
       "time": "30.11.2026",
-      "published": "2026-11-30T00:00:15+00:00"
+      "published": "2026-11-30T15:00:55+00:00"
     },
     {
-      "id": "rss-b67a6d7c80da88ea0e6c7608",
+      "id": "rss-31decc142f32f0c783f6bfb3",
       "source": "Хабр",
       "category": "Технологии и искусственный интеллект",
-      "title": "ИИ-агенты, SEO, GEO, AEO, LLM и инференс – новые книги в предзаказе",
+      "title": "Вайбкодинг для самых маленьких. Часть 2: Как заставить ИИ-агента следовать правилам",
       "image": "",
-      "summary": "Привет, Хаброжители! ИИ-агент уже умеет выполнять задачи, но как сделать его работу предсказуемой? LLM отвечает на запросы, но как снизить задержки и стоимость инференса, когда нагрузка растет? А как сделать так, чтобы контент компании находили не только поисковики, но и ChatGPT, Perplexity и другие ИИ-системы?",
-      "url": "https://habr.com/ru/companies/piter/articles/1113344/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113344",
-      "time": "30.11.2026",
-      "published": "2026-11-30T11:25:33+00:00"
+      "summary": "Как сделать так, чтобы ИИ-агент следовал требованиям, не забывал о договорённостях и не терял контекст в процессе разработки? В этой статье разберём Spec-Driven Development (SDD), посмотрим, как устроены GitHub Spec Kit и OpenSpec, и на попробуем разработку по спецификациям.",
+      "url": "https://habr.com/ru/articles/1113968/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113968",
+      "time": "01.12.2026",
+      "published": "2026-12-01T05:00:47+00:00"
     },
     {
-      "id": "rss-92dd5db6e6fa41a347f2c496",
+      "id": "rss-ec99d641540d63c5906387a0",
       "source": "Лента.ру",
       "category": "Путешествия и интересные места",
-      "title": "Десятки туристов пострадали во время поездки в Турцию на автобусе",
-      "image": "https://icdn.lenta.ru/images/2026/11/30/11/20261130113605837/pic_c1a5651dc82b2e162cf9628ab3233e70.jpg",
+      "title": "Одна европейская страна понесла миллиардные убытки без туристов из России",
+      "image": "https://icdn.lenta.ru/images/2026/12/01/07/20261201075307662/pic_40dd92ebd9966422d7754dd8123cd88a.jpg",
       "summary": "Подробнее в оригинальной публикации.",
-      "url": "https://lenta.ru/news/2026/11/30/desyatki-turistov-postradali-vo-vremya-poezdki-v-turtsiyu-na-avtobuse/",
-      "time": "30.11.2026",
-      "published": "2026-11-30T11:01:00+00:00"
+      "url": "https://lenta.ru/news/2026/12/01/odna-evropeyskaya-strana-ponesla-milliardnye-ubytki-bez-turistov-iz-rossii/",
+      "time": "01.12.2026",
+      "published": "2026-12-01T04:51:00+00:00"
     },
     {
-      "id": "rss-67dd0b7aaa38f6ee1cc90c88",
+      "id": "rss-2594bb36b1470667408111ae",
       "source": "Лента.ру",
       "category": "Кино, сериалы и культура",
-      "title": "Театр Маяковского назвал имя нового директора",
-      "image": "https://icdn.lenta.ru/images/2026/11/30/13/20261130133917188/pic_81069e5dc128d9eb77e41a9d05cdec7e.jpg",
+      "title": "Психолог охарактеризовала жертв буллинга в школе",
+      "image": "https://icdn.lenta.ru/images/2026/12/01/05/20261201055243881/pic_1a0cb8bd51e1c6c9c37647ff87ba8b0c.jpg",
       "summary": "Подробнее в оригинальной публикации.",
-      "url": "https://lenta.ru/news/2026/11/30/teatr-mayakovskogo-nazval-imya-novogo-direktora/",
-      "time": "30.11.2026",
-      "published": "2026-11-30T10:44:00+00:00"
+      "url": "https://lenta.ru/news/2026/12/01/psiholog-oharakterizovala-zhertv-bullinga-v-shkole/",
+      "time": "01.12.2026",
+      "published": "2026-12-01T02:52:44+00:00"
     },
     {
-      "id": "rss-baa745527938d48899a4ffbf",
+      "id": "rss-fe6c70f9fd49d95e3b193728",
       "source": "Лента.ру",
       "category": "Юмор и необычные события",
-      "title": "Неожиданная реакция россиянина на штраф попала на видео",
-      "image": "https://icdn.lenta.ru/images/2026/11/30/12/20261130122218370/pic_08255e21af4d6a4b212ebf8b7cbf188f.jpg",
+      "title": "Мужчина вскрыл торговый автомат и обнаружил неожиданные артефакты из прошлого",
+      "image": "https://icdn.lenta.ru/images/2026/11/30/18/20261130180345243/pic_904076f7bb3d31088c060a2907732bb2.jpg",
       "summary": "Подробнее в оригинальной публикации.",
-      "url": "https://lenta.ru/news/2026/11/30/neozhidannaya-reaktsiya-rossiyanina-na-shtraf-popala-na-video/",
-      "time": "30.11.2026",
-      "published": "2026-11-30T09:49:00+00:00"
+      "url": "https://lenta.ru/news/2026/12/01/muzhchina-vskryl-torgovyy-avtomat-i-obnaruzhil-neozhidannye-artefakty-iz-proshlogo/",
+      "time": "01.12.2026",
+      "published": "2026-12-01T01:04:34+00:00"
     },
     {
-      "id": "rss-344dfcda4c750f082a476bf7",
-      "source": "Лайфхакер",
-      "category": "Здоровье и образ жизни",
-      "title": "Как распознать в себе манипулятора и перестать им быть",
-      "image": "",
-      "summary": "Узнали у психолога, как выстраивать прямую и здоровую коммуникацию.",
-      "url": "https://lifehacker.ru/kak-perestat-manipulirovat-lyudmi/",
-      "time": "30.11.2026",
-      "published": "2026-11-30T10:00:00+00:00"
-    },
-    {
-      "id": "rss-735973cdd3c847ad9b32a5b9",
-      "source": "Лайфхакер",
-      "category": "Интересные факты",
-      "title": "Одна из самых необычных ИИ-функций iPhone появится на смартфонах Samsung Galaxy",
-      "image": "",
-      "summary": "Правда, на каких именно, пока не известно.",
-      "url": "https://lifehacker.ru/odna-iz-samyx-neobychnyx-ii-funkcij-iphone-poyavitsya-na-smartfonax-samsung-galaxy/",
-      "time": "30.11.2026",
-      "published": "2026-11-30T07:12:08+00:00"
-    },
-    {
-      "id": "rss-b03ef5c58d45c62ae5b6d75f",
+      "id": "rss-f436d212c28a1a76d3bbf9d3",
       "source": "Лента.ру",
-      "category": "Добрые новости",
-      "title": "В российском регионе спасли замерзающего на пруду лебедя со сломанным крылом",
-      "image": "https://icdn.lenta.ru/images/2026/11/30/13/20261130134757260/pic_5e0c176ade26fdb0079bac732d0a9fed.jpg",
+      "category": "Здоровье и образ жизни",
+      "title": "Врач развеял мифы о народных средствах лечения",
+      "image": "https://icdn.lenta.ru/images/2026/11/30/19/20261130191553915/pic_880eca4da000cc5884bf92c617daec57.jpg",
       "summary": "Подробнее в оригинальной публикации.",
-      "url": "https://lenta.ru/news/2026/11/30/v-rossiyskom-regione-spasli-zamerzayuschego-na-prudu-lebedya-so-slomannym-krylom/",
-      "time": "30.11.2026",
-      "published": "2026-11-30T11:05:03+00:00"
+      "url": "https://lenta.ru/news/2026/12/01/vrach-razveyal-mify-o-narodnyh-sredstvah-lecheniya/",
+      "time": "01.12.2026",
+      "published": "2026-12-01T02:31:13+00:00"
     },
     {
-      "id": "rss-85166eac7037726308b7b19a",
+      "id": "rss-a15b02910a9bd01b761b0df1",
+      "source": "Лента.ру",
+      "category": "Интересные факты",
+      "title": "Новость о якобы затонувшем у берегов Египта российском судне после атаки БПЛА вызвала тревогу во всем мире. Почему?",
+      "image": "https://icdn.lenta.ru/images/2026/12/01/05/20261201054738196/pic_692485f56cd42aa08abdea076795735d.jpg",
+      "summary": "Подробнее в оригинальной публикации.",
+      "url": "https://lenta.ru/news/2026/12/01/long-novost-o-yakoby-zatonuvshem-u-beregov-egipta-rossiyskom-sudne-posle-ataki-bpla-vyzvala-trevogu-v-vsem-mire-pochemu/",
+      "time": "01.12.2026",
+      "published": "2026-12-01T03:19:00+00:00"
+    },
+    {
+      "id": "rss-98d4eda9af39cf29da991e96",
       "source": "Коммерсантъ",
       "category": "Политика и мировые события",
-      "title": "Песков анонсировал два международных звонка Путина",
+      "title": "ВТБ: рынок сбережений физлиц в 2027 году вырастет на 10,6%",
       "image": "",
-      "summary": "Президент России Владимир Путин сегодня проведет два международных телефонных разговора. Об этом сообщил пресс-секретарь главы государства Дмитрий Песков.",
-      "url": "https://www.kommersant.ru/doc/9145952",
-      "time": "30.11.2026",
-      "published": "2026-11-30T11:23:05+00:00"
+      "summary": "Объем привлеченных средств в российских банках в 2027 году вырастет на 10,6% и приблизится к 78,4 трлн руб. Прогноз представил заместитель президента – председателя правления ВТБ Георгий Горшков на 17-м Инвестиционном форуме «Россия зовет!».",
+      "url": "https://www.kommersant.ru/doc/9146333",
+      "time": "01.12.2026",
+      "published": "2026-12-01T05:01:36+00:00"
+    },
+    {
+      "id": "rss-0b535a44d971b296a95b3d7c",
+      "source": "Лента.ру",
+      "category": "Политика и мировые события",
+      "title": "Мелони сделала заявление о переговорах по Украине с Россией",
+      "image": "https://icdn.lenta.ru/images/2026/12/01/08/20261201080727126/pic_a7f2586f4ff818fc277610f4c5dd0781.jpg",
+      "summary": "Подробнее в оригинальной публикации.",
+      "url": "https://lenta.ru/news/2026/12/01/meloni-sdelala-zayavlenie-o-peregovorah-po-ukraine-s-rossiey/",
+      "time": "01.12.2026",
+      "published": "2026-12-01T05:06:00+00:00"
     }
   ],
   "archive": [
@@ -582,6 +582,116 @@
       "url": "https://www.kommersant.ru/doc/9145952",
       "time": "30.11.2026",
       "published": "2026-11-30T11:23:05+00:00"
+    },
+    {
+      "id": "rss-bfdb182bcf5414a1201ce5b5",
+      "source": "Psychologies",
+      "category": "Психология и отношения",
+      "title": "Тест: Готовы ли вы выйти на пенсию?",
+      "image": "https://n1s1.hsmedia.ru/f7/d9/34/f7d93462e2b0c4bc5cd26cbd2e174adc/1708x1281_0xHh292vec_7761255260591580526.jpg",
+      "summary": "Одни мечтают о пенсии, чтобы наконец высыпаться и жить в свое удовольствие. Другие не представляют, чем заполнять дни без рабочих совещаний, дедлайнов и привычного коллектива. А вы готовы к тому, что однажды будильник можно будет отключить навсегда? Ответьте на десять вопросов и узнайте, насколько вы психологически готовы к новому этапу жизни.",
+      "url": "https://www.psychologies.ru/wellbeing/test-gotovy-li-vy-vyiti-na-pensiyu/",
+      "time": "01.12.2026",
+      "published": "2026-12-01T03:00:10+00:00"
+    },
+    {
+      "id": "rss-2e2ab0b107cc5f4e6ccc5ac9",
+      "source": "Psychologies",
+      "category": "Психология и отношения",
+      "title": "«Что я ищу в спутнице жизни в свои 54 года»: откровенный разговор с мужчиной и размышления психолога",
+      "image": "https://n1s1.hsmedia.ru/bd/d1/d0/bdd1d0b633878a91ab13ebb9fd5a47c3/1440x1080_0xwyoW6aDL_9677000503859196285.jpg",
+      "summary": "Наш герой многое прошел, успешен в бизнесе, за плечами — развод. Он не скрывает, что ищет девушку существенно моложе, с которой хотел бы создать семью и иметь детей.",
+      "url": "https://www.psychologies.ru/articles/chto-ya-ishu-v-sputnice-zhizni-v-svoi-54-goda-otkrovennyi-razgovor-s-muzhchinoi-i-razmyshleniya/",
+      "time": "30.11.2026",
+      "published": "2026-11-30T15:00:55+00:00"
+    },
+    {
+      "id": "rss-31decc142f32f0c783f6bfb3",
+      "source": "Хабр",
+      "category": "Технологии и искусственный интеллект",
+      "title": "Вайбкодинг для самых маленьких. Часть 2: Как заставить ИИ-агента следовать правилам",
+      "image": "",
+      "summary": "Как сделать так, чтобы ИИ-агент следовал требованиям, не забывал о договорённостях и не терял контекст в процессе разработки? В этой статье разберём Spec-Driven Development (SDD), посмотрим, как устроены GitHub Spec Kit и OpenSpec, и на попробуем разработку по спецификациям.",
+      "url": "https://habr.com/ru/articles/1113968/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113968",
+      "time": "01.12.2026",
+      "published": "2026-12-01T05:00:47+00:00"
+    },
+    {
+      "id": "rss-ec99d641540d63c5906387a0",
+      "source": "Лента.ру",
+      "category": "Путешествия и интересные места",
+      "title": "Одна европейская страна понесла миллиардные убытки без туристов из России",
+      "image": "https://icdn.lenta.ru/images/2026/12/01/07/20261201075307662/pic_40dd92ebd9966422d7754dd8123cd88a.jpg",
+      "summary": "Подробнее в оригинальной публикации.",
+      "url": "https://lenta.ru/news/2026/12/01/odna-evropeyskaya-strana-ponesla-milliardnye-ubytki-bez-turistov-iz-rossii/",
+      "time": "01.12.2026",
+      "published": "2026-12-01T04:51:00+00:00"
+    },
+    {
+      "id": "rss-2594bb36b1470667408111ae",
+      "source": "Лента.ру",
+      "category": "Кино, сериалы и культура",
+      "title": "Психолог охарактеризовала жертв буллинга в школе",
+      "image": "https://icdn.lenta.ru/images/2026/12/01/05/20261201055243881/pic_1a0cb8bd51e1c6c9c37647ff87ba8b0c.jpg",
+      "summary": "Подробнее в оригинальной публикации.",
+      "url": "https://lenta.ru/news/2026/12/01/psiholog-oharakterizovala-zhertv-bullinga-v-shkole/",
+      "time": "01.12.2026",
+      "published": "2026-12-01T02:52:44+00:00"
+    },
+    {
+      "id": "rss-fe6c70f9fd49d95e3b193728",
+      "source": "Лента.ру",
+      "category": "Юмор и необычные события",
+      "title": "Мужчина вскрыл торговый автомат и обнаружил неожиданные артефакты из прошлого",
+      "image": "https://icdn.lenta.ru/images/2026/11/30/18/20261130180345243/pic_904076f7bb3d31088c060a2907732bb2.jpg",
+      "summary": "Подробнее в оригинальной публикации.",
+      "url": "https://lenta.ru/news/2026/12/01/muzhchina-vskryl-torgovyy-avtomat-i-obnaruzhil-neozhidannye-artefakty-iz-proshlogo/",
+      "time": "01.12.2026",
+      "published": "2026-12-01T01:04:34+00:00"
+    },
+    {
+      "id": "rss-f436d212c28a1a76d3bbf9d3",
+      "source": "Лента.ру",
+      "category": "Здоровье и образ жизни",
+      "title": "Врач развеял мифы о народных средствах лечения",
+      "image": "https://icdn.lenta.ru/images/2026/11/30/19/20261130191553915/pic_880eca4da000cc5884bf92c617daec57.jpg",
+      "summary": "Подробнее в оригинальной публикации.",
+      "url": "https://lenta.ru/news/2026/12/01/vrach-razveyal-mify-o-narodnyh-sredstvah-lecheniya/",
+      "time": "01.12.2026",
+      "published": "2026-12-01T02:31:13+00:00"
+    },
+    {
+      "id": "rss-a15b02910a9bd01b761b0df1",
+      "source": "Лента.ру",
+      "category": "Интересные факты",
+      "title": "Новость о якобы затонувшем у берегов Египта российском судне после атаки БПЛА вызвала тревогу во всем мире. Почему?",
+      "image": "https://icdn.lenta.ru/images/2026/12/01/05/20261201054738196/pic_692485f56cd42aa08abdea076795735d.jpg",
+      "summary": "Подробнее в оригинальной публикации.",
+      "url": "https://lenta.ru/news/2026/12/01/long-novost-o-yakoby-zatonuvshem-u-beregov-egipta-rossiyskom-sudne-posle-ataki-bpla-vyzvala-trevogu-v-vsem-mire-pochemu/",
+      "time": "01.12.2026",
+      "published": "2026-12-01T03:19:00+00:00"
+    },
+    {
+      "id": "rss-98d4eda9af39cf29da991e96",
+      "source": "Коммерсантъ",
+      "category": "Политика и мировые события",
+      "title": "ВТБ: рынок сбережений физлиц в 2027 году вырастет на 10,6%",
+      "image": "",
+      "summary": "Объем привлеченных средств в российских банках в 2027 году вырастет на 10,6% и приблизится к 78,4 трлн руб. Прогноз представил заместитель президента – председателя правления ВТБ Георгий Горшков на 17-м Инвестиционном форуме «Россия зовет!».",
+      "url": "https://www.kommersant.ru/doc/9146333",
+      "time": "01.12.2026",
+      "published": "2026-12-01T05:01:36+00:00"
+    },
+    {
+      "id": "rss-0b535a44d971b296a95b3d7c",
+      "source": "Лента.ру",
+      "category": "Политика и мировые события",
+      "title": "Мелони сделала заявление о переговорах по Украине с Россией",
+      "image": "https://icdn.lenta.ru/images/2026/12/01/08/20261201080727126/pic_a7f2586f4ff818fc277610f4c5dd0781.jpg",
+      "summary": "Подробнее в оригинальной публикации.",
+      "url": "https://lenta.ru/news/2026/12/01/meloni-sdelala-zayavlenie-o-peregovorah-po-ukraine-s-rossiey/",
+      "time": "01.12.2026",
+      "published": "2026-12-01T05:06:00+00:00"
     }
   ]
 }

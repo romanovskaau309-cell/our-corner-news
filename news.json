@@ -1,115 +1,115 @@
 {
-  "updated": "2026-12-01T05:10:32.084679+00:00",
+  "updated": "2026-12-02T05:11:41.856225+00:00",
   "items": [
     {
-      "id": "rss-bfdb182bcf5414a1201ce5b5",
+      "id": "rss-498459b68bb8127cb0c70acd",
       "source": "Psychologies",
       "category": "Психология и отношения",
-      "title": "Тест: Готовы ли вы выйти на пенсию?",
-      "image": "https://n1s1.hsmedia.ru/f7/d9/34/f7d93462e2b0c4bc5cd26cbd2e174adc/1708x1281_0xHh292vec_7761255260591580526.jpg",
-      "summary": "Одни мечтают о пенсии, чтобы наконец высыпаться и жить в свое удовольствие. Другие не представляют, чем заполнять дни без рабочих совещаний, дедлайнов и привычного коллектива. А вы готовы к тому, что однажды будильник можно будет отключить навсегда? Ответьте на десять вопросов и узнайте, насколько вы психологически готовы к новому этапу жизни.",
-      "url": "https://www.psychologies.ru/wellbeing/test-gotovy-li-vy-vyiti-na-pensiyu/",
+      "title": "Тест на ваше отношение к жизни: На ком вы скачете в этом забеге?",
+      "image": "https://n1s1.hsmedia.ru/27/57/15/2757159dbbbf4f5ca13916d7bcefc41c/1440x1080_0xJYdIQ1vY_5846039806931027997.jpg",
+      "summary": "Жизнь похожа на длинные скачки: то мы мчим во весь опор, то осторожно преодолеваем препятствия, то останавливаемся, чтобы перевести дух. Многое зависит от того, какого скакуна мы для себя выбрали — стремительного, бесстрашного, выносливого или надежного. Ответьте на 5 вопросов, а мы расскажем, на каком коне вы проходите свою жизненную дистанцию и каковы шансы прийти к желанному финишу.",
+      "url": "https://www.psychologies.ru/wellbeing/test-na-vashe-otnoshenie-k-zhizni-na-kom-vy-skachete-v-etom-zabege/",
+      "time": "02.12.2026",
+      "published": "2026-12-02T03:00:40+00:00"
+    },
+    {
+      "id": "rss-6d008e5f768df130a8ade15c",
+      "source": "Psychologies",
+      "category": "Психология и отношения",
+      "title": "«Мне 24 года, и отношений пока не было, чувствую себя невидимкой. Но не бросаться же на первого встречного?»",
+      "image": "https://n1s1.hsmedia.ru/fd/c8/23/fdc8231c058022512b9eb6d7bd2ba1d7/1706x1280_0xfRkLTeU9_3760927136950943019.jpg",
+      "summary": "«Меня зовут Дарья, мне 24 года. В моей жизни никогда еще не было отношений.",
+      "url": "https://www.psychologies.ru/story/mne-24-goda-i-otnoshenii-poka-ne-bylo-chuvstvuyu-sebya-nevidimkoi-no-ne-brosatsya-zhe-na-pervogo/",
       "time": "01.12.2026",
-      "published": "2026-12-01T03:00:10+00:00"
+      "published": "2026-12-01T17:00:14+00:00"
     },
     {
-      "id": "rss-2e2ab0b107cc5f4e6ccc5ac9",
-      "source": "Psychologies",
-      "category": "Психология и отношения",
-      "title": "«Что я ищу в спутнице жизни в свои 54 года»: откровенный разговор с мужчиной и размышления психолога",
-      "image": "https://n1s1.hsmedia.ru/bd/d1/d0/bdd1d0b633878a91ab13ebb9fd5a47c3/1440x1080_0xwyoW6aDL_9677000503859196285.jpg",
-      "summary": "Наш герой многое прошел, успешен в бизнесе, за плечами — развод. Он не скрывает, что ищет девушку существенно моложе, с которой хотел бы создать семью и иметь детей.",
-      "url": "https://www.psychologies.ru/articles/chto-ya-ishu-v-sputnice-zhizni-v-svoi-54-goda-otkrovennyi-razgovor-s-muzhchinoi-i-razmyshleniya/",
-      "time": "30.11.2026",
-      "published": "2026-11-30T15:00:55+00:00"
-    },
-    {
-      "id": "rss-31decc142f32f0c783f6bfb3",
+      "id": "rss-aa9e4790403b9a7a5bdb7558",
       "source": "Хабр",
       "category": "Технологии и искусственный интеллект",
-      "title": "Вайбкодинг для самых маленьких. Часть 2: Как заставить ИИ-агента следовать правилам",
+      "title": "Выпуск обновления FreeRDP 3.34",
       "image": "",
-      "summary": "Как сделать так, чтобы ИИ-агент следовал требованиям, не забывал о договорённостях и не терял контекст в процессе разработки? В этой статье разберём Spec-Driven Development (SDD), посмотрим, как устроены GitHub Spec Kit и OpenSpec, и на попробуем разработку по спецификациям.",
-      "url": "https://habr.com/ru/articles/1113968/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113968",
-      "time": "01.12.2026",
-      "published": "2026-12-01T05:00:47+00:00"
+      "summary": "В конце ноября 2026 года состоялся выпуск открытого проекта FreeRDP 3.34, включающий ​ ​​экспериментальную поддержку кодеков AV2 и HEVC, а также усиление мер безопасности в проекте из‑за распространения ИИ. Это реализация протокола удалённого рабочего стола Microsoft (Remote Desktop Protocol — RDP), опубликованная на GitHub под лицензией Apache License 2.0. Исходный код проекта написан на С и С++. Разработка решения ведётся более 15 лет. Стабильная версия FreeRDP 3.20 вышла в декабре 2025 года.",
+      "url": "https://habr.com/ru/articles/1114522/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114522",
+      "time": "02.12.2026",
+      "published": "2026-12-02T04:04:47+00:00"
     },
     {
-      "id": "rss-ec99d641540d63c5906387a0",
+      "id": "rss-29bdacc3aa28617398457b5d",
       "source": "Лента.ру",
       "category": "Путешествия и интересные места",
-      "title": "Одна европейская страна понесла миллиардные убытки без туристов из России",
-      "image": "https://icdn.lenta.ru/images/2026/12/01/07/20261201075307662/pic_40dd92ebd9966422d7754dd8123cd88a.jpg",
+      "title": "Турецкие отели предложат россиянам скидки на летний отдых до 60 процентов",
+      "image": "https://icdn.lenta.ru/images/2026/12/01/13/20261201132419482/pic_f16eb4981091a1f4f7e6c20aa9f324df.jpg",
       "summary": "Подробнее в оригинальной публикации.",
-      "url": "https://lenta.ru/news/2026/12/01/odna-evropeyskaya-strana-ponesla-milliardnye-ubytki-bez-turistov-iz-rossii/",
+      "url": "https://lenta.ru/news/2026/12/01/turetskie-oteli-predlozhat-rossiyanam-skidki-na-letniy-otdyh-do-60-protsentov/",
       "time": "01.12.2026",
-      "published": "2026-12-01T04:51:00+00:00"
+      "published": "2026-12-01T16:06:00+00:00"
     },
     {
-      "id": "rss-2594bb36b1470667408111ae",
+      "id": "rss-07abac451fe5047e19f95ed1",
       "source": "Лента.ру",
       "category": "Кино, сериалы и культура",
-      "title": "Психолог охарактеризовала жертв буллинга в школе",
-      "image": "https://icdn.lenta.ru/images/2026/12/01/05/20261201055243881/pic_1a0cb8bd51e1c6c9c37647ff87ba8b0c.jpg",
+      "title": "Кончаловский оценил шансы ИИ полностью заменить людей в киноиндустрии",
+      "image": "https://icdn.lenta.ru/assets/webpack/images/lenta_og.8735b949.png",
       "summary": "Подробнее в оригинальной публикации.",
-      "url": "https://lenta.ru/news/2026/12/01/psiholog-oharakterizovala-zhertv-bullinga-v-shkole/",
-      "time": "01.12.2026",
-      "published": "2026-12-01T02:52:44+00:00"
+      "url": "https://lenta.ru/news/2026/12/02/konchalovskiy-otsenil-shansy-ii-polnostyu-zamenit-lyudey-v-kinoindustrii/",
+      "time": "02.12.2026",
+      "published": "2026-12-02T02:46:00+00:00"
     },
     {
-      "id": "rss-fe6c70f9fd49d95e3b193728",
+      "id": "rss-0cd4547418931201773f93ab",
       "source": "Лента.ру",
       "category": "Юмор и необычные события",
-      "title": "Мужчина вскрыл торговый автомат и обнаружил неожиданные артефакты из прошлого",
-      "image": "https://icdn.lenta.ru/images/2026/11/30/18/20261130180345243/pic_904076f7bb3d31088c060a2907732bb2.jpg",
+      "title": "Степанов рассказал о неожиданной связи командования НАТО с Третьим рейхом",
+      "image": "https://icdn.lenta.ru/images/2026/12/02/07/20261202070447180/pic_84aceb77ca8c59616c517cbf2e7f14f2.jpg",
       "summary": "Подробнее в оригинальной публикации.",
-      "url": "https://lenta.ru/news/2026/12/01/muzhchina-vskryl-torgovyy-avtomat-i-obnaruzhil-neozhidannye-artefakty-iz-proshlogo/",
-      "time": "01.12.2026",
-      "published": "2026-12-01T01:04:34+00:00"
+      "url": "https://lenta.ru/news/2026/12/02/stepanov-rasskazal-o-neozhidannoy-svyazi-komandovaniya-nato-s-tretim-reyhom/",
+      "time": "02.12.2026",
+      "published": "2026-12-02T04:06:37+00:00"
     },
     {
-      "id": "rss-f436d212c28a1a76d3bbf9d3",
+      "id": "rss-54bdfe6e8e7ef7fc7d5234eb",
       "source": "Лента.ру",
       "category": "Здоровье и образ жизни",
-      "title": "Врач развеял мифы о народных средствах лечения",
-      "image": "https://icdn.lenta.ru/images/2026/11/30/19/20261130191553915/pic_880eca4da000cc5884bf92c617daec57.jpg",
+      "title": "Врач назвал полезные для вен виды спорта",
+      "image": "https://icdn.lenta.ru/images/2026/12/01/19/20261201194556253/pic_4c4c61521d9f8979f85e629c6e5facba.jpg",
       "summary": "Подробнее в оригинальной публикации.",
-      "url": "https://lenta.ru/news/2026/12/01/vrach-razveyal-mify-o-narodnyh-sredstvah-lecheniya/",
-      "time": "01.12.2026",
-      "published": "2026-12-01T02:31:13+00:00"
+      "url": "https://lenta.ru/news/2026/12/01/vrach-nazval-poleznye-dlya-ven-vidy-sporta/",
+      "time": "02.12.2026",
+      "published": "2026-12-02T04:13:07+00:00"
     },
     {
-      "id": "rss-a15b02910a9bd01b761b0df1",
-      "source": "Лента.ру",
+      "id": "rss-d73a75d1f3d37913f15686f9",
+      "source": "РИА Новости",
       "category": "Интересные факты",
-      "title": "Новость о якобы затонувшем у берегов Египта российском судне после атаки БПЛА вызвала тревогу во всем мире. Почему?",
-      "image": "https://icdn.lenta.ru/images/2026/12/01/05/20261201054738196/pic_692485f56cd42aa08abdea076795735d.jpg",
+      "title": "Ученые из России, Китая и США создали сплав с необычными свойствами",
+      "image": "https://cdnn21.imgria.ru/images/07ea/0c/01/2135240683_0:0:1672:941_650x0_80_0_0_9ecb7ffc222a20e319bc03f548219ae5.jpg",
       "summary": "Подробнее в оригинальной публикации.",
-      "url": "https://lenta.ru/news/2026/12/01/long-novost-o-yakoby-zatonuvshem-u-beregov-egipta-rossiyskom-sudne-posle-ataki-bpla-vyzvala-trevogu-v-vsem-mire-pochemu/",
-      "time": "01.12.2026",
-      "published": "2026-12-01T03:19:00+00:00"
+      "url": "https://ria.ru/20261202/nauka-2135230929.html",
+      "time": "02.12.2026",
+      "published": "2026-12-02T05:00:00+00:00"
     },
     {
-      "id": "rss-98d4eda9af39cf29da991e96",
-      "source": "Коммерсантъ",
+      "id": "rss-9dd0922503dbc565efc4abfc",
+      "source": "Интерфакс",
       "category": "Политика и мировые события",
-      "title": "ВТБ: рынок сбережений физлиц в 2027 году вырастет на 10,6%",
+      "title": "Что случилось этой ночью: среда, 2 декабря",
       "image": "",
-      "summary": "Объем привлеченных средств в российских банках в 2027 году вырастет на 10,6% и приблизится к 78,4 трлн руб. Прогноз представил заместитель президента – председателя правления ВТБ Георгий Горшков на 17-м Инвестиционном форуме «Россия зовет!».",
-      "url": "https://www.kommersant.ru/doc/9146333",
-      "time": "01.12.2026",
-      "published": "2026-12-01T05:01:36+00:00"
+      "summary": "Краткая сводка событий, произошедших к утру:- Джаред Кушнер и Стив Уиткофф на закрытом брифинге в комитете Сената по международным отношениям проинформировали законодателей о ходе дипломатических усилий по украинскому урегулированию.",
+      "url": "https://www.interfax.ru/world/1132760",
+      "time": "02.12.2026",
+      "published": "2026-12-02T04:30:00+00:00"
     },
     {
-      "id": "rss-0b535a44d971b296a95b3d7c",
-      "source": "Лента.ру",
+      "id": "rss-6bfbe7a0525bd7494448e8f0",
+      "source": "РБК",
       "category": "Политика и мировые события",
-      "title": "Мелони сделала заявление о переговорах по Украине с Россией",
-      "image": "https://icdn.lenta.ru/images/2026/12/01/08/20261201080727126/pic_a7f2586f4ff818fc277610f4c5dd0781.jpg",
-      "summary": "Подробнее в оригинальной публикации.",
-      "url": "https://lenta.ru/news/2026/12/01/meloni-sdelala-zayavlenie-o-peregovorah-po-ukraine-s-rossiey/",
-      "time": "01.12.2026",
-      "published": "2026-12-01T05:06:00+00:00"
+      "title": "В Словакии рассказали об отношении к запрету на выдачу виз россиянам",
+      "image": "",
+      "summary": "Словакия выступает против полного прекращения выдачи туристических виз россиянам, предпочитая рассматривать каждое заявление отдельно, заявил вице-спикер парламента республики Тибор Гашпар газете «Известия».",
+      "url": "https://www.rbc.ru/rbcfreenews/6b0f8c0228423d6a63017af0",
+      "time": "02.12.2026",
+      "published": "2026-12-02T04:19:38+00:00"
     }
   ],
   "archive": [
@@ -692,6 +692,116 @@
       "url": "https://lenta.ru/news/2026/12/01/meloni-sdelala-zayavlenie-o-peregovorah-po-ukraine-s-rossiey/",
       "time": "01.12.2026",
       "published": "2026-12-01T05:06:00+00:00"
+    },
+    {
+      "id": "rss-498459b68bb8127cb0c70acd",
+      "source": "Psychologies",
+      "category": "Психология и отношения",
+      "title": "Тест на ваше отношение к жизни: На ком вы скачете в этом забеге?",
+      "image": "https://n1s1.hsmedia.ru/27/57/15/2757159dbbbf4f5ca13916d7bcefc41c/1440x1080_0xJYdIQ1vY_5846039806931027997.jpg",
+      "summary": "Жизнь похожа на длинные скачки: то мы мчим во весь опор, то осторожно преодолеваем препятствия, то останавливаемся, чтобы перевести дух. Многое зависит от того, какого скакуна мы для себя выбрали — стремительного, бесстрашного, выносливого или надежного. Ответьте на 5 вопросов, а мы расскажем, на каком коне вы проходите свою жизненную дистанцию и каковы шансы прийти к желанному финишу.",
+      "url": "https://www.psychologies.ru/wellbeing/test-na-vashe-otnoshenie-k-zhizni-na-kom-vy-skachete-v-etom-zabege/",
+      "time": "02.12.2026",
+      "published": "2026-12-02T03:00:40+00:00"
+    },
+    {
+      "id": "rss-6d008e5f768df130a8ade15c",
+      "source": "Psychologies",
+      "category": "Психология и отношения",
+      "title": "«Мне 24 года, и отношений пока не было, чувствую себя невидимкой. Но не бросаться же на первого встречного?»",
+      "image": "https://n1s1.hsmedia.ru/fd/c8/23/fdc8231c058022512b9eb6d7bd2ba1d7/1706x1280_0xfRkLTeU9_3760927136950943019.jpg",
+      "summary": "«Меня зовут Дарья, мне 24 года. В моей жизни никогда еще не было отношений.",
+      "url": "https://www.psychologies.ru/story/mne-24-goda-i-otnoshenii-poka-ne-bylo-chuvstvuyu-sebya-nevidimkoi-no-ne-brosatsya-zhe-na-pervogo/",
+      "time": "01.12.2026",
+      "published": "2026-12-01T17:00:14+00:00"
+    },
+    {
+      "id": "rss-aa9e4790403b9a7a5bdb7558",
+      "source": "Хабр",
+      "category": "Технологии и искусственный интеллект",
+      "title": "Выпуск обновления FreeRDP 3.34",
+      "image": "",
+      "summary": "В конце ноября 2026 года состоялся выпуск открытого проекта FreeRDP 3.34, включающий ​ ​​экспериментальную поддержку кодеков AV2 и HEVC, а также усиление мер безопасности в проекте из‑за распространения ИИ. Это реализация протокола удалённого рабочего стола Microsoft (Remote Desktop Protocol — RDP), опубликованная на GitHub под лицензией Apache License 2.0. Исходный код проекта написан на С и С++. Разработка решения ведётся более 15 лет. Стабильная версия FreeRDP 3.20 вышла в декабре 2025 года.",
+      "url": "https://habr.com/ru/articles/1114522/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114522",
+      "time": "02.12.2026",
+      "published": "2026-12-02T04:04:47+00:00"
+    },
+    {
+      "id": "rss-29bdacc3aa28617398457b5d",
+      "source": "Лента.ру",
+      "category": "Путешествия и интересные места",
+      "title": "Турецкие отели предложат россиянам скидки на летний отдых до 60 процентов",
+      "image": "https://icdn.lenta.ru/images/2026/12/01/13/20261201132419482/pic_f16eb4981091a1f4f7e6c20aa9f324df.jpg",
+      "summary": "Подробнее в оригинальной публикации.",
+      "url": "https://lenta.ru/news/2026/12/01/turetskie-oteli-predlozhat-rossiyanam-skidki-na-letniy-otdyh-do-60-protsentov/",
+      "time": "01.12.2026",
+      "published": "2026-12-01T16:06:00+00:00"
+    },
+    {
+      "id": "rss-07abac451fe5047e19f95ed1",
+      "source": "Лента.ру",
+      "category": "Кино, сериалы и культура",
+      "title": "Кончаловский оценил шансы ИИ полностью заменить людей в киноиндустрии",
+      "image": "https://icdn.lenta.ru/assets/webpack/images/lenta_og.8735b949.png",
+      "summary": "Подробнее в оригинальной публикации.",
+      "url": "https://lenta.ru/news/2026/12/02/konchalovskiy-otsenil-shansy-ii-polnostyu-zamenit-lyudey-v-kinoindustrii/",
+      "time": "02.12.2026",
+      "published": "2026-12-02T02:46:00+00:00"
+    },
+    {
+      "id": "rss-0cd4547418931201773f93ab",
+      "source": "Лента.ру",
+      "category": "Юмор и необычные события",
+      "title": "Степанов рассказал о неожиданной связи командования НАТО с Третьим рейхом",
+      "image": "https://icdn.lenta.ru/images/2026/12/02/07/20261202070447180/pic_84aceb77ca8c59616c517cbf2e7f14f2.jpg",
+      "summary": "Подробнее в оригинальной публикации.",
+      "url": "https://lenta.ru/news/2026/12/02/stepanov-rasskazal-o-neozhidannoy-svyazi-komandovaniya-nato-s-tretim-reyhom/",
+      "time": "02.12.2026",
+      "published": "2026-12-02T04:06:37+00:00"
+    },
+    {
+      "id": "rss-54bdfe6e8e7ef7fc7d5234eb",
+      "source": "Лента.ру",
+      "category": "Здоровье и образ жизни",
+      "title": "Врач назвал полезные для вен виды спорта",
+      "image": "https://icdn.lenta.ru/images/2026/12/01/19/20261201194556253/pic_4c4c61521d9f8979f85e629c6e5facba.jpg",
+      "summary": "Подробнее в оригинальной публикации.",
+      "url": "https://lenta.ru/news/2026/12/01/vrach-nazval-poleznye-dlya-ven-vidy-sporta/",
+      "time": "02.12.2026",
+      "published": "2026-12-02T04:13:07+00:00"
+    },
+    {
+      "id": "rss-d73a75d1f3d37913f15686f9",
+      "source": "РИА Новости",
+      "category": "Интересные факты",
+      "title": "Ученые из России, Китая и США создали сплав с необычными свойствами",
+      "image": "https://cdnn21.imgria.ru/images/07ea/0c/01/2135240683_0:0:1672:941_650x0_80_0_0_9ecb7ffc222a20e319bc03f548219ae5.jpg",
+      "summary": "Подробнее в оригинальной публикации.",
+      "url": "https://ria.ru/20261202/nauka-2135230929.html",
+      "time": "02.12.2026",
+      "published": "2026-12-02T05:00:00+00:00"
+    },
+    {
+      "id": "rss-9dd0922503dbc565efc4abfc",
+      "source": "Интерфакс",
+      "category": "Политика и мировые события",
+      "title": "Что случилось этой ночью: среда, 2 декабря",
+      "image": "",
+      "summary": "Краткая сводка событий, произошедших к утру:- Джаред Кушнер и Стив Уиткофф на закрытом брифинге в комитете Сената по международным отношениям проинформировали законодателей о ходе дипломатических усилий по украинскому урегулированию.",
+      "url": "https://www.interfax.ru/world/1132760",
+      "time": "02.12.2026",
+      "published": "2026-12-02T04:30:00+00:00"
+    },
+    {
+      "id": "rss-6bfbe7a0525bd7494448e8f0",
+      "source": "РБК",
+      "category": "Политика и мировые события",
+      "title": "В Словакии рассказали об отношении к запрету на выдачу виз россиянам",
+      "image": "",
+      "summary": "Словакия выступает против полного прекращения выдачи туристических виз россиянам, предпочитая рассматривать каждое заявление отдельно, заявил вице-спикер парламента республики Тибор Гашпар газете «Известия».",
+      "url": "https://www.rbc.ru/rbcfreenews/6b0f8c0228423d6a63017af0",
+      "time": "02.12.2026",
+      "published": "2026-12-02T04:19:38+00:00"
     }
   ]
 }

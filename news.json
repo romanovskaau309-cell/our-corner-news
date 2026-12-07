@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T04:21:56.197524+00:00",
+  "updated": "2026-12-07T07:08:22.097025+00:00",
   "items": [
     {
       "id": "rss-655e9b2df6b7912581b428a6",
@@ -11,6 +11,28 @@
       "url": "https://knife.media/uchyonyj-predpolozhil-pochemu-lyudi-spyat-gorazdo-menshe-obezyan/",
       "time": "06.12.2026",
       "published": "2026-12-06T08:15:29+00:00"
+    },
+    {
+      "id": "rss-90e827f2c09a8cf7ed194047",
+      "source": "Горящая изба",
+      "category": "Психология",
+      "title": "Кто такие оптимисты и может ли навредить привычка видеть во всём позитив",
+      "image": "",
+      "summary": "Принято считать, что оптимисты — это такие позитивные и добродушные люди, которые никогда не унывают. Но что скрывает вторая, тёмная сторона этой черты…",
+      "url": "https://burninghut.ru/kto-takie-optimisty/",
+      "time": "07.12.2026",
+      "published": "2026-12-07T06:00:00+00:00"
+    },
+    {
+      "id": "rss-c0964051ad5ee518312ea33c",
+      "source": "Элементы",
+      "category": "Психология",
+      "title": "Оксилипиновая сигнализация эволюционно связана с многоклеточностью",
+      "image": "",
+      "summary": "Оксилипиновая сигнализация много раз независимо возникала вместе с многоклеточностью. Многоклеточность буквально требует оксилипинов — но почему? Это может быть связано с общими механизмами повреждения мембран клетки, которые могли ещё до появления многоклеточности и специфических ферментов сделать оксилипины сигналами стресса.",
+      "url": "https://elementy.ru/novosti_nauki/434446/Oksilipinovaya_signalizatsiya_evolyutsionno_svyazana_s_mnogokletochnostyu",
+      "time": "07.12.2026",
+      "published": "2026-12-07T05:59:00+00:00"
     },
     {
       "id": "rss-e99f4503cc51978e1fea58ee",
@@ -35,81 +57,202 @@
       "published": "2026-12-06T15:00:00+00:00"
     },
     {
-      "id": "rss-e11bcee3f641b2e4f89009eb",
-      "source": "Film.ru",
-      "category": "Кино и сериалы",
-      "title": "Дикая лошадь Макдоны в Сети",
-      "image": "",
-      "summary": "Фильм «Дикая лошадь» Мартина Макдоны появится в зарубежных онлайн-кинотеатрах 5 января 2027 года. Такая информация указана на портале WhenOnDigital. В ленте снимались Джон Малкович, Сэм Рокуэлл, Стив Бушеми, Паркер Поузи, Том Уэйтс и др. Действие сюжета разворачивается в 1973 году на острове Пасхи. Два агента ЦРУ Крис и Ли отправляются в Чили, чтобы разобраться в местных обычаях и порядках после прихода к власти Аугусто Пиночета. Вскоре герои попадают в круговорот смешных и опасных ситуаций.",
-      "url": "https://www.film.ru/news/dikaya-loshad-makdony-v-seti",
-      "time": "07.12.2026",
-      "published": "2026-12-07T04:00:00+00:00"
-    },
-    {
-      "id": "rss-593f0da5fdbe173d72ef07b2",
-      "source": "Кино-Театр.Ру",
-      "category": "Кино и сериалы",
-      "title": "Григорий Сиятвинда сыграет наставника Алены Долголенко в сериале «Фурия»",
-      "image": "",
-      "summary": "Первый эпизод проекта показали на Comic Con Игромир",
-      "url": "https://www.kino-teatr.ru/kino/news/y2026/12-6/43631/",
+      "id": "rss-f6b7677c1e1bf057b3c636db",
+      "source": "Psychologies",
+      "category": "Тесты и викторины",
+      "title": "Тест: Выберите кроличью нору — а мы расскажем, какая Страна чудес скрыта в вашей душе",
+      "image": "https://n1s1.hsmedia.ru/e3/65/9a/e3659a3bf2805a6cbb10a58143bfd76a/1448x1086_0xLi0nKJFi_6821877983011014059.jpg",
+      "summary": "В каждом из нас скрыт свой особый, тайный мир. Помните, как Алиса попала в Страну чудес, следуя за белым кроликом и попав в кроличью нору? Воспользуемся метафорой: выберите нору, а мы расскажем, как выглядит именно ваша внутренняя Страна чудес!",
+      "url": "https://www.psychologies.ru/wellbeing/test-vyberite-krolichyu-noru-a-my-rasskazhem-kakaya-strana-chudes-skryta-v-vashei-dushe/",
       "time": "06.12.2026",
-      "published": "2026-12-06T12:42:42+00:00"
+      "published": "2026-12-06T03:00:18+00:00"
     },
     {
-      "id": "rss-f2a05ce68480014227837426",
-      "source": "StopGame",
-      "category": "Игры",
-      "title": "Для LEGO PlayStation выпустят устройство, позволяющее запускать игры",
-      "image": "https://images.stopgame.ru/news/2026/12/04/SAiq4U4lT.jpg",
-      "summary": "Ранее в этом году вышла LEGO PlayStation — реплика оригинальной консоли 1994 года. Как и другие наборы LEGO, LEGO PlayStation не умеет запускать игры. Компания Substance Labs решила это досадное недоразумение исправить с помощью BrickStation — небольшого устройства, которое превращает игрушечную консоль в полноценную игровую систему.",
-      "url": "https://stopgame.ru/newsdata/73757/dlya_lego_playstation_vypustyat_ustroystvo_pozvolyayuschee_zapuskat_igry",
-      "time": "04.12.2026",
-      "published": "2026-12-04T18:24:21+00:00"
-    },
-    {
-      "id": "rss-f190fa819f60d86b18273e84",
-      "source": "3DNews",
-      "category": "Технологии",
-      "title": "24 Гбайт памяти стали роскошью: SK hynix отказывается от выпуска самой ёмкой мобильной LPDDR5X",
-      "image": "https://3dnews.ru/assets/external/illustrations/2026/12/06/1152269/SK_Hynix_24GB_LPDDR5X.jpg",
-      "summary": "SK hynix решила в следующем году не выпускать память LPDDR5X объёмом 24 Гбайт для смартфонов. На фоне подорожания DRAM производители всё реже готовы устанавливать в свои устройства столько оперативной памяти: смартфоны с 24 Гбайт ОЗУ становятся слишком дорогими, а спрос на них падает.",
-      "url": "https://3dnews.ru/1152269",
+      "id": "rss-343facbe76bb7a372ddeedc5",
+      "source": "ТехИнсайдер",
+      "category": "Тесты и викторины",
+      "title": "Какие качества выделяют вас среди других людей? Ответ подскажет этот визуальный тест",
+      "image": "https://images.techinsider.ru/upload/img_cache/525/525cfa9e3c6c9f32893bf5a3ac03fada_ce_2560x1707x0x107.jpg",
+      "summary": "Если бы вас попросили назвать три своих лучших качества, смогли бы вы ответить без долгих раздумий? Как ни странно, многим людям гораздо проще перечислить собственные недостатки, чем рассказать о достоинствах. Мы привыкаем воспринимать свои сильные стороны как нечто само собой разумеющееся и перестаем придавать им особое значение.",
+      "url": "https://www.techinsider.ru/popmem/1751081-kakie-kachestva-vydelyayut-vas-sredi-drugih-lyudei-otvet-podskajet-etot-vizualnyi-test/",
       "time": "06.12.2026",
-      "published": "2026-12-06T21:44:00+00:00"
+      "published": "2026-12-06T04:30:00+00:00"
     },
     {
-      "id": "rss-748f9427a015d105fbd7ad7b",
-      "source": "Лента.ру",
-      "category": "Путешествия",
-      "title": "Россиянам назвали самое дешевое туристическое направление в декабре",
-      "image": "https://icdn.lenta.ru/images/2026/12/07/06/20261207062457699/pic_f8b996ea5250b812b145445b2c89d770.jpg",
-      "summary": "Подробнее в оригинальной публикации.",
-      "url": "https://lenta.ru/news/2026/12/07/rossiyanam-nazvali-samoe-deshevoe-turisticheskoe-napravlenie-v-dekabre/",
-      "time": "07.12.2026",
-      "published": "2026-12-07T03:22:00+00:00"
-    },
-    {
-      "id": "rss-dfdccc3abe860a655d9ca2cc",
-      "source": "Нож",
-      "category": "Культура",
-      "title": "В Москве пройдёт шестой фестиваль «Биомеханика» с музыкой в исполнении роботов и хора с электроникой",
+      "id": "rss-6327f7957ba54a67d68ebe52",
+      "source": "Arzamas",
+      "category": "Тесты и викторины",
+      "title": "Лотерея или молоко: угадайте товар с рекламного плаката ар-нуво • Журнал",
       "image": "",
-      "summary": "Фестиваль ежегодно проводит команда Центра электроакустической музыки (ЦЭАМ) Московской консерватории имени П. И. Чайковского. По замыслу организаторов, тема шестой «Биомеханики» — «присутствие другого»: на шести концертах гостям предложат послушать, как электронные звуки меняют привычное звучание голоса и инструментов. На открытии в Рахманиновском зале консерватории музыку для голоса и классических инструментов соединят с клубной электроникой.",
-      "url": "https://knife.media/v-moskve-projdyot-shestoj-festival-biomehanika-s-muzykoj-v-ispolnenii-robotov-i-hora-s-elektronikoj/",
+      "summary": "Ар-нуво, или модерн, — эпоха инноваций, и именно плакат стал особым инструментом рекламы нового образа жизни. Посмотрите на изображения и попробуйте угадать, что именно они рекламируют.",
+      "url": "https://arzamas.academy/mag/1427-lottery?utm_campaign=mag_rss&utm_medium=rss&utm_source=rss_link",
+      "time": "02.12.2026",
+      "published": "2026-12-02T10:52:33+00:00"
+    },
+    {
+      "id": "rss-74a9956d5a15e2a250aad75a",
+      "source": "Лайфхакер",
+      "category": "Тесты и викторины",
+      "title": "ТЕСТ: Сможет ли ваш бизнес пережить атаку киберзомби?",
+      "image": "",
+      "summary": "В цифровом мире начался апокалипсис. Киберзомби бродят по Сети, ищут слабые места в коде и атакуют бизнес в самый уязвимый момент. Пройдите тест от Т2 и узнайте, готова ли ваша компания к встрече с цифровой угрозой, которая уже подстерегает ваш сайт, и как обезопасить себя за несколько минут.",
+      "url": "https://lifehacker.ru/test-ataka-kiberzombi/",
+      "time": "06.10.2026",
+      "published": "2026-10-06T13:04:04+00:00"
+    },
+    {
+      "id": "rss-bc6873ae03e01bd67a8db016",
+      "source": "Arzamas",
+      "category": "Тесты и викторины",
+      "title": "Михаил Булгаков или Фрида Кало? Угадайте, кто написал это письмо • Журнал",
+      "image": "",
+      "summary": "«Вот и все, теперь пусть меня изрубят на куски». Признания в любви бывают разными — как нежными, так и яростными. Пройдите тест и попробуйте угадать автора любовного послания или его адресата.",
+      "url": "https://arzamas.academy/mag/1403-loveletters?utm_campaign=mag_rss&utm_medium=rss&utm_source=rss_link",
+      "time": "02.12.2026",
+      "published": "2026-12-02T10:52:07+00:00"
+    },
+    {
+      "id": "rss-e541a544866fa6545a4849b2",
+      "source": "МедПортал",
+      "category": "Медицина и здоровье",
+      "title": "В России зарегистрирован препарат пиротиниб для лечения пациенток с HER2-положительным раком молочной железы",
+      "image": "",
+      "summary": "Минздрав России зарегистрировал оригинальный препарат пиротиниб для лечения HER2-положительного метастатического рака молочной железы (мРМЖ). Новая терапевтическая опция расширяет возможности эффективного контроля над этой агрессивной формой заболевания¹˒²˒³. Препарат будет поставляться, а в последующем производиться компанией «Петровакс Фарм».",
+      "url": "https://medportal.ru/mednovosti/v-rossii-zaregistrirovan-preparat-pirotinib-dlya-lecheniya-patsi/",
       "time": "03.12.2026",
-      "published": "2026-12-03T08:35:42+00:00"
+      "published": "2026-12-03T10:41:54+00:00"
     },
     {
-      "id": "rss-c078830190a5c286e77a5014",
+      "id": "rss-1b3eb4909c8629877f5559e4",
+      "source": "Hi-News",
+      "category": "Медицина и здоровье",
+      "title": "Как ходить в гололёд и не падать: помогут даже обычные носки",
+      "image": "",
+      "summary": "Сделать обувь менее скользкой на льду можно! Некоторые народные лайфхаки проверены учёными, а другие лишь портят подошву. Разбираемся, как ходить в гололёд уверенно и какие хитрости помогут устоять на льду.",
+      "url": "https://hi-news.ru/eto-interesno/kak-hodit-v-gololyod-i-ne-padat-dazhe-esli-obuv-skolzit.html",
+      "time": "06.12.2026",
+      "published": "2026-12-06T17:00:33+00:00"
+    },
+    {
+      "id": "rss-af2f4aac8e912a3f453959e7",
+      "source": "МедПортал",
+      "category": "Медицина и здоровье",
+      "title": "Это не простатит: как мужчине распознать синдром хронической тазовой боли",
+      "image": "",
+      "summary": "До 69 % мужчин с хронической тазовой болью получают антибиотики — хотя доказательств их эффективности в таких случаях нет. Такая тактика не снимает боль, но повышает риск устойчивости бактерий к лекарствам и даёт побочные эффекты. Если вы годами пытаетесь «вылечить простатит», а облегчения нет, возможно, проблема в другом. Врач-уролог сети клиник «Семейная» Виктория Борисова рассказала Медпорталу, что такое синдром хронической тазовой боли и как правильно действовать.",
+      "url": "https://medportal.ru/mednovosti/eto-ne-prostatit-kak-muzhchine-raspoznat-sindrom-hronicheskoy/",
+      "time": "03.12.2026",
+      "published": "2026-12-03T08:55:00+00:00"
+    },
+    {
+      "id": "rss-9eeae587d0cdc73d84a8b61d",
       "source": "N + 1",
-      "category": "Животные и природа",
-      "title": "Взрыв батареи электросамоката обжег глаза китаянки",
-      "image": "https://minio.nplus1.ru/app-images/media-revisions/1162061/a382b512-4e8a-455f-8c23-e399e8763782/6b1579af6629c_cover-share.png",
-      "summary": "Взрыв батареи электросамоката обжег глаза китаянки",
-      "url": "https://nplus1.ru/news/2026/12/07/acid-explosion",
+      "category": "Медицина и здоровье",
+      "title": "Врачи описали вторую смерть от аллергии на мясо после укуса клеща",
+      "image": "https://minio.nplus1.ru/app-images/media-revisions/1162029/2d376583-8907-41d8-89cf-8e9a5341b893/6b1578a8a0f3f_cover-share.png",
+      "summary": "Врачи описали вторую смерть от аллергии на мясо после укуса клеща",
+      "url": "https://nplus1.ru/news/2026/12/07/second-death-after-beef",
       "time": "07.12.2026",
-      "published": "2026-12-07T04:06:00+00:00"
+      "published": "2026-12-07T06:40:00+00:00"
+    },
+    {
+      "id": "rss-21e982446b8521fb3b0de477",
+      "source": "Naked Science",
+      "category": "Биология",
+      "title": "Ламантин и морская свинья независимо приобрели жесткую спину и подвижный хвост",
+      "image": "",
+      "summary": "У ламантина хвост похож на весло, у морской свиньи он заканчивается двумя лопастями. Но позвоночник у этих далеких родственников работает сходным образом: туловище сгибается мало, а при взмахе вверх или вниз сильнее всего изгибается хвост. У выдры и бобра, которые тоже хорошо плавают, биологи обнаружили совсем другую картину.",
+      "url": "https://naked-science.ru/article/biology/pozvonochnik-lamantina",
+      "time": "07.12.2026",
+      "published": "2026-12-07T04:31:00+00:00"
+    },
+    {
+      "id": "rss-db34ee3ec8eae73555d7db82",
+      "source": "Hi-News",
+      "category": "Биология",
+      "title": "Режим 90 градусов в стиральной машине: зачем он, если вещи отстирываются при 40",
+      "image": "",
+      "summary": "Стирка при 90 градусах кажется надежным способом избавиться от грязи и бактерий, но иногда она приносит больше вреда, чем пользы. Даже прочная на вид одежда может пострадать от высокой температуры, а некоторые пятна после такой обработки становится значительно труднее вывести. Рассказываем, зачем производители оставляют в стиральных машинах режим 90 градусов, когда он действительно полезен и какие ошибки лучше не совершать.",
+      "url": "https://hi-news.ru/eto-interesno/dlya-chego-v-stiralke-nuzhna-stirka-pri-90-gradusah.html",
+      "time": "05.12.2026",
+      "published": "2026-12-05T08:00:43+00:00"
+    },
+    {
+      "id": "rss-0e9cf901ebb9da30d438fa01",
+      "source": "Naked Science",
+      "category": "Биология",
+      "title": "Тихоходки пережили обезвоживание благодаря особой организации клеток",
+      "image": "",
+      "summary": "Обезвоживание — серьезное испытание для клетки: по мере потери воды меняются свойства ее внутренней среды и нарушается работа молекулярных механизмов. Однако у тихоходок некоторые клеточные процессы еще до высыхания находятся в необычном состоянии. Новое исследование показало, как эта особенность помогает клеткам сохраняться при почти полной потере воды.",
+      "url": "https://naked-science.ru/article/biology/tihohodki-perezhili-obezvozhivanie",
+      "time": "07.12.2026",
+      "published": "2026-12-07T03:47:00+00:00"
+    },
+    {
+      "id": "rss-cce4b688f46fa16f37faffab",
+      "source": "Hi-Tech Mail",
+      "category": "Научные исследования",
+      "title": "Эксперт рассказал, можно ли запрограммировать урожай",
+      "image": "https://resizer.mail.ru/p/c596034d-5bdd-526b-b633-83458469ffaa/AQAK4c2soMTONYsmyig5aP5xM4P3yhHmsh9iF6QEf0uKd-RE5VOi9_H4QWiVTw4rRdgblmOctBwZVBWiDdvQQM2gpg8.jpg",
+      "summary": "Алгоритмы уже подсказывают, когда собирать зелень и что не так с листьями, но гарантировать результат заранее пока не может никто. Эксперт рассказал, где заканчивается власть технологий и начинается биология. Искусственный интеллект уже умеет рассчитывать сроки созревания и замечать, что с растением что-то идет не так, но запрограммировать плоды с заранее заданными характеристиками пока не способен даже он. Об этом сообщил Никита Румянцев, основатель и генеральный директор AgTech-компании SkyFarm, в рамках беседы с Hi-Tech Mail. По словам эксперта, раньше на хороший урожай рассчитывали с помощью бабушкиной мудрости и внимательного…",
+      "url": "https://hi-tech.mail.ru/news/162630-ekspert-rasskazal-mozhno-li-zaprogrammirovat-urozhaj/",
+      "time": "07.12.2026",
+      "published": "2026-12-07T06:16:28+00:00"
+    },
+    {
+      "id": "rss-fa015087a688b74d395b637f",
+      "source": "Элементы",
+      "category": "Научные исследования",
+      "title": "Как красные гиганты помогают искать новые элементарные частицы",
+      "image": "",
+      "summary": "Сопоставив наблюдения шаровых звёздных скоплений с расчётами эволюции красных гигантов, российские исследователи получили самое строгое на сегодняшний день ограничение на константу взаимодействия лёгких аксионоподобных частиц с электронами, основанное на звёздной эволюции. Интересен не только сам предел, но и то, как изучение света далёких звёзд позволило физикам судить о столь слабом взаимодействии.",
+      "url": "https://elementy.ru/novosti_nauki/434445/Kak_krasnye_giganty_pomogayut_iskat_novye_elementarnye_chastitsy",
+      "time": "30.11.2026",
+      "published": "2026-11-30T05:34:00+00:00"
+    },
+    {
+      "id": "rss-a47a5b01bff814cb98b747ea",
+      "source": "Hi-Tech Mail",
+      "category": "Научные исследования",
+      "title": "Сбой интернета Мегафон сегодня, 7 декабря: почему не работает и что делать",
+      "image": "https://resizer.mail.ru/p/d416a453-2605-59ff-b4d9-e5e828153562/AQAKWtC9zXKc-Fjj3Z1MrzsTb2zmfvPRVpiza4NF9PlsEryw-m-7flePmFNWZY_yduM5mkLLc9_GkUVi7ug4gf9LymA.jpg",
+      "summary": "7 декабря в сети Мегафон зафиксированы сбои: у абонентов отсутствует мобильный интернет и не проходят звонки. Разбираемся, почему возникли проблемы и что с этим можно сделать. Где не работает Мегафон сегодня По данным сервиса мониторинга detector404, жалобы на сеть Мегафон поступают из следующих регионов: Региональных данных о сбоях Мегафон не получено. Наиболее частые неполадки в сети МегаФона Общий сбой — 94%Сбой сайта — 2%Сбой мобильного приложения — 2% График сбоев в работе сети МегаФона Мониторинг фиксирует жалобы в течение всего дня. Абоненты чаще всего сообщают о нестабильном мобильном интернете и проблемах со звонками. Жалоб –…",
+      "url": "https://hi-tech.mail.ru/news/145607-chto-segodnya-s-megafon/",
+      "time": "07.12.2026",
+      "published": "2026-12-07T04:30:25+00:00"
+    },
+    {
+      "id": "rss-5f5ac46ba1eb952d78a0ab40",
+      "source": "Правила жизни",
+      "category": "История и биографии",
+      "title": "«Comedy Club обойдется без шуток о насилии»: директор ТНТ Тина Канделаки отреагировала на скандал с Джараховым",
+      "image": "https://www.pravilamag.ru/upload/img_cache/61f/61f2b06327e1d7c7927ef124ad2d8a85_ce_4789x3193x180x141.jpg",
+      "summary": "Блогеров Эльдара Джарахова и Амирана Сардарова отменяют после их историй о сексуализированном насилии.",
+      "url": "https://www.pravilamag.ru/news/society-news/05-12-2026/783629-comedy-club-oboidetsya-bez-shutok-o-nasilii-direktor-tnt-tina-kandelaki-otreagirovala-na-skandal-s-djarahovym/",
+      "time": "05.12.2026",
+      "published": "2026-12-05T11:39:00+00:00"
+    },
+    {
+      "id": "rss-d2532198f141b1c1e3afadf7",
+      "source": "ТехИнсайдер",
+      "category": "История и биографии",
+      "title": "Зачем авиадиспетчеров в СССР отправляли на европейские чемпионаты по футболу",
+      "image": "",
+      "summary": "Редакция приготовила челлендж для тех, кто увлечен историей отечественной авиации и любит интеллектуальные викторины в стиле \"Что? Где? Когда\".",
+      "url": "https://www.techinsider.ru/popmem/1750989-zachem-aviadispetcherov-v-sssr-otpravlyali-na-evropeiskie-chempionaty-po-futbolu/",
+      "time": "07.12.2026",
+      "published": "2026-12-07T02:43:00+00:00"
+    },
+    {
+      "id": "rss-a48fe6f2981e1f35fbf00315",
+      "source": "Горящая изба",
+      "category": "История и биографии",
+      "title": "Не только «Гипотеза любви»: 12 фильмов и сериалов, которые родились из фанфиков и историй с Wattpad",
+      "image": "",
+      "summary": "В этом непостоянном мире, где мировое хранилище фанфиков АО3 в любой момент могут заблокировать на неопределённое время, душа просит наивных историй про подростковую…",
+      "url": "https://burninghut.ru/filmy-i-serialy-iz-fanfikov/",
+      "time": "06.12.2026",
+      "published": "2026-12-06T10:00:00+00:00"
     },
     {
       "id": "rss-3a8faf179776310fcac18f27",
@@ -134,110 +277,128 @@
       "published": "2026-12-06T23:01:00+00:00"
     },
     {
-      "id": "rss-8dd8c97b6e94c35861e7460b",
-      "source": "Коммерсантъ",
-      "category": "Политика",
-      "title": "Kyodo: Пентагон недоволен пятилетним планом оборонных расходов Японии",
-      "image": "",
-      "summary": "Минобороны США выразило недовольство запланированным объемом оборонных расходов Японии на следующие пять лет на закрытой встрече с японскими представителями в конце ноября. Об этом со ссылкой на дипломатические источники сообщает Kyodo News.",
-      "url": "https://www.kommersant.ru/doc/9164881",
-      "time": "07.12.2026",
-      "published": "2026-12-07T04:15:52+00:00"
+      "id": "rss-ecd04f64fefbc1b4b80661cc",
+      "source": "ADME",
+      "category": "Юмор и необычные события",
+      "title": "20 историй о папах, у которых всегда есть время для безусловной заботы и милого озорства",
+      "image": "https://wl-adme.cf.tsp.li/resize/336x177/jpg/bdc/df4/913f9e5167b2f86bb6b20fd0f3.jpg",
+      "summary": "Отцы могут все: заплести косичку, смастерить за ночь поделку в школу, приготовить суши, объяснить домашку и даже научить добру. Конечно, иногда и они выкидывают финты: отправить ребенка в школу в выходной или придумать оригинальный подарок? Да не вопрос — ведь это папы! Самое главное, что, сколько бы нам ни было лет, мы всегда чувствуем их поддержку и заботу, а еще восхищаемся их непосредственностью, фантазией и чувством юмора. А папы просто рады быть рядом.",
+      "url": "https://adme.media/articles/20-istorij-o-papah-u-kotoryh-vsegda-est-vremya-dlya-bezuslovnoj-zaboty-i-milogo-ozorstva-2559243/",
+      "time": "06.12.2026",
+      "published": "2026-12-06T08:30:00+00:00"
     },
     {
-      "id": "rss-3fb25bf5c3f6cf66d73e9fbf",
+      "id": "rss-1e7b6b531a56bfb7d2208763",
+      "source": "ADME",
+      "category": "Юмор и необычные события",
+      "title": "10 традиционных костюмов, где каждая строчка и бусинка имеют свое значение",
+      "image": "https://wl-adme.cf.tsp.li/resize/336x177/jpg/fc6/d81/bf26a35a4289cc725217ac3e72.jpg",
+      "summary": "Женщины всегда и везде ценили красивые и изысканные наряды: в Башкирии они носили нагрудники из кораллов, марийки славились своей вышивкой, а в Карелии примеряли венцы из жемчуга. Причем некоторые детали одежды стоили дороже, чем породистые скакуны. Но самое замечательное то, что некоторые женщины до сих пор хранят и носят традиционные костюмы. А в качестве бонуса расскажу смешную историю про то, как я явилась на школьный праздник в народном сарафане.",
+      "url": "https://adme.media/articles/10-tradicionnyh-kostyumov-gde-kazhdaya-strochka-i-businka-imeyut-svoe-znachenie-2559231/",
+      "time": "05.12.2026",
+      "published": "2026-12-05T17:30:00+00:00"
+    },
+    {
+      "id": "rss-e11bcee3f641b2e4f89009eb",
+      "source": "Film.ru",
+      "category": "Кино и сериалы",
+      "title": "Дикая лошадь Макдоны в Сети",
+      "image": "",
+      "summary": "Фильм «Дикая лошадь» Мартина Макдоны появится в зарубежных онлайн-кинотеатрах 5 января 2027 года. Такая информация указана на портале WhenOnDigital. В ленте снимались Джон Малкович, Сэм Рокуэлл, Стив Бушеми, Паркер Поузи, Том Уэйтс и др. Действие сюжета разворачивается в 1973 году на острове Пасхи. Два агента ЦРУ Крис и Ли отправляются в Чили, чтобы разобраться в местных обычаях и порядках после прихода к власти Аугусто Пиночета. Вскоре герои попадают в круговорот смешных и опасных ситуаций.",
+      "url": "https://www.film.ru/news/dikaya-loshad-makdony-v-seti",
+      "time": "07.12.2026",
+      "published": "2026-12-07T04:00:00+00:00"
+    },
+    {
+      "id": "rss-593f0da5fdbe173d72ef07b2",
+      "source": "Кино-Театр.Ру",
+      "category": "Кино и сериалы",
+      "title": "Григорий Сиятвинда сыграет наставника Алены Долголенко в сериале «Фурия»",
+      "image": "",
+      "summary": "Первый эпизод проекта показали на Comic Con Игромир",
+      "url": "https://www.kino-teatr.ru/kino/news/y2026/12-6/43631/",
+      "time": "06.12.2026",
+      "published": "2026-12-06T12:42:42+00:00"
+    },
+    {
+      "id": "rss-dfdccc3abe860a655d9ca2cc",
+      "source": "Нож",
+      "category": "Культура",
+      "title": "В Москве пройдёт шестой фестиваль «Биомеханика» с музыкой в исполнении роботов и хора с электроникой",
+      "image": "",
+      "summary": "Фестиваль ежегодно проводит команда Центра электроакустической музыки (ЦЭАМ) Московской консерватории имени П. И. Чайковского. По замыслу организаторов, тема шестой «Биомеханики» — «присутствие другого»: на шести концертах гостям предложат послушать, как электронные звуки меняют привычное звучание голоса и инструментов. На открытии в Рахманиновском зале консерватории музыку для голоса и классических инструментов соединят с клубной электроникой.",
+      "url": "https://knife.media/v-moskve-projdyot-shestoj-festival-biomehanika-s-muzykoj-v-ispolnenii-robotov-i-hora-s-elektronikoj/",
+      "time": "03.12.2026",
+      "published": "2026-12-03T08:35:42+00:00"
+    },
+    {
+      "id": "rss-c078830190a5c286e77a5014",
+      "source": "N + 1",
+      "category": "Животные и природа",
+      "title": "Взрыв батареи электросамоката обжег глаза китаянки",
+      "image": "https://minio.nplus1.ru/app-images/media-revisions/1162061/a382b512-4e8a-455f-8c23-e399e8763782/6b1579af6629c_cover-share.png",
+      "summary": "Взрыв батареи электросамоката обжег глаза китаянки",
+      "url": "https://nplus1.ru/news/2026/12/07/acid-explosion",
+      "time": "07.12.2026",
+      "published": "2026-12-07T04:06:00+00:00"
+    },
+    {
+      "id": "rss-c3ab5a68abdc454f84853634",
+      "source": "N + 1",
+      "category": "Животные и природа",
+      "title": "На остатках шелка из жертвенных ям Саньсиндуя нашли следы краски",
+      "image": "https://minio.nplus1.ru/app-images/media-revisions/1162115/65324874-736b-4569-960c-241b9b4dfdf5/6b162b339fb59_cover-share.png",
+      "summary": "Китайские ученые обнаружили на фрагментах древнего шелка из жертвенных ям Саньсиндуя остатки красителей, которыми пользовались жители государства Шу приблизительно три тысячи лет назад. Исследователи выявили два минеральных пигмента: красную охру и кальцит, а также один органический, однако точное происхождение последнего определить пока не вышло. Об этом сообщается в статье, которую опубликовали в журнале Antiquity.",
+      "url": "https://nplus1.ru/news/2026/12/07/pigments-on-ancient-silk",
+      "time": "07.12.2026",
+      "published": "2026-12-07T06:30:00+00:00"
+    },
+    {
+      "id": "rss-f190fa819f60d86b18273e84",
+      "source": "3DNews",
+      "category": "Технологии",
+      "title": "24 Гбайт памяти стали роскошью: SK hynix отказывается от выпуска самой ёмкой мобильной LPDDR5X",
+      "image": "https://3dnews.ru/assets/external/illustrations/2026/12/06/1152269/SK_Hynix_24GB_LPDDR5X.jpg",
+      "summary": "SK hynix решила в следующем году не выпускать память LPDDR5X объёмом 24 Гбайт для смартфонов. На фоне подорожания DRAM производители всё реже готовы устанавливать в свои устройства столько оперативной памяти: смартфоны с 24 Гбайт ОЗУ становятся слишком дорогими, а спрос на них падает.",
+      "url": "https://3dnews.ru/1152269",
+      "time": "06.12.2026",
+      "published": "2026-12-06T21:44:00+00:00"
+    },
+    {
+      "id": "rss-d02d691ec98d57c90a4c5ef8",
+      "source": "Hi-Tech Mail",
+      "category": "Космос",
+      "title": "Моделирование рассказало о возможной судьбе древней оболочки Меркурия",
+      "image": "https://resizer.mail.ru/p/4da3ad44-a90a-56f5-b43f-5ed96bf6065d/AQAK3-cM5qiQc-pJ-iFPXfRDr0dDneJfxhnhb87grJ2MdDnMcnbHHeIXh9B3Hq40BN1-q73-kLcjH5HOhBN-0YRwcHM.png",
+      "summary": "Меркурий оказался настоящим космическим худышкой. Ученые выяснили, куда могла исчезнуть значительная часть его оболочки. Меркурий изначально мог быть совсем не таким, каким мы привыкли его видеть. В далеком прошлом ближайшая к Солнцу планета, вероятно, была гораздо массивнее, но затем пережила мощнейшее столкновение с другим небесным телом. Удар мог буквально сорвать с нее значительную часть внешних каменных слоев. Исследователи предложили объяснение, почему выброшенное вещество не вернулось обратно на поверхность планеты. К такому выводу ученые пришли благодаря компьютерному моделированию. Исследованием руководил Тухин Гхош (Tuhin Ghosh)…",
+      "url": "https://hi-tech.mail.ru/news/162622-modelirovanie-rasskazalo-o-vozmozhnoj-sudbe-drevnej-obolochki-merkuriya/",
+      "time": "06.12.2026",
+      "published": "2026-12-06T14:27:49+00:00"
+    },
+    {
+      "id": "rss-748f9427a015d105fbd7ad7b",
+      "source": "Лента.ру",
+      "category": "Путешествия",
+      "title": "Россиянам назвали самое дешевое туристическое направление в декабре",
+      "image": "https://icdn.lenta.ru/images/2026/12/07/06/20261207062457699/pic_f8b996ea5250b812b145445b2c89d770.jpg",
+      "summary": "Подробнее в оригинальной публикации.",
+      "url": "https://lenta.ru/news/2026/12/07/rossiyanam-nazvali-samoe-deshevoe-turisticheskoe-napravlenie-v-dekabre/",
+      "time": "07.12.2026",
+      "published": "2026-12-07T03:22:00+00:00"
+    },
+    {
+      "id": "rss-673a4fd4556474c2e289bc3f",
       "source": "NEWS.am",
       "category": "Армения",
-      "title": "Пашиняна в аэропорту встретила государственный министр юстиции Иордании",
-      "image": "https://news.am/storage/media/26/12/06/LP1gGpCVQA8GNTtl.webp",
-      "summary": "Премьер-министр Армении Никол Пашинян прибыл с рабочим визитом в Иорданское Хашимитское Королевство. В международном аэропорту Аммана премьер-министра Армении встретила государственный министр юстиции Иордании Нэнси Намрука. 7 декабря премьер-министр примет участие в международной конференции высокого уровня «Гуманность...",
-      "url": "https://news.am/ru/news/1079478",
-      "time": "06.12.2026",
-      "published": "2026-12-06T19:52:51+00:00"
-    },
-    {
-      "id": "rss-f6b7677c1e1bf057b3c636db",
-      "source": "Psychologies",
-      "category": "Тесты и викторины",
-      "title": "Тест: Выберите кроличью нору — а мы расскажем, какая Страна чудес скрыта в вашей душе",
-      "image": "https://n1s1.hsmedia.ru/e3/65/9a/e3659a3bf2805a6cbb10a58143bfd76a/1448x1086_0xLi0nKJFi_6821877983011014059.jpg",
-      "summary": "В каждом из нас скрыт свой особый, тайный мир. Помните, как Алиса попала в Страну чудес, следуя за белым кроликом и попав в кроличью нору? Воспользуемся метафорой: выберите нору, а мы расскажем, как выглядит именно ваша внутренняя Страна чудес!",
-      "url": "https://www.psychologies.ru/wellbeing/test-vyberite-krolichyu-noru-a-my-rasskazhem-kakaya-strana-chudes-skryta-v-vashei-dushe/",
-      "time": "06.12.2026",
-      "published": "2026-12-06T03:00:18+00:00"
+      "title": "Мэр Еревана: Супермаркеты не могут привозить мусор и тайком выбрасывать его в общие контейнеры",
+      "image": "https://news.am/storage/media/26/12/07/fkLnpnI19GW830jU.webp",
+      "summary": "За прошедшую неделю в Ереване было обслужено в общей сложности 11 039 мусорных контейнеров. Ежедневно обслуживались 264 контейнера, предоставленных на условиях аренды. В настоящее время идет процесс заключения договоров на предоставление в аренду еще 32 контейнеров. Об этом заявил во время селекторного совещания в мэрии Еревана 7 декабря директор организации «Вывоз мусора и санитарная очистка Еревана» Романос Сафарян. «Уборку улиц столицы осуществляли 318 сотрудников санитарной очистки. С помощью 10 самосвалов и 7 подметально-пылесосных машин были убраны улицы...",
+      "url": "https://news.am/ru/news/1079499",
+      "time": "07.12.2026",
+      "published": "2026-12-07T06:04:00+00:00"
     }
   ],
   "archive": [
-    {
-      "id": "rss-bdd1a0e34769cdf1e010a91b",
-      "source": "The Guardian",
-      "category": "Психология и отношения",
-      "title": "This is how we do it: ‘My husband was mean. Jessie tells me I’m beautiful a thousand times a day‘",
-      "summary": "Both Evie and Jessie were scarred by cruel previous partners, but now they make each other feel sexy and confident • How do you do it? Share the story of your sex life, anonymously She is such a hottie – I wonder if the universe is playing a prank on me sometimes Continue reading...",
-      "url": "https://www.theguardian.com/lifeandstyle/2026/nov/29/this-is-how-we-do-it-my-husband-was-mean-jessie-tells-me-im-beautiful-a-thousand-times-a-day",
-      "time": "29.11.2026",
-      "published": "2026-11-29T11:00:07+00:00"
-    },
-    {
-      "id": "rss-60e29e0a332cc77d0a92e35b",
-      "source": "BBC",
-      "category": "Наука и открытия",
-      "title": "Rail and ferries disrupted as heavy rain sweeps across country",
-      "summary": "A Met Office yellow warning is in place from the southern coast to the Highlands for heavy rain.",
-      "url": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss",
-      "time": "30.11.2026",
-      "published": "2026-11-30T10:01:11+00:00"
-    },
-    {
-      "id": "rss-8d9145221ffc47cf2740586e",
-      "source": "MIT News",
-      "category": "Технологии и искусственный интеллект",
-      "title": "A new model helps AI and humans team up effectively",
-      "summary": "MIT researchers developed a system that determines when AI assistance is likely to help or hurt human performance, and offers guidance to improve collaboration.",
-      "url": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130",
-      "time": "30.11.2026",
-      "published": "2026-11-30T05:00:00+00:00"
-    },
-    {
-      "id": "rss-f5b051b095f2c4a4497ade76",
-      "source": "The Guardian",
-      "category": "Путешествия и интересные места",
-      "title": "My search for Marseille’s perfect bouillabaisse",
-      "summary": "The Provençal fish stew is so revered in its home town that the restaurants have a charter stipulating the ingredients. But which of them serves up the best? Bouillabaisse has undergone a rags-to-riches transformation from the humble fish stew eaten by the families of Marseille fishers as a way of using up leftover bony fish to the status of region",
-      "url": "https://www.theguardian.com/travel/2026/nov/30/perfect-bouillabaisse-restaurants-marseilles-france",
-      "time": "30.11.2026",
-      "published": "2026-11-30T07:00:32+00:00"
-    },
-    {
-      "id": "rss-a6d9dea8ce0a27af36801c65",
-      "source": "The Guardian",
-      "category": "Кино, сериалы и культура",
-      "title": "How real-life misfortune imitated fiction for the man behind the original Meet the Parents",
-      "summary": "Greg Glienna wrote and directed the first film version that Universal bought and remade – but a legal error meant he signed away his rights to his own original film Greg Glienna made the funniest film you didn’t know existed. In the case of his original 1992 version of Meet the Parents, it is less you can see everything and more you can’t see anyth",
-      "url": "https://www.theguardian.com/film/2026/nov/30/greg-glienna-original-meet-the-parents-fockers",
-      "time": "30.11.2026",
-      "published": "2026-11-30T07:08:23+00:00"
-    },
-    {
-      "id": "rss-de676e87cf786bfc2561a282",
-      "source": "UPI",
-      "category": "Юмор и необычные события",
-      "title": "'Super Mario' NES game sells for record-breaking $96,875",
-      "summary": "A \"complete-in-box\" copy of \"Super Mario Bros.\" from 1985 was sold for a record-breaking $96,875 by Heritage Auctions.",
-      "url": "https://www.upi.com/Odd_News/2026/11/25/super-mario-bros-heritage-auctions/8461795632257/",
-      "time": "25.11.2026",
-      "published": "2026-11-25T18:47:05+00:00"
-    },
-    {
-      "id": "rss-0ffc18cb10ea28d9fa951f07",
-      "source": "The Guardian",
-      "category": "Здоровье и образ жизни",
-      "title": "Is it true that … warm rooms make you sleepy?",
-      "summary": "We’ve all felt drowsy when stuck in an overheated, airless room, but excessive body heat can actually prevent sleep – so what’s going on? At about 24C, some people might begin to find indoor spaces noticeably warm, says Kevin Morgan, an emeritus professor of psychology at Loughborough University. But a warm space’s ability to make you drowsy can di",
-      "url": "https://www.theguardian.com/lifeandstyle/2026/nov/30/is-it-true-warm-rooms-make-you-sleepy",
-      "time": "30.11.2026",
-      "published": "2026-11-30T08:00:33+00:00"
-    },
     {
       "id": "rss-fbfae1e8642945a8cf30e25d",
       "source": "ScienceDaily",
@@ -247,86 +408,6 @@
       "url": "https://www.sciencedaily.com/releases/2026/11/261128014308.htm",
       "time": "30.11.2026",
       "published": "2026-11-30T02:54:32+00:00"
-    },
-    {
-      "id": "rss-9548e3cf5fa3f8a3b3af925e",
-      "source": "The Guardian",
-      "category": "Кино, сериалы и культура",
-      "title": "Mirage review – young woman’s quest to hunt illusions is beguiling web of distortions and diversions",
-      "summary": "A young woman’s research into reports of mirages seen in San Sebastián draws her and us into a meditation on the meaning of the gaze Mostly trailing a Portuguese woman who is herself trailing her sibling through the city of San Sebastián, this enigmatic and sleek arthouse cut by American director Bingham Bryant is like Rear Window on a gap year. It",
-      "url": "https://www.theguardian.com/film/2026/nov/30/mirage-review-young-womans-quest-to-hunt-illusions-is-beguiling-web-of-distortions-and-diversions",
-      "time": "30.11.2026",
-      "published": "2026-11-30T07:00:31+00:00"
-    },
-    {
-      "id": "rss-80f7ab99a2e8455be902ffcb",
-      "source": "The Guardian",
-      "category": "Здоровье и образ жизни",
-      "title": "British Gas told me I must pay £920 a month bill",
-      "summary": "My husband died and I’m trying to cope, but the account shows I use seven times more than the average My husband was killed in a car accident in July last year, leaving me with three teenage children. I’m trying to deal with the things he previously did. I’ve been coping until now, but British Gas has almost broken me. I switched my dual-fuel accou",
-      "url": "https://www.theguardian.com/money/2026/nov/30/british-gas-told-me-i-must-pay-920-a-month-bill",
-      "time": "30.11.2026",
-      "published": "2026-11-30T07:00:31+00:00"
-    },
-    {
-      "id": "rss-b956f21da7e503a34b872edc",
-      "source": "Psychology Today",
-      "category": "Психология и отношения",
-      "title": "Почему отдых может быть эмоционально сложным",
-      "summary": "Мы можем ошибаться, если говорим, что мы «ненавидим праздники», поскольку то, что нам действительно не нравится, — это эмоции, активируемые в дни, которые обозначены как культурные особенности.",
-      "url": "https://www.psychologytoday.com/us/blog/intense-emotions-and-strong-feelings/202611/why-holidays-can-be-emotionally-difficult",
-      "time": "29.11.2026",
-      "published": "2026-11-29T16:48:20+00:00",
-      "originalTitle": "Why Holidays Can Be Emotionally Difficult",
-      "originalSummary": "We can be wrong if we say we “hate holidays,” since what we actually dislike is the emotion activated on days that are designated as culturally special."
-    },
-    {
-      "id": "rss-59a9294f47a5ec2c22a0f027",
-      "source": "ScienceDaily",
-      "category": "Наука и открытия",
-      "title": "Ученые обнаружили микроскопический «драконовый шар» внутри загадочного глубоководного существа",
-      "summary": "Таинственное глубоководное существо развило замечательную клеточную структуру, которая содержит питательные бактерии, что позволяет ему выживать в средах, почти полностью лишенных кислорода. Открытие этой специализированной органеллы, прозванной «драконовым шаром», может открыть новое понимание эволюции сложной жизни.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261128014301.htm",
-      "time": "30.11.2026",
-      "published": "2026-11-30T02:03:01+00:00",
-      "originalTitle": "Scientists discover a microscopic “dragon ball” inside a mysterious deep-sea creature",
-      "originalSummary": "A mysterious deep-sea creature has evolved a remarkable cellular structure that houses nutrient-producing bacteria, allowing it to survive in environments almost entirely devoid of oxygen. The discovery of this specialized organelle, nicknamed the “dragon ball,” could reveal new insights into the evolution of complex life."
-    },
-    {
-      "id": "rss-ae1e2b094076044ef85ede5d",
-      "source": "TechCrunch",
-      "category": "Технологии и искусственный интеллект",
-      "title": "От умных контактных линз до умных повязок — технологии становятся все ближе к человеческому телу",
-      "summary": "Два стартапа изучают следующий рубеж носимых технологий, привнося электронику непосредственно в человеческий глаз и кожу.",
-      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
-      "time": "29.11.2026",
-      "published": "2026-11-29T21:54:57+00:00",
-      "originalTitle": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
-      "originalSummary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin."
-    },
-    {
-      "id": "rss-0ba4bebe2b1f0f02c0219e50",
-      "source": "The Guardian",
-      "category": "Путешествия и интересные места",
-      "title": "Зима в Черногории: альпийский побег без лыжных толп на неприрученном севере",
-      "summary": "Мир вдали от туристического юга страны, национальный парк Дурмитор - это впечатляющая пустыня озер, вершин и теплого гостеприимства, ступая в гостиную с сосновыми панелями, нам предлагается держать наши влажные ботинки, несмотря на наши протесты и хозяев, носящих свои вязаные носки. Маленькая кухня / гостиная / столовая уютная, подогреваемая деревянной духовкой. На одном конце дивана сидит Милка, матриарх, ее белые волосы покрыты синим платком; ее сын, Гойко, курит свертки на другом конце. Иисус благожелательно смотрит из настенного календаря.",
-      "url": "https://www.theguardian.com/travel/2026/nov/29/winter-in-montenegro-escape-northern-mountains-wthout-ski-crowds",
-      "time": "29.11.2026",
-      "published": "2026-11-29T07:00:03+00:00",
-      "originalTitle": "Winter in Montenegro: an Alpine escape without the ski crowds in the untamed north",
-      "originalSummary": "A world away from the touristy south of the country, Durmitor national park is a spectacular wilderness of lakes, peaks and warm hospitality Stepping into the pine-panelled living room, we are encouraged to keep our wet boots on, despite our protests and the hosts wearing their handknitted socks. The small kitchen/living room/dining room is cosy, heated by a wood-fed oven. At one end of a sofa sits Milka, the matriarch, her white hair covered by a blue headscarf; her son, Gojko, smokes roll-ups at the other end. Jesus stares out benevolently from a wall calendar."
-    },
-    {
-      "id": "rss-fba20173f8b22fe1e050f65b",
-      "source": "The Guardian",
-      "category": "Кино, сериалы и культура",
-      "title": "Глубоко волнующее интервью Педро Паскаля становится вирусным. Редкое напоминание о забытом корабле",
-      "summary": "Мы слишком привыкли смотреть, как звезды едят горячие крылья, обнимают щенков и болтают на подкастах своих друзей. Но это не журналистика; это развлечение Журналистам не обязательно нравятся люди, с которыми они беседуют, но это, безусловно, помогает быть любопытными о них. Как человек, который берет интервью у многих известных людей, я обнаружил, что это помогает никогда не беспокоиться, если они тоже любят вас; как писатель-искусствовед, я никогда не допрашиваю военных преступников, но никогда не стоит притворяться, что интервью - это естественный разговор между друзьями.",
-      "url": "https://www.theguardian.com/film/2026/nov/30/pedro-pascal-moving-interview-nyt-mother-trauma",
-      "time": "30.11.2026",
-      "published": "2026-11-30T05:19:08+00:00",
-      "originalTitle": "Pedro Pascal’s deeply moving interview is going viral. It’s a rare reminder of a forgotten craft",
-      "originalSummary": "We’ve grown too used to watching stars eat hot wings, hug puppies and chat on their friends’ podcasts. But that’s not journalism; it’s entertainment Journalists don’t have to like the people they interview, but it sure helps to be curious about them. As someone who interviews a lot of famous people, I have found it helps to never care if they like you either; as an arts writer it is not like I am ever interrogating war criminals, but it’s never good to pretend that an interview is a natural conversation between mates."
     },
     {
       "id": "rss-08f5c65041b8a614031c89ae",
@@ -341,18 +422,6 @@
       "originalSummary": "Celebrate Thanksgiving by looking back on five stories of families whose odd accomplishments include sharing birthdays and breaking records."
     },
     {
-      "id": "rss-dbc66960ac93c6adf90b0df5",
-      "source": "The Guardian",
-      "category": "Здоровье и образ жизни",
-      "title": "Новый старт после 60: я планировал на пять часов - и установил мировой рекорд в 61 год",
-      "summary": "Донна Джин Уайльд обнаружил планки после того, как травма остановила ее бег, а затем написал целую книгу в положении доски. После своего последнего достижения она чувствует себя сильнее, чем когда-либо, Донна Джин Уайльд сделала свою первую доску 15 лет назад. Она любила бегать и, не имея возможности заниматься спортом, обнаружила, что может отдохнуть от гипса, отлитого на полу, и уложиться в сердце. В прошлом месяце в 61 год она установила новый мировой рекорд для женщин: пять часов — на полчаса лучше, чем в предыдущий раз. «Я никогда не планировала побить мировой рекорд», — говорит она. Но я влюбилась в планки. Поначалу она могла справиться только минуту-другую.",
-      "url": "https://www.theguardian.com/lifeandstyle/2026/nov/30/a-new-start-after-60-planking-61-world-record",
-      "time": "30.11.2026",
-      "published": "2026-11-30T06:55:30+00:00",
-      "originalTitle": "A new start after 60: I planked for five hours – and set a world record at 61",
-      "originalSummary": "DonnaJean Wilde discovered planking after an injury stopped her running, then wrote a whole book in plank position. After her latest achievement, she feels stronger than ever DonnaJean Wilde did her first plank 15 years ago, after she broke her arm. She loved to run and, unable to exercise, she found she could rest the plaster cast on the floor and plank away to her heart’s content. Last month, at 61, she set a new world record for women: five hours – a half-hour better than her previous time. “I wasn’t ever planning on breaking a world record,” she says. “But I fell in love with planking.” At first, she could only manage a minute or two."
-    },
-    {
       "id": "rss-baedf1770371832c6dab5e91",
       "source": "ScienceDaily",
       "category": "Интересные факты",
@@ -363,161 +432,6 @@
       "published": "2026-11-29T03:18:11+00:00",
       "originalTitle": "Blackbirds may recognize venomous snakes without ever encountering them",
       "originalSummary": "Red-winged blackbirds may possess a remarkable ability to distinguish dangerous snakes from relatively harmless ones, even without previous experience encountering them. Researchers at Oregon State University discovered that these fiercely protective birds routinely attacked lifelike models of nonvenomous gopher snakes but almost never physically struck rattlesnakes."
-    },
-    {
-      "id": "rss-9b12af3efea8f8cd5cdbca26",
-      "source": "Good News Network",
-      "category": "Добрые новости",
-      "title": "Семья благодарна своему ребенку, который неделями живет в канун Рождества, теперь без рака мозга",
-      "summary": "Маленькая девочка с неделями жизни от агрессивного рака мозга полностью выздоровела после того, как ее случай прибыл на стол больницы, которая только что закончила тщательное исследование ее формы рака. Судебный процесс проходил в детской больнице Святого Иуды — одном из 15 учреждений, куда семья отправила детей. Семья благодарна своему ребенку, учитывая недели, чтобы жить в канун Рождества, теперь без рака мозга появилась сначала в сети хороших новостей.",
-      "url": "https://www.goodnewsnetwork.org/girl-given-weeks-to-live-on-christmas-eve-makes-miracle-recovery-after-serendipitous-call-to-st-jude/",
-      "time": "26.11.2026",
-      "published": "2026-11-26T14:00:54+00:00",
-      "originalTitle": "Family Is Thankful Their Baby, Given Weeks to Live on Christmas Eve, Now Brain Cancer-Free",
-      "originalSummary": "An infant girl with weeks to live from aggressive brain cancer has made a full recovery after her case arrived at the desk of a hospital which had just finished a rigorous study on her form of cancer. The trial had run at St. Jude Children’s Hospital—one of 15 institutions that the family sent the […] The post Family Is Thankful Their Baby, Given Weeks to Live on Christmas Eve, Now Brain Cancer-Free appeared first on Good News Network ."
-    },
-    {
-      "id": "rss-1878f74e91e43049441491b5",
-      "source": "The Guardian",
-      "category": "Кино, сериалы и культура",
-      "title": "Все встряхнулись: голливудская «королева движения» о том, как транслировать Элвиса, Фредди Меркьюри и The Beatles",
-      "summary": "С такими хитами, как Bohemian Rhapsody и Saltburn, Полли Беннетт стала режиссером киноиндустрии. Она объясняет, как ее роль часто упускается из виду и неправильно понимается Нет никакого способа, чтобы Рами Малек выиграл Оскар без Полли Беннетт. Не мог Остин Батлер превратиться в качающего бедра Элвиса, а Тимоти Шаламе — в Боба Дилана. У нас не было бы культового финального танца Барри Кеоган в Солтберне. Беннетт является директором голливудского движения магических преобразований, но большинство зрителей не знают ее имени или того, что делает директор движения.",
-      "url": "https://www.theguardian.com/stage/2026/nov/30/movement-director-polly-bennett-saltburn-bohemian-rhapsody-elvis-beatles",
-      "time": "30.11.2026",
-      "published": "2026-11-30T05:00:29+00:00",
-      "originalTitle": "All shook up: Hollywood’s ‘queen of movement’ on how to channel Elvis, Freddie Mercury and the Beatles",
-      "originalSummary": "With hits including Bohemian Rhapsody and Saltburn, Polly Bennett has become the film industry’s go-to movement director. She explains how her role is often overlooked and misunderstood There’s no way Rami Malek would have won an Oscar without Polly Bennett. Nor could Austin Butler have turned into a hip-swinging Elvis, or Timothée Chalamet become Bob Dylan. We wouldn’t have had Barry Keoghan’s iconic final dance in Saltburn, either. Bennett is Hollywood’s go-to movement director for magical transformations, but most viewers wouldn’t know her name, or what a movement director even does – which goes for many people in the industry too."
-    },
-    {
-      "id": "rss-344dfcda4c750f082a476bf7",
-      "source": "Лайфхакер",
-      "category": "Здоровье и образ жизни",
-      "title": "Как распознать в себе манипулятора и перестать им быть",
-      "image": "",
-      "summary": "Узнали у психолога, как выстраивать прямую и здоровую коммуникацию.",
-      "url": "https://lifehacker.ru/kak-perestat-manipulirovat-lyudmi/",
-      "time": "30.11.2026",
-      "published": "2026-11-30T10:00:00+00:00"
-    },
-    {
-      "id": "rss-07d237df1373ff3dab455b1d",
-      "source": "Хабр",
-      "category": "Технологии и искусственный интеллект",
-      "title": "Я не программист, но собрал воркфлоу с ИИ-узлом на n8n за час. Тестирую ИИ-агента Nod",
-      "summary": "В ноябре n8n Labs представила новый продукт — персонального ИИ-агента Nod. В документации к приложению указано, что Nod может взаимодействовать с платформой n8n ( что такое n8n и как с ним работать ). Именно эта функция меня заинтересовала. Установил приложение на Windows 11 и протестировал на нескольких задачах: оплата сервера и создание воркфлоу на n8n. Первая часть статьи посвящена краткому обзору приложения, во второй части представлен тест на задачах, в том числе задача в связке с n8n.",
-      "url": "https://habr.com/ru/companies/bothub/articles/1112778/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1112778",
-      "time": "30.11.2026",
-      "published": "2026-11-30T10:25:57+00:00"
-    },
-    {
-      "id": "rss-e387723d2f5b2836a756c381",
-      "source": "Лента.ру",
-      "category": "Путешествия и интересные места",
-      "title": "57-летней туристке отказали в заселении в отеле Китая из-за ее возраста",
-      "summary": "Подробнее в оригинальной публикации.",
-      "url": "https://lenta.ru/news/2026/11/30/57-letney-turistke-otkazali-v-zaselenii-v-otele-kitaya-iz-za-ee-vozrasta/",
-      "time": "30.11.2026",
-      "published": "2026-11-30T10:27:22+00:00"
-    },
-    {
-      "id": "rss-02478ca5aa67eba6d0f94777",
-      "source": "Лента.ру",
-      "category": "Кино, сериалы и культура",
-      "title": "Путин поздравил актера Миронова",
-      "summary": "Подробнее в оригинальной публикации.",
-      "url": "https://lenta.ru/news/2026/11/29/putin-pozdravil-aktera-mironova/",
-      "time": "29.11.2026",
-      "published": "2026-11-29T10:06:00+00:00"
-    },
-    {
-      "id": "rss-a0c757b1fdc8ca5867a461a7",
-      "source": "Лайфхакер",
-      "category": "Здоровье и образ жизни",
-      "title": "Эрекция, простата, тестостерон: 9 вопросов урологу, которые мужчины стесняются задать (а зря)",
-      "summary": "Разобрали основные страхи и проблемы с мужским здоровьем вместе с экспертом медицинского холдинга «СМ-Клиника», врачом — урологом-андрологом Романом Хромовым .",
-      "url": "https://lifehacker.ru/voprosy-urologu/",
-      "time": "30.11.2026",
-      "published": "2026-11-30T09:51:18+00:00"
-    },
-    {
-      "id": "rss-5eda8264443e6833847b82af",
-      "source": "Коммерсантъ",
-      "category": "Политика и мировые события",
-      "title": "Песков заявил о планах России развивать партнерские отношения с КНДР",
-      "summary": "Россия и КНДР дорожат дружественными двусторонними отношениями, заявил пресс-секретарь президента РФ Дмитрий Песков. Он заверил, что Москва продолжит развивать отношения с Пхеньяном.",
-      "url": "https://www.kommersant.ru/doc/9145870",
-      "time": "30.11.2026",
-      "published": "2026-11-30T10:19:21+00:00"
-    },
-    {
-      "id": "rss-f986823f69026d7a1ab5994c",
-      "source": "Psychologies",
-      "category": "Психология и отношения",
-      "title": "Он обещал развестись и попросил денег: как романтические отношения используются в мошеннических схемах — объясняет юрист",
-      "summary": "Где проходит граница между несбывшимся обещанием и обманом, какие доказательства нужно сохранить и можно ли вернуть переданные деньги?",
-      "url": "https://www.psychologies.ru/articles/on-obeshal-razvestis-i-poprosil-deneg-kak-romanticheskie-otnosheniya-ispolzuyutsya-v/",
-      "time": "30.11.2026",
-      "published": "2026-11-30T08:00:00+00:00"
-    },
-    {
-      "id": "rss-0266420cf3f3bb686223d4f2",
-      "source": "Hi-Tech Mail",
-      "category": "Технологии и искусственный интеллект",
-      "title": "Можно ли отличить домашнюю работу ребенка от текста нейросети: ответ эксперта",
-      "summary": "Hi-Tech Mail узнал советы у академического директора онлайн-школы подготовки к ЕГЭ и ОГЭ «Умскул» Алексея Конобеева. Отличить домашнюю работу школьника от результата работы нейросети можно, если текст значительно отличается от манеры общения ребенка. Об этом Hi-Tech Mail заявил Алексей Конобеев, кандидат педагогических наук, академический директор онлайн-школы подготовки к ЕГЭ и ОГЭ «Умскул». Он отметил, что нейросети непрерывно совершенствуются. Тексты, написанные ИИ, выглядят все более естественными. Однако найти разницу между сгенерированными работами и написанными детьми все же можно.",
-      "url": "https://hi-tech.mail.ru/news/162001-mozhno-li-otlichit-domashnyuyu-rabotu-rebenka-ot-teksta-nejroseti-otvet-eksperta/",
-      "time": "30.11.2026",
-      "published": "2026-11-30T10:20:04+00:00"
-    },
-    {
-      "id": "rss-472b414147686cc3714f7051",
-      "source": "Интерфакс",
-      "category": "Политика и мировые события",
-      "title": "В Думу внесли законопроекты о правах детей, рожденных после смерти родителей",
-      "summary": "В Госдуму внесли три законопроекта о правах детей, рожденных в результате применения вспомогательных репродуктивных технологий после смерти их родителей.",
-      "url": "https://www.interfax.ru/russia/1132266",
-      "time": "30.11.2026",
-      "published": "2026-11-30T10:17:00+00:00"
-    },
-    {
-      "id": "rss-d58a2f2bbd69235455a2c570",
-      "source": "Хабр",
-      "category": "Технологии и искусственный интеллект",
-      "title": "Что останется автору, когда первый черновик пишет ИИ?",
-      "summary": "Редакция присылает автору черновик от модели и просит «только сверить цифры и причесать». Редактору надо понять, дешевле ли так выпускать тексты. Автору — оценить заказ и договориться, входят ли в цену работа с источниками, переписка с клиентом и правки после согласования. Предлагаю провести такую проверку на своих материалах. Один и тот же кейс готовим вручную и в двух прогонах с моделью — со всеми исходниками в запросе и с поиском по файлам. На примере с кодом разбираем ошибку в одном факте и считаем, сколько стоит довести текст до приёмки. По этому расчёту редакция может решить, что поручить модели и за что платить автору.",
-      "url": "https://habr.com/ru/companies/bothub/articles/1113980/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113980",
-      "time": "30.11.2026",
-      "published": "2026-11-30T10:10:46+00:00"
-    },
-    {
-      "id": "rss-05c339d57191ebc3a15d898a",
-      "source": "Лента.ру",
-      "category": "Психология и отношения",
-      "title": "Психолог подсказала волнующимся перед праздниками людям успокаивающее упражнение",
-      "summary": "Подробнее в оригинальной публикации.",
-      "url": "https://lenta.ru/news/2026/11/30/psiholog-podskazala-volnuyuschimsya-pered-prazdnikami-lyudyam-uspokaivayuschee-uprazhnenie/",
-      "time": "30.11.2026",
-      "published": "2026-11-30T10:35:00+00:00"
-    },
-    {
-      "id": "rss-3b0aa2056d40926714f86eca",
-      "source": "Лента.ру",
-      "category": "Психология и отношения",
-      "title": "Женщины назвали неочевидные признаки хорошего партнера",
-      "summary": "Подробнее в оригинальной публикации.",
-      "url": "https://lenta.ru/news/2026/11/30/zhenschiny-nazvali-neochevidnye-priznaki-horoshego-partnera/",
-      "time": "30.11.2026",
-      "published": "2026-11-30T08:33:00+00:00"
-    },
-    {
-      "id": "rss-42621313b176bcc08db1c8e6",
-      "source": "Лента.ру",
-      "category": "Кино, сериалы и культура",
-      "title": "Сбер выпустит датасет культурного кода для языков народов РФ",
-      "summary": "Подробнее в оригинальной публикации.",
-      "url": "https://lenta.ru/news/2026/11/30/sber-vypustit-dataset-kulturnogo-koda-dlya-yazykov-narodov-rf/",
-      "time": "30.11.2026",
-      "published": "2026-11-30T09:23:00+00:00"
     },
     {
       "id": "rss-baa745527938d48899a4ffbf",
@@ -542,158 +456,6 @@
       "published": "2026-11-30T07:12:08+00:00"
     },
     {
-      "id": "rss-6482feeb436713ee8c3975a7",
-      "source": "Лента.ру",
-      "category": "Добрые новости",
-      "title": "96-летний миллиардер ускорил передачу средств на благотворительность из-за возраста детей",
-      "summary": "Подробнее в оригинальной публикации.",
-      "url": "https://lenta.ru/news/2026/11/30/96-letniy-milliarder-uskoril-peredachu-sredstv-na-blagotvoritelnost-iz-za-vozrasta-detey/",
-      "time": "30.11.2026",
-      "published": "2026-11-30T08:52:00+00:00"
-    },
-    {
-      "id": "rss-4b7b5a04194fdb27831a2366",
-      "source": "РБК",
-      "category": "Политика и мировые события",
-      "title": "Пашинян признал неизбежность проведения референдума по вопросу ЕС и ЕАЭС",
-      "summary": "Премьер-министр Армении Никол Пашинян признал, что референдум, на котором гражданам страны предложат выбрать между Европейским союзом (ЕС) и Евразийским экономическим союзом (ЕАЭС), состоится.",
-      "url": "https://www.rbc.ru/rbcfreenews/6b0d36f98c27dfe946161cc8",
-      "time": "30.11.2026",
-      "published": "2026-11-30T10:40:08+00:00"
-    },
-    {
-      "id": "rss-352e6907f33d348b93ce63c4",
-      "source": "Psychologies",
-      "category": "Психология и отношения",
-      "title": "«Сколько вы стоите?»: как перестать соглашаться на базовый минимум и начать ценить свой труд",
-      "image": "https://n1s1.hsmedia.ru/e5/ae/88/e5ae8818e39073b3a0c9ee086cecd723/809x607_0xwnTcFkyR_2816465894702427170.jpg",
-      "summary": "Почему одни коучи уверенно называют высокую цену за свои услуги, а другие соглашаются на меньшие деньги, даже когда их опыт и квалификация позволяют рассчитывать на большее? Психолог делится своим мнением о том, как формируется внутренний «ценник» и почему повысить его бывает сложнее, чем кажется.",
-      "url": "https://www.psychologies.ru/standpoint/skolko-vy-stoite-kak-perestat-soglashatsya-na-bazovyi-minimum-i-nachat-cenit-svoi-trud/",
-      "time": "30.11.2026",
-      "published": "2026-11-30T06:00:39+00:00"
-    },
-    {
-      "id": "rss-e763b8195624b07abe71ffb1",
-      "source": "Psychologies",
-      "category": "Психология и отношения",
-      "title": "«Девушка то любит, то хочет расстаться. Боюсь на эмоциях натворить что-то не то»",
-      "image": "https://n1s1.hsmedia.ru/55/2f/51/552f516284ca3e99033ddd6a9ae0e36c/1706x1280_0xsWFmUutf_7166470587810117407.jpg",
-      "summary": "«Девушка говорит, что любит, но в тоже время хочет расстаться.",
-      "url": "https://www.psychologies.ru/story/devushka-to-lyubit-to-khochet-rasstatsya-boyus-na-emociyakh-natvorit-chto-to-ne-to/",
-      "time": "30.11.2026",
-      "published": "2026-11-30T00:00:15+00:00"
-    },
-    {
-      "id": "rss-b67a6d7c80da88ea0e6c7608",
-      "source": "Хабр",
-      "category": "Технологии и искусственный интеллект",
-      "title": "ИИ-агенты, SEO, GEO, AEO, LLM и инференс – новые книги в предзаказе",
-      "image": "",
-      "summary": "Привет, Хаброжители! ИИ-агент уже умеет выполнять задачи, но как сделать его работу предсказуемой? LLM отвечает на запросы, но как снизить задержки и стоимость инференса, когда нагрузка растет? А как сделать так, чтобы контент компании находили не только поисковики, но и ChatGPT, Perplexity и другие ИИ-системы?",
-      "url": "https://habr.com/ru/companies/piter/articles/1113344/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113344",
-      "time": "30.11.2026",
-      "published": "2026-11-30T11:25:33+00:00"
-    },
-    {
-      "id": "rss-92dd5db6e6fa41a347f2c496",
-      "source": "Лента.ру",
-      "category": "Путешествия и интересные места",
-      "title": "Десятки туристов пострадали во время поездки в Турцию на автобусе",
-      "image": "https://icdn.lenta.ru/images/2026/11/30/11/20261130113605837/pic_c1a5651dc82b2e162cf9628ab3233e70.jpg",
-      "summary": "Подробнее в оригинальной публикации.",
-      "url": "https://lenta.ru/news/2026/11/30/desyatki-turistov-postradali-vo-vremya-poezdki-v-turtsiyu-na-avtobuse/",
-      "time": "30.11.2026",
-      "published": "2026-11-30T11:01:00+00:00"
-    },
-    {
-      "id": "rss-67dd0b7aaa38f6ee1cc90c88",
-      "source": "Лента.ру",
-      "category": "Кино, сериалы и культура",
-      "title": "Театр Маяковского назвал имя нового директора",
-      "image": "https://icdn.lenta.ru/images/2026/11/30/13/20261130133917188/pic_81069e5dc128d9eb77e41a9d05cdec7e.jpg",
-      "summary": "Подробнее в оригинальной публикации.",
-      "url": "https://lenta.ru/news/2026/11/30/teatr-mayakovskogo-nazval-imya-novogo-direktora/",
-      "time": "30.11.2026",
-      "published": "2026-11-30T10:44:00+00:00"
-    },
-    {
-      "id": "rss-b03ef5c58d45c62ae5b6d75f",
-      "source": "Лента.ру",
-      "category": "Добрые новости",
-      "title": "В российском регионе спасли замерзающего на пруду лебедя со сломанным крылом",
-      "image": "https://icdn.lenta.ru/images/2026/11/30/13/20261130134757260/pic_5e0c176ade26fdb0079bac732d0a9fed.jpg",
-      "summary": "Подробнее в оригинальной публикации.",
-      "url": "https://lenta.ru/news/2026/11/30/v-rossiyskom-regione-spasli-zamerzayuschego-na-prudu-lebedya-so-slomannym-krylom/",
-      "time": "30.11.2026",
-      "published": "2026-11-30T11:05:03+00:00"
-    },
-    {
-      "id": "rss-85166eac7037726308b7b19a",
-      "source": "Коммерсантъ",
-      "category": "Политика и мировые события",
-      "title": "Песков анонсировал два международных звонка Путина",
-      "image": "",
-      "summary": "Президент России Владимир Путин сегодня проведет два международных телефонных разговора. Об этом сообщил пресс-секретарь главы государства Дмитрий Песков.",
-      "url": "https://www.kommersant.ru/doc/9145952",
-      "time": "30.11.2026",
-      "published": "2026-11-30T11:23:05+00:00"
-    },
-    {
-      "id": "rss-bfdb182bcf5414a1201ce5b5",
-      "source": "Psychologies",
-      "category": "Психология и отношения",
-      "title": "Тест: Готовы ли вы выйти на пенсию?",
-      "image": "https://n1s1.hsmedia.ru/f7/d9/34/f7d93462e2b0c4bc5cd26cbd2e174adc/1708x1281_0xHh292vec_7761255260591580526.jpg",
-      "summary": "Одни мечтают о пенсии, чтобы наконец высыпаться и жить в свое удовольствие. Другие не представляют, чем заполнять дни без рабочих совещаний, дедлайнов и привычного коллектива. А вы готовы к тому, что однажды будильник можно будет отключить навсегда? Ответьте на десять вопросов и узнайте, насколько вы психологически готовы к новому этапу жизни.",
-      "url": "https://www.psychologies.ru/wellbeing/test-gotovy-li-vy-vyiti-na-pensiyu/",
-      "time": "01.12.2026",
-      "published": "2026-12-01T03:00:10+00:00"
-    },
-    {
-      "id": "rss-2e2ab0b107cc5f4e6ccc5ac9",
-      "source": "Psychologies",
-      "category": "Психология и отношения",
-      "title": "«Что я ищу в спутнице жизни в свои 54 года»: откровенный разговор с мужчиной и размышления психолога",
-      "image": "https://n1s1.hsmedia.ru/bd/d1/d0/bdd1d0b633878a91ab13ebb9fd5a47c3/1440x1080_0xwyoW6aDL_9677000503859196285.jpg",
-      "summary": "Наш герой многое прошел, успешен в бизнесе, за плечами — развод. Он не скрывает, что ищет девушку существенно моложе, с которой хотел бы создать семью и иметь детей.",
-      "url": "https://www.psychologies.ru/articles/chto-ya-ishu-v-sputnice-zhizni-v-svoi-54-goda-otkrovennyi-razgovor-s-muzhchinoi-i-razmyshleniya/",
-      "time": "30.11.2026",
-      "published": "2026-11-30T15:00:55+00:00"
-    },
-    {
-      "id": "rss-31decc142f32f0c783f6bfb3",
-      "source": "Хабр",
-      "category": "Технологии и искусственный интеллект",
-      "title": "Вайбкодинг для самых маленьких. Часть 2: Как заставить ИИ-агента следовать правилам",
-      "image": "",
-      "summary": "Как сделать так, чтобы ИИ-агент следовал требованиям, не забывал о договорённостях и не терял контекст в процессе разработки? В этой статье разберём Spec-Driven Development (SDD), посмотрим, как устроены GitHub Spec Kit и OpenSpec, и на попробуем разработку по спецификациям.",
-      "url": "https://habr.com/ru/articles/1113968/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113968",
-      "time": "01.12.2026",
-      "published": "2026-12-01T05:00:47+00:00"
-    },
-    {
-      "id": "rss-ec99d641540d63c5906387a0",
-      "source": "Лента.ру",
-      "category": "Путешествия и интересные места",
-      "title": "Одна европейская страна понесла миллиардные убытки без туристов из России",
-      "image": "https://icdn.lenta.ru/images/2026/12/01/07/20261201075307662/pic_40dd92ebd9966422d7754dd8123cd88a.jpg",
-      "summary": "Подробнее в оригинальной публикации.",
-      "url": "https://lenta.ru/news/2026/12/01/odna-evropeyskaya-strana-ponesla-milliardnye-ubytki-bez-turistov-iz-rossii/",
-      "time": "01.12.2026",
-      "published": "2026-12-01T04:51:00+00:00"
-    },
-    {
-      "id": "rss-2594bb36b1470667408111ae",
-      "source": "Лента.ру",
-      "category": "Кино, сериалы и культура",
-      "title": "Психолог охарактеризовала жертв буллинга в школе",
-      "image": "https://icdn.lenta.ru/images/2026/12/01/05/20261201055243881/pic_1a0cb8bd51e1c6c9c37647ff87ba8b0c.jpg",
-      "summary": "Подробнее в оригинальной публикации.",
-      "url": "https://lenta.ru/news/2026/12/01/psiholog-oharakterizovala-zhertv-bullinga-v-shkole/",
-      "time": "01.12.2026",
-      "published": "2026-12-01T02:52:44+00:00"
-    },
-    {
       "id": "rss-fe6c70f9fd49d95e3b193728",
       "source": "Лента.ру",
       "category": "Юмор и необычные события",
@@ -703,17 +465,6 @@
       "url": "https://lenta.ru/news/2026/12/01/muzhchina-vskryl-torgovyy-avtomat-i-obnaruzhil-neozhidannye-artefakty-iz-proshlogo/",
       "time": "01.12.2026",
       "published": "2026-12-01T01:04:34+00:00"
-    },
-    {
-      "id": "rss-f436d212c28a1a76d3bbf9d3",
-      "source": "Лента.ру",
-      "category": "Здоровье и образ жизни",
-      "title": "Врач развеял мифы о народных средствах лечения",
-      "image": "https://icdn.lenta.ru/images/2026/11/30/19/20261130191553915/pic_880eca4da000cc5884bf92c617daec57.jpg",
-      "summary": "Подробнее в оригинальной публикации.",
-      "url": "https://lenta.ru/news/2026/12/01/vrach-razveyal-mify-o-narodnyh-sredstvah-lecheniya/",
-      "time": "01.12.2026",
-      "published": "2026-12-01T02:31:13+00:00"
     },
     {
       "id": "rss-a15b02910a9bd01b761b0df1",
@@ -727,105 +478,6 @@
       "published": "2026-12-01T03:19:00+00:00"
     },
     {
-      "id": "rss-98d4eda9af39cf29da991e96",
-      "source": "Коммерсантъ",
-      "category": "Политика и мировые события",
-      "title": "ВТБ: рынок сбережений физлиц в 2027 году вырастет на 10,6%",
-      "image": "",
-      "summary": "Объем привлеченных средств в российских банках в 2027 году вырастет на 10,6% и приблизится к 78,4 трлн руб. Прогноз представил заместитель президента – председателя правления ВТБ Георгий Горшков на 17-м Инвестиционном форуме «Россия зовет!».",
-      "url": "https://www.kommersant.ru/doc/9146333",
-      "time": "01.12.2026",
-      "published": "2026-12-01T05:01:36+00:00"
-    },
-    {
-      "id": "rss-0b535a44d971b296a95b3d7c",
-      "source": "Лента.ру",
-      "category": "Политика и мировые события",
-      "title": "Мелони сделала заявление о переговорах по Украине с Россией",
-      "image": "https://icdn.lenta.ru/images/2026/12/01/08/20261201080727126/pic_a7f2586f4ff818fc277610f4c5dd0781.jpg",
-      "summary": "Подробнее в оригинальной публикации.",
-      "url": "https://lenta.ru/news/2026/12/01/meloni-sdelala-zayavlenie-o-peregovorah-po-ukraine-s-rossiey/",
-      "time": "01.12.2026",
-      "published": "2026-12-01T05:06:00+00:00"
-    },
-    {
-      "id": "rss-498459b68bb8127cb0c70acd",
-      "source": "Psychologies",
-      "category": "Психология и отношения",
-      "title": "Тест на ваше отношение к жизни: На ком вы скачете в этом забеге?",
-      "image": "https://n1s1.hsmedia.ru/27/57/15/2757159dbbbf4f5ca13916d7bcefc41c/1440x1080_0xJYdIQ1vY_5846039806931027997.jpg",
-      "summary": "Жизнь похожа на длинные скачки: то мы мчим во весь опор, то осторожно преодолеваем препятствия, то останавливаемся, чтобы перевести дух. Многое зависит от того, какого скакуна мы для себя выбрали — стремительного, бесстрашного, выносливого или надежного. Ответьте на 5 вопросов, а мы расскажем, на каком коне вы проходите свою жизненную дистанцию и каковы шансы прийти к желанному финишу.",
-      "url": "https://www.psychologies.ru/wellbeing/test-na-vashe-otnoshenie-k-zhizni-na-kom-vy-skachete-v-etom-zabege/",
-      "time": "02.12.2026",
-      "published": "2026-12-02T03:00:40+00:00"
-    },
-    {
-      "id": "rss-6d008e5f768df130a8ade15c",
-      "source": "Psychologies",
-      "category": "Психология и отношения",
-      "title": "«Мне 24 года, и отношений пока не было, чувствую себя невидимкой. Но не бросаться же на первого встречного?»",
-      "image": "https://n1s1.hsmedia.ru/fd/c8/23/fdc8231c058022512b9eb6d7bd2ba1d7/1706x1280_0xfRkLTeU9_3760927136950943019.jpg",
-      "summary": "«Меня зовут Дарья, мне 24 года. В моей жизни никогда еще не было отношений.",
-      "url": "https://www.psychologies.ru/story/mne-24-goda-i-otnoshenii-poka-ne-bylo-chuvstvuyu-sebya-nevidimkoi-no-ne-brosatsya-zhe-na-pervogo/",
-      "time": "01.12.2026",
-      "published": "2026-12-01T17:00:14+00:00"
-    },
-    {
-      "id": "rss-aa9e4790403b9a7a5bdb7558",
-      "source": "Хабр",
-      "category": "Технологии и искусственный интеллект",
-      "title": "Выпуск обновления FreeRDP 3.34",
-      "image": "",
-      "summary": "В конце ноября 2026 года состоялся выпуск открытого проекта FreeRDP 3.34, включающий ​ ​​экспериментальную поддержку кодеков AV2 и HEVC, а также усиление мер безопасности в проекте из‑за распространения ИИ. Это реализация протокола удалённого рабочего стола Microsoft (Remote Desktop Protocol — RDP), опубликованная на GitHub под лицензией Apache License 2.0. Исходный код проекта написан на С и С++. Разработка решения ведётся более 15 лет. Стабильная версия FreeRDP 3.20 вышла в декабре 2025 года.",
-      "url": "https://habr.com/ru/articles/1114522/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114522",
-      "time": "02.12.2026",
-      "published": "2026-12-02T04:04:47+00:00"
-    },
-    {
-      "id": "rss-29bdacc3aa28617398457b5d",
-      "source": "Лента.ру",
-      "category": "Путешествия и интересные места",
-      "title": "Турецкие отели предложат россиянам скидки на летний отдых до 60 процентов",
-      "image": "https://icdn.lenta.ru/images/2026/12/01/13/20261201132419482/pic_f16eb4981091a1f4f7e6c20aa9f324df.jpg",
-      "summary": "Подробнее в оригинальной публикации.",
-      "url": "https://lenta.ru/news/2026/12/01/turetskie-oteli-predlozhat-rossiyanam-skidki-na-letniy-otdyh-do-60-protsentov/",
-      "time": "01.12.2026",
-      "published": "2026-12-01T16:06:00+00:00"
-    },
-    {
-      "id": "rss-07abac451fe5047e19f95ed1",
-      "source": "Лента.ру",
-      "category": "Кино, сериалы и культура",
-      "title": "Кончаловский оценил шансы ИИ полностью заменить людей в киноиндустрии",
-      "image": "https://icdn.lenta.ru/assets/webpack/images/lenta_og.8735b949.png",
-      "summary": "Подробнее в оригинальной публикации.",
-      "url": "https://lenta.ru/news/2026/12/02/konchalovskiy-otsenil-shansy-ii-polnostyu-zamenit-lyudey-v-kinoindustrii/",
-      "time": "02.12.2026",
-      "published": "2026-12-02T02:46:00+00:00"
-    },
-    {
-      "id": "rss-0cd4547418931201773f93ab",
-      "source": "Лента.ру",
-      "category": "Юмор и необычные события",
-      "title": "Степанов рассказал о неожиданной связи командования НАТО с Третьим рейхом",
-      "image": "https://icdn.lenta.ru/images/2026/12/02/07/20261202070447180/pic_84aceb77ca8c59616c517cbf2e7f14f2.jpg",
-      "summary": "Подробнее в оригинальной публикации.",
-      "url": "https://lenta.ru/news/2026/12/02/stepanov-rasskazal-o-neozhidannoy-svyazi-komandovaniya-nato-s-tretim-reyhom/",
-      "time": "02.12.2026",
-      "published": "2026-12-02T04:06:37+00:00"
-    },
-    {
-      "id": "rss-54bdfe6e8e7ef7fc7d5234eb",
-      "source": "Лента.ру",
-      "category": "Здоровье и образ жизни",
-      "title": "Врач назвал полезные для вен виды спорта",
-      "image": "https://icdn.lenta.ru/images/2026/12/01/19/20261201194556253/pic_4c4c61521d9f8979f85e629c6e5facba.jpg",
-      "summary": "Подробнее в оригинальной публикации.",
-      "url": "https://lenta.ru/news/2026/12/01/vrach-nazval-poleznye-dlya-ven-vidy-sporta/",
-      "time": "02.12.2026",
-      "published": "2026-12-02T04:13:07+00:00"
-    },
-    {
       "id": "rss-d73a75d1f3d37913f15686f9",
       "source": "РИА Новости",
       "category": "Интересные факты",
@@ -835,94 +487,6 @@
       "url": "https://ria.ru/20261202/nauka-2135230929.html",
       "time": "02.12.2026",
       "published": "2026-12-02T05:00:00+00:00"
-    },
-    {
-      "id": "rss-9dd0922503dbc565efc4abfc",
-      "source": "Интерфакс",
-      "category": "Политика и мировые события",
-      "title": "Что случилось этой ночью: среда, 2 декабря",
-      "image": "",
-      "summary": "Краткая сводка событий, произошедших к утру:- Джаред Кушнер и Стив Уиткофф на закрытом брифинге в комитете Сената по международным отношениям проинформировали законодателей о ходе дипломатических усилий по украинскому урегулированию.",
-      "url": "https://www.interfax.ru/world/1132760",
-      "time": "02.12.2026",
-      "published": "2026-12-02T04:30:00+00:00"
-    },
-    {
-      "id": "rss-6bfbe7a0525bd7494448e8f0",
-      "source": "РБК",
-      "category": "Политика и мировые события",
-      "title": "В Словакии рассказали об отношении к запрету на выдачу виз россиянам",
-      "image": "",
-      "summary": "Словакия выступает против полного прекращения выдачи туристических виз россиянам, предпочитая рассматривать каждое заявление отдельно, заявил вице-спикер парламента республики Тибор Гашпар газете «Известия».",
-      "url": "https://www.rbc.ru/rbcfreenews/6b0f8c0228423d6a63017af0",
-      "time": "02.12.2026",
-      "published": "2026-12-02T04:19:38+00:00"
-    },
-    {
-      "id": "rss-b70d7d53fb951493eeb89b62",
-      "source": "Psychologies",
-      "category": "Психология и отношения",
-      "title": "«Моя жизнь настолько безрадостная, что мне ее не жалко»: женщины в Сети рассказали, как они поняли, что потеряли себя в браке",
-      "image": "https://n1s1.hsmedia.ru/1e/63/12/1e6312bf2b22f2574c79a7d15da15d9f/1709x1282_0xYHBHyqL9_9949377438261587244.jpg",
-      "summary": "Иногда перемены происходят так постепенно, что заметить их удается лишь спустя годы. В какой-то момент собственные мечты оказываются забыты, а привычная жизнь строится исключительно вокруг другого человека. Но как понять, что компромиссы зашли слишком далеко? Собрали реальные истории.",
-      "url": "https://www.psychologies.ru/articles/moya-zhizn-nastolko-bezradostnaya-chto-mne-ee-ne-zhalko-zhenshiny-v-seti-rasskazali-kak-oni-ponyali/",
-      "time": "02.12.2026",
-      "published": "2026-12-02T21:35:00+00:00"
-    },
-    {
-      "id": "rss-2831afdd1bcd1b1e953a7ca5",
-      "source": "Psychologies",
-      "category": "Психология и отношения",
-      "title": "Мы любим друг друга, но отношения не складываются: почему одной любви недостаточно?",
-      "image": "https://n1s1.hsmedia.ru/b7/26/96/b72696f368c280c3d5eda764561272cc/1440x1080_0xgP6FJSv9_0808341493415430346.jpg",
-      "summary": "Сегодня у нас гораздо больше возможностей встретить подходящего человека, узнать его интересы, взгляды и жизненные планы. Почему же правильный выбор и сильная влюбленность не гарантируют счастливого брака? Почему партнеры, которые когда-то выбрали друг друга по любви, со временем оказываются в череде конфликтов и разочарований? И можно ли научиться строить отношения, в которых обоим хорошо?",
-      "url": "https://www.psychologies.ru/articles/my-lyubim-drug-druga-no-otnosheniya-ne-skladyvayutsya-pochemu-odnoi-lyubvi-nedostatochno/",
-      "time": "02.12.2026",
-      "published": "2026-12-02T15:00:00+00:00"
-    },
-    {
-      "id": "rss-5c03ce595ed5072aa5aed111",
-      "source": "Хабр",
-      "category": "Технологии и искусственный интеллект",
-      "title": "ИИ-вытрезвитель: код, который никто не понимает, системы, которыми никто не владеет",
-      "image": "",
-      "summary": "Изменилась ли роль инженера ПО в 2026 году концептуально? Агенты пишут код быстрее любого человека, и кажется, что профессия меняется на глазах. Короткий ответ: нет. Изменилось другое: понимание системы перестало появляться само собой. Чтобы объяснить этот ответ, сначала нужно определить, в чём эта роль вообще состоит.",
-      "url": "https://habr.com/ru/articles/1115312/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115312",
-      "time": "03.12.2026",
-      "published": "2026-12-03T04:53:34+00:00"
-    },
-    {
-      "id": "rss-05881409092e9f6eb585afff",
-      "source": "Хабр",
-      "category": "Технологии и искусственный интеллект",
-      "title": "Инструменты для сушильщика карандашной дощечки 3-го разряда",
-      "image": "",
-      "summary": "TL;DR: Вторая часть серии заметок о жизни и ИИ: от поддона с карандашными дощечками до оркестратора с агентами — и что на каждой ступеньке делают инструменты. Привет, Хабр! Меня зовут Альберт, и я сушильщик карандашной дощечки программист. В прошлой статье мы разобрали агентский цикл — вещь, в общем-то, довольно простую: подумал, сделал, посмотрел, что вышло, подумал ещё раз. Но работа без нужных инструментов — ничто: модель, которой нечем действовать, если ей не ограничить бюджет, бесполезно замкнётся в своей генерации токенов. Сегодня, как и в прошлый раз, после небольшого вступления, мы об этом и попытаемся поговорить.",
-      "url": "https://habr.com/ru/articles/1115310/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115310",
-      "time": "03.12.2026",
-      "published": "2026-12-03T04:29:41+00:00"
-    },
-    {
-      "id": "rss-fec62fad6baeb950a0594a64",
-      "source": "Лайфхакер",
-      "category": "Здоровье и образ жизни",
-      "title": "Эту пушистую ёлку купили больше 3 000 раз — и почти все остались в восторге",
-      "image": "",
-      "summary": "Её веточки здорово имитируют настоящую хвою и не блестят дешёвым пластиком.",
-      "url": "https://lifehacker.ru/litaya-novogodnyaya-yolka/",
-      "time": "02.12.2026",
-      "published": "2026-12-02T17:36:32+00:00"
-    },
-    {
-      "id": "rss-4f904765ac8f573d2b16a865",
-      "source": "Лайфхакер",
-      "category": "Здоровье и образ жизни",
-      "title": "В Strava назвали главные тренды в тренировках в 2026 году",
-      "image": "",
-      "summary": "Силовые нагрузки впервые обошли кардио, так как зумеры всё чаще думают о долгосрочном здоровье.",
-      "url": "https://lifehacker.ru/v-strava-nazvali-glavnye-trendy-v-trenirovkax-v-2026-godu/",
-      "time": "01.12.2026",
-      "published": "2026-12-01T14:10:02+00:00"
     },
     {
       "id": "rss-5f01c26b3f1635a7b4a65863",
@@ -945,28 +509,6 @@
       "url": "https://lifehacker.ru/menyu-na-novyj-god/",
       "time": "02.12.2026",
       "published": "2026-12-02T15:00:00+00:00"
-    },
-    {
-      "id": "rss-485bf2d800f34d1fc47eabdd",
-      "source": "Интерфакс",
-      "category": "Политика и мировые события",
-      "title": "США решили не приглашать глав МВФ и Всемирного банка для участия в саммите G20",
-      "image": "",
-      "summary": "Администрация президента США Дональда Трампа не будет приглашать глав Международного валютного фонда Кристалину Георгиеву и президента Всемирного банка Аджая Бангу на предстоящий саммит G20, сообщает Bloomberg со ссылкой на осведомленные источники.",
-      "url": "https://www.interfax.ru/world/1133046",
-      "time": "03.12.2026",
-      "published": "2026-12-03T05:00:00+00:00"
-    },
-    {
-      "id": "rss-2957ef776c8603d4159ccd05",
-      "source": "Интерфакс",
-      "category": "Политика и мировые события",
-      "title": "Министром промышленности и строительства Казахстана назначен бывший аким Булекпаев",
-      "image": "",
-      "summary": "Вице-премьером - министром промышленности и строительства Казахстана назначен Ермаганбет Булекпаев, сообщила пресс-служба президента республики в четверг.\"Указом главы государства Булекпаев Ермаганбет Кабдулович назначен заместителем премьер-министра - министром промышленности и строительства Республики Казахстан, он освобожден от должности акима Карагандинской области\", - говорится в сообщении пресс-службы.",
-      "url": "https://www.interfax.ru/world/1133044",
-      "time": "03.12.2026",
-      "published": "2026-12-03T04:46:00+00:00"
     },
     {
       "id": "rss-bbb96636816b8a16b95161d2",
@@ -1035,28 +577,6 @@
       "published": "2026-12-02T14:49:58+00:00"
     },
     {
-      "id": "rss-d766f84acdf33f1f17385b82",
-      "source": "Film.ru",
-      "category": "Кино и сериалы",
-      "title": "Трейлер Жена и Пес Гая Ричи",
-      "image": "",
-      "summary": "В Сети стал доступен официальный трейлер фильма «Жена и Пес». Новый проект режиссера Гая Ричи выйдет на российские экраны 11 февраля 2027 года. По сюжету, Флоренс Фэрбенк получает в наследство огромное семейное состояние. Деньгами хочет также завладеть брат Флоренс, недавно вышедший из тюрьмы. В целях защиты женщина нанимает телохранителя, бывшего криминального авторитета. Рейтинг всех фильмов и сериалов Гая Ричи — от худшего к лучшему В ленте снимались Бенедикт Камбербэтч, Розамунд Пайк, Энтони Хопкинс, Джеймс Нортон и др.",
-      "url": "https://www.film.ru/news/treyler-zhena-i-pes-gaya-richi",
-      "time": "02.12.2026",
-      "published": "2026-12-02T14:35:55+00:00"
-    },
-    {
-      "id": "rss-ed3423fde6d2cde169512eef",
-      "source": "DTF",
-      "category": "Игры",
-      "title": "Xbox обновила систему выдачи ревью-копий игр на своих консолях",
-      "image": "https://leonardo.osnova.io/d64c2a69-7808-5335-b8b5-21ab6e0e531f/",
-      "summary": "Компания также представила ряд инструментов для «упрощения разработки».",
-      "url": "https://dtf.ru/gameindustry/5450248-xbox-obnovila-sistemu-vydachi-revju-kopij-igr?from=rss",
-      "time": "02.12.2026",
-      "published": "2026-12-02T20:06:14+00:00"
-    },
-    {
       "id": "rss-9b3b7a2d3c9c0198c9367578",
       "source": "Хабр",
       "category": "Технологии",
@@ -1121,28 +641,6 @@
       "url": "https://nplus1.ru/news/2026/12/02/siberian-gene-flow",
       "time": "02.12.2026",
       "published": "2026-12-02T16:00:00+00:00"
-    },
-    {
-      "id": "rss-eaffaaadf75c8b862abf5ec9",
-      "source": "Коммерсантъ",
-      "category": "Политика",
-      "title": "Каллас допустила территориальные уступки Украины ради мира",
-      "image": "https://im2.kommersant.ru/Issues.photo2/NEWS/2026/12/03/KMO_208057_00022_1_t219_104426.jpg",
-      "summary": "Украине, возможно, придется отказаться от части территорий ради урегулирования конфликта с Россией. Об этом заявила глава евродипломатии Кая Каллас в интервью Bloomberg.",
-      "url": "https://www.kommersant.ru/doc/9148616",
-      "time": "03.12.2026",
-      "published": "2026-12-03T07:27:16+00:00"
-    },
-    {
-      "id": "rss-2a3e8c87ce30664058540248",
-      "source": "NEWS.am",
-      "category": "Армения",
-      "title": "Власти могут изменить законы, касающиеся свидетелей, осужденных и лишенных свободы лиц",
-      "image": "https://news.am/storage/media/26/12/03/D6A3dLooDuESnFFI.webp",
-      "summary": "Одобрен законопроект о внесении изменений в Уголовно-процессуальный кодекс. Соответствующее решение 3 декабря принято на заседании Правительства Армении. В частности, в случае принятия законопроекта находящиеся по решению суда в неволе лица могут не прилагать электронную версию жалобы (электронный носитель) при подаче жалобы в бумажной версии. Отмечается, что требование о наличии у лица электронной версии может привести к непропорциональному ограничению его права на судебную защиту в силу объективных причин, в частности, отсутствия доступа к техническим средствам....",
-      "url": "https://news.am/ru/news/1078786",
-      "time": "03.12.2026",
-      "published": "2026-12-03T07:26:10+00:00"
     },
     {
       "id": "rss-cda3a19b0a1be56845583859",
@@ -1255,17 +753,6 @@
       "published": "2026-12-03T13:45:11+00:00"
     },
     {
-      "id": "rss-6ab6fcb8abb56a7be3fad1af",
-      "source": "DTF",
-      "category": "Игры",
-      "title": "Critical Role объявила о работе над полнометражным игровым фильмом",
-      "image": "https://leonardo.osnova.io/4a6a3f2f-d972-5046-b02e-5ed8a681f0f3/",
-      "summary": "Действие картины развернётся во вселенной Экзандрия.",
-      "url": "https://dtf.ru/cinema/5452037-critical-role-igrovoy-film-ekzandriya?from=rss",
-      "time": "03.12.2026",
-      "published": "2026-12-03T17:27:31+00:00"
-    },
-    {
       "id": "rss-1e16f5704560808b6f18119d",
       "source": "Хабр",
       "category": "Технологии",
@@ -1330,28 +817,6 @@
       "url": "https://knife.media/32-goda-60-kg-karera-v-izdatelstve-pochemu-nam-vnushali-chto-bridzhit-dzhons-neudachnicza/",
       "time": "03.12.2026",
       "published": "2026-12-03T07:26:05+00:00"
-    },
-    {
-      "id": "rss-ce8d90f86356e286b4f39fc0",
-      "source": "Коммерсантъ",
-      "category": "Политика",
-      "title": "Власти штата Нью-Джерси развернули танкеры с российским дизелем",
-      "image": "",
-      "summary": "Губернатор Нью-Джерси, демократ Мики Шеррилл заявила, что власти штата не допустили захода в местные порты танкеров с российским дизельным топливом, которые направлялись в США. По ее словам, два судна после действий местной администрации отправились «в другие пункты назначения», а третий «больше не направляется к Восточному побережью».",
-      "url": "https://www.kommersant.ru/doc/9149374",
-      "time": "04.12.2026",
-      "published": "2026-12-04T00:32:45+00:00"
-    },
-    {
-      "id": "rss-2b4864a44468da5a50a7f713",
-      "source": "Sputnik Армения",
-      "category": "Армения",
-      "title": "Пашинян боится оказаться в положении Януковича: политолог о визите в Москву",
-      "image": "https://cdn.am.imgsputniknews.ru/img/07ea/0c/02/110023961_0:0:3328:1873_600x0_80_0_0_93e63b587136aa1af2aff22e8aeb2820.jpg",
-      "summary": "Эксперт Ерванд Бозоян в беседе со Sputnik Армения проанализировал визит армянского премьер-министра в Москву.",
-      "url": "https://am.sputniknews.ru/20261203/pashinyan-boitsya-okazatsya-v-polozhenii-yanukovicha-politolog-o-vizite-v-moskvu-110063543.html",
-      "time": "03.12.2026",
-      "published": "2026-12-03T18:55:47+00:00"
     },
     {
       "id": "rss-5df055c0f5e8a6821c109d41",
@@ -1453,17 +918,6 @@
       "published": "2026-12-04T17:56:55+00:00"
     },
     {
-      "id": "rss-0c469c6c794ce30f6ed75d50",
-      "source": "StopGame",
-      "category": "Игры",
-      "title": "Big Walk, GTA VI, Control Resonant и другие игры года по версии The New York Times",
-      "image": "https://images.stopgame.ru/news/2026/12/05/z3-GqRk-.jpg",
-      "summary": "Издание The New York Times подвело итоги 2026-го игрового года.",
-      "url": "https://stopgame.ru/newsdata/73760/big_walk_gta_vi_control_resonant_i_drugie_igry_goda_po_versii_the_new_york_times",
-      "time": "04.12.2026",
-      "published": "2026-12-04T21:28:02+00:00"
-    },
-    {
       "id": "rss-1aa5d21ff6e66ba673f25f3f",
       "source": "Хабр",
       "category": "Технологии",
@@ -1508,17 +962,6 @@
       "published": "2026-12-04T12:37:00+00:00"
     },
     {
-      "id": "rss-9d4e352744d1dc243d395865",
-      "source": "Лента.ру",
-      "category": "Интересные факты",
-      "title": "Путин не поедет в США на саммит «Большой двадцатки». Почему Трамп неоднократно и настойчиво звал российского президента в Майами?",
-      "image": "https://icdn.lenta.ru/images/2026/12/04/22/20261204223856434/pic_f78af0c50473adeb0170f1d930c7cd46.jpg",
-      "summary": "Подробнее в оригинальной публикации.",
-      "url": "https://lenta.ru/news/2026/12/04/long-putin-ne-poedet-v-ssha-na-sammit-bolshoy-dvadtsatki-pochemu-tramp-neodnokratno-i-nastoychivo-zval-rossiyskogo-prezidenta-v-mayami/",
-      "time": "04.12.2026",
-      "published": "2026-12-04T20:35:00+00:00"
-    },
-    {
       "id": "rss-78a3f59d63fef039d06faf4a",
       "source": "Лайфхакер",
       "category": "Интересные факты",
@@ -1528,17 +971,6 @@
       "url": "https://lifehacker.ru/ochen-skazochnye-dela-film-2026/",
       "time": "04.12.2026",
       "published": "2026-12-04T17:00:02+00:00"
-    },
-    {
-      "id": "rss-83b12dbd4952cadb50ae8329",
-      "source": "Коммерсантъ",
-      "category": "Политика",
-      "title": "Россия не станет закрывать погранпереходы в ответ на закрытие границы Эстонией",
-      "image": "",
-      "summary": "Российская сторона не планирует приостанавливать работу своих КПП в ответ на закрытие границы Эстонией. Об этом сообщил «РИА Новостям» заместитель министра иностранных дел России Дмитрий Любинский.",
-      "url": "https://www.kommersant.ru/doc/9164295",
-      "time": "05.12.2026",
-      "published": "2026-12-05T01:06:35+00:00"
     },
     {
       "id": "rss-f467cb4443a5695701cf2dde",
@@ -1607,17 +1039,6 @@
       "published": "2026-12-05T14:30:13+00:00"
     },
     {
-      "id": "rss-266e812595f9ae6342317d49",
-      "source": "StopGame",
-      "category": "Игры",
-      "title": "Гейм-директор Crusader Kings III признался, что использовал ИИ для написания текстов",
-      "image": "https://images.stopgame.ru/news/2026/12/05/cNU7Fy64Y.jpg",
-      "summary": "Гейм-директор Crusader Kings III Александр Ольтнер (Alexander Oltner) взял на себя ответственность за неудачные тексты из дополнения Silk and Silver.",
-      "url": "https://stopgame.ru/newsdata/73764/geym_direktor_crusader_kings_iii_priznalsya_chto_ispolzoval_ii_dlya_napisaniya_tekstov",
-      "time": "05.12.2026",
-      "published": "2026-12-05T18:11:10+00:00"
-    },
-    {
       "id": "rss-536dab76b2269b0425fddec7",
       "source": "Хабр",
       "category": "Технологии",
@@ -1651,17 +1072,6 @@
       "published": "2026-12-04T07:20:38+00:00"
     },
     {
-      "id": "rss-78909cf2493a539e9cf77d86",
-      "source": "Лента.ру",
-      "category": "Животные и природа",
-      "title": "Лавров высказался об обсуждении Ирана и Украины на саммите в Китае",
-      "image": "https://icdn.lenta.ru/images/2026/12/05/17/20261205175144648/pic_bf217f3f617e21128ca9fec828d8f7c7.jpg",
-      "summary": "Подробнее в оригинальной публикации.",
-      "url": "https://lenta.ru/news/2026/12/05/lavrov-vyskazalsya-ob-obsuzhdenii-irana-i-ukrainy-na-sammite-v-kitae/",
-      "time": "05.12.2026",
-      "published": "2026-12-05T14:53:00+00:00"
-    },
-    {
       "id": "rss-a3ee7cce01ab5ef9d59fb29a",
       "source": "N + 1",
       "category": "Интересные факты",
@@ -1682,28 +1092,6 @@
       "url": "https://lenta.ru/news/2026/12/05/long-sami-malo-chto-delayut-putin-rasskazal-otkuda-vsu-berut-detali-dlya-dronov/",
       "time": "05.12.2026",
       "published": "2026-12-05T21:30:00+00:00"
-    },
-    {
-      "id": "rss-107ee1bfc74acd012b74141f",
-      "source": "Коммерсантъ",
-      "category": "Политика",
-      "title": "Глава MI6: Британия не собирается наносить стратегическое поражение России",
-      "image": "",
-      "summary": "Руководитель Секретной разведывательной службы Великобритании (MI6) Блейз Метревели заявила, что Запад не находится на «неизбежном пути к крупному конфликту» с Россией. Об этом она заявила на форуме в Дохе, где обсуждаются вопросы мировой политики, дипломатии и безопасности.",
-      "url": "https://www.kommersant.ru/doc/9164545",
-      "time": "06.12.2026",
-      "published": "2026-12-06T03:57:13+00:00"
-    },
-    {
-      "id": "rss-6024c93d93a93f9ffd437e41",
-      "source": "NEWS.am",
-      "category": "Армения",
-      "title": "Нарек Карапетян: Народ, мы должны поднять шум против нового требования Азербайджана",
-      "image": "https://i.ytimg.com/vi/v-NSNXLdQE4/hqdefault.jpg",
-      "summary": "Лидер парламентской фракции «Сильная Армения» Нарек Карапетян призвал граждан направить обращения в посольство США в Армении и потребовать публично отреагировать на заявления о правах так называемых «западных азербайджанцев». По его словам, подобная риторика может стать основанием для выдвижения новых требований к Еревану со стороны Баку. Карапетян напомнил, что 29 ноября премьер-министр Армении Никол Пашинян заявил об отсутствии оснований ожидать новых требований со стороны Азербайджана. Однако, как напомнил политик, спустя несколько дней президент Азербайджана...",
-      "url": "https://news.am/ru/news/1079345",
-      "time": "05.12.2026",
-      "published": "2026-12-05T18:41:00+00:00"
     },
     {
       "id": "rss-18e81597c52f8a197027473f",
@@ -1794,17 +1182,6 @@
       "published": "2026-12-06T12:42:42+00:00"
     },
     {
-      "id": "rss-f2a05ce68480014227837426",
-      "source": "StopGame",
-      "category": "Игры",
-      "title": "Для LEGO PlayStation выпустят устройство, позволяющее запускать игры",
-      "image": "https://images.stopgame.ru/news/2026/12/04/SAiq4U4lT.jpg",
-      "summary": "Ранее в этом году вышла LEGO PlayStation — реплика оригинальной консоли 1994 года. Как и другие наборы LEGO, LEGO PlayStation не умеет запускать игры. Компания Substance Labs решила это досадное недоразумение исправить с помощью BrickStation — небольшого устройства, которое превращает игрушечную консоль в полноценную игровую систему.",
-      "url": "https://stopgame.ru/newsdata/73757/dlya_lego_playstation_vypustyat_ustroystvo_pozvolyayuschee_zapuskat_igry",
-      "time": "04.12.2026",
-      "published": "2026-12-04T18:24:21+00:00"
-    },
-    {
       "id": "rss-f190fa819f60d86b18273e84",
       "source": "3DNews",
       "category": "Технологии",
@@ -1871,28 +1248,6 @@
       "published": "2026-12-06T23:01:00+00:00"
     },
     {
-      "id": "rss-8dd8c97b6e94c35861e7460b",
-      "source": "Коммерсантъ",
-      "category": "Политика",
-      "title": "Kyodo: Пентагон недоволен пятилетним планом оборонных расходов Японии",
-      "image": "",
-      "summary": "Минобороны США выразило недовольство запланированным объемом оборонных расходов Японии на следующие пять лет на закрытой встрече с японскими представителями в конце ноября. Об этом со ссылкой на дипломатические источники сообщает Kyodo News.",
-      "url": "https://www.kommersant.ru/doc/9164881",
-      "time": "07.12.2026",
-      "published": "2026-12-07T04:15:52+00:00"
-    },
-    {
-      "id": "rss-3fb25bf5c3f6cf66d73e9fbf",
-      "source": "NEWS.am",
-      "category": "Армения",
-      "title": "Пашиняна в аэропорту встретила государственный министр юстиции Иордании",
-      "image": "https://news.am/storage/media/26/12/06/LP1gGpCVQA8GNTtl.webp",
-      "summary": "Премьер-министр Армении Никол Пашинян прибыл с рабочим визитом в Иорданское Хашимитское Королевство. В международном аэропорту Аммана премьер-министра Армении встретила государственный министр юстиции Иордании Нэнси Намрука. 7 декабря премьер-министр примет участие в международной конференции высокого уровня «Гуманность...",
-      "url": "https://news.am/ru/news/1079478",
-      "time": "06.12.2026",
-      "published": "2026-12-06T19:52:51+00:00"
-    },
-    {
       "id": "rss-f6b7677c1e1bf057b3c636db",
       "source": "Psychologies",
       "category": "Тесты и викторины",
@@ -1902,6 +1257,270 @@
       "url": "https://www.psychologies.ru/wellbeing/test-vyberite-krolichyu-noru-a-my-rasskazhem-kakaya-strana-chudes-skryta-v-vashei-dushe/",
       "time": "06.12.2026",
       "published": "2026-12-06T03:00:18+00:00"
+    },
+    {
+      "id": "rss-90e827f2c09a8cf7ed194047",
+      "source": "Горящая изба",
+      "category": "Психология",
+      "title": "Кто такие оптимисты и может ли навредить привычка видеть во всём позитив",
+      "image": "",
+      "summary": "Принято считать, что оптимисты — это такие позитивные и добродушные люди, которые никогда не унывают. Но что скрывает вторая, тёмная сторона этой черты…",
+      "url": "https://burninghut.ru/kto-takie-optimisty/",
+      "time": "07.12.2026",
+      "published": "2026-12-07T06:00:00+00:00"
+    },
+    {
+      "id": "rss-c0964051ad5ee518312ea33c",
+      "source": "Элементы",
+      "category": "Психология",
+      "title": "Оксилипиновая сигнализация эволюционно связана с многоклеточностью",
+      "image": "",
+      "summary": "Оксилипиновая сигнализация много раз независимо возникала вместе с многоклеточностью. Многоклеточность буквально требует оксилипинов — но почему? Это может быть связано с общими механизмами повреждения мембран клетки, которые могли ещё до появления многоклеточности и специфических ферментов сделать оксилипины сигналами стресса.",
+      "url": "https://elementy.ru/novosti_nauki/434446/Oksilipinovaya_signalizatsiya_evolyutsionno_svyazana_s_mnogokletochnostyu",
+      "time": "07.12.2026",
+      "published": "2026-12-07T05:59:00+00:00"
+    },
+    {
+      "id": "rss-343facbe76bb7a372ddeedc5",
+      "source": "ТехИнсайдер",
+      "category": "Тесты и викторины",
+      "title": "Какие качества выделяют вас среди других людей? Ответ подскажет этот визуальный тест",
+      "image": "https://images.techinsider.ru/upload/img_cache/525/525cfa9e3c6c9f32893bf5a3ac03fada_ce_2560x1707x0x107.jpg",
+      "summary": "Если бы вас попросили назвать три своих лучших качества, смогли бы вы ответить без долгих раздумий? Как ни странно, многим людям гораздо проще перечислить собственные недостатки, чем рассказать о достоинствах. Мы привыкаем воспринимать свои сильные стороны как нечто само собой разумеющееся и перестаем придавать им особое значение.",
+      "url": "https://www.techinsider.ru/popmem/1751081-kakie-kachestva-vydelyayut-vas-sredi-drugih-lyudei-otvet-podskajet-etot-vizualnyi-test/",
+      "time": "06.12.2026",
+      "published": "2026-12-06T04:30:00+00:00"
+    },
+    {
+      "id": "rss-6327f7957ba54a67d68ebe52",
+      "source": "Arzamas",
+      "category": "Тесты и викторины",
+      "title": "Лотерея или молоко: угадайте товар с рекламного плаката ар-нуво • Журнал",
+      "image": "",
+      "summary": "Ар-нуво, или модерн, — эпоха инноваций, и именно плакат стал особым инструментом рекламы нового образа жизни. Посмотрите на изображения и попробуйте угадать, что именно они рекламируют.",
+      "url": "https://arzamas.academy/mag/1427-lottery?utm_campaign=mag_rss&utm_medium=rss&utm_source=rss_link",
+      "time": "02.12.2026",
+      "published": "2026-12-02T10:52:33+00:00"
+    },
+    {
+      "id": "rss-74a9956d5a15e2a250aad75a",
+      "source": "Лайфхакер",
+      "category": "Тесты и викторины",
+      "title": "ТЕСТ: Сможет ли ваш бизнес пережить атаку киберзомби?",
+      "image": "",
+      "summary": "В цифровом мире начался апокалипсис. Киберзомби бродят по Сети, ищут слабые места в коде и атакуют бизнес в самый уязвимый момент. Пройдите тест от Т2 и узнайте, готова ли ваша компания к встрече с цифровой угрозой, которая уже подстерегает ваш сайт, и как обезопасить себя за несколько минут.",
+      "url": "https://lifehacker.ru/test-ataka-kiberzombi/",
+      "time": "06.10.2026",
+      "published": "2026-10-06T13:04:04+00:00"
+    },
+    {
+      "id": "rss-bc6873ae03e01bd67a8db016",
+      "source": "Arzamas",
+      "category": "Тесты и викторины",
+      "title": "Михаил Булгаков или Фрида Кало? Угадайте, кто написал это письмо • Журнал",
+      "image": "",
+      "summary": "«Вот и все, теперь пусть меня изрубят на куски». Признания в любви бывают разными — как нежными, так и яростными. Пройдите тест и попробуйте угадать автора любовного послания или его адресата.",
+      "url": "https://arzamas.academy/mag/1403-loveletters?utm_campaign=mag_rss&utm_medium=rss&utm_source=rss_link",
+      "time": "02.12.2026",
+      "published": "2026-12-02T10:52:07+00:00"
+    },
+    {
+      "id": "rss-e541a544866fa6545a4849b2",
+      "source": "МедПортал",
+      "category": "Медицина и здоровье",
+      "title": "В России зарегистрирован препарат пиротиниб для лечения пациенток с HER2-положительным раком молочной железы",
+      "image": "",
+      "summary": "Минздрав России зарегистрировал оригинальный препарат пиротиниб для лечения HER2-положительного метастатического рака молочной железы (мРМЖ). Новая терапевтическая опция расширяет возможности эффективного контроля над этой агрессивной формой заболевания¹˒²˒³. Препарат будет поставляться, а в последующем производиться компанией «Петровакс Фарм».",
+      "url": "https://medportal.ru/mednovosti/v-rossii-zaregistrirovan-preparat-pirotinib-dlya-lecheniya-patsi/",
+      "time": "03.12.2026",
+      "published": "2026-12-03T10:41:54+00:00"
+    },
+    {
+      "id": "rss-1b3eb4909c8629877f5559e4",
+      "source": "Hi-News",
+      "category": "Медицина и здоровье",
+      "title": "Как ходить в гололёд и не падать: помогут даже обычные носки",
+      "image": "",
+      "summary": "Сделать обувь менее скользкой на льду можно! Некоторые народные лайфхаки проверены учёными, а другие лишь портят подошву. Разбираемся, как ходить в гололёд уверенно и какие хитрости помогут устоять на льду.",
+      "url": "https://hi-news.ru/eto-interesno/kak-hodit-v-gololyod-i-ne-padat-dazhe-esli-obuv-skolzit.html",
+      "time": "06.12.2026",
+      "published": "2026-12-06T17:00:33+00:00"
+    },
+    {
+      "id": "rss-af2f4aac8e912a3f453959e7",
+      "source": "МедПортал",
+      "category": "Медицина и здоровье",
+      "title": "Это не простатит: как мужчине распознать синдром хронической тазовой боли",
+      "image": "",
+      "summary": "До 69 % мужчин с хронической тазовой болью получают антибиотики — хотя доказательств их эффективности в таких случаях нет. Такая тактика не снимает боль, но повышает риск устойчивости бактерий к лекарствам и даёт побочные эффекты. Если вы годами пытаетесь «вылечить простатит», а облегчения нет, возможно, проблема в другом. Врач-уролог сети клиник «Семейная» Виктория Борисова рассказала Медпорталу, что такое синдром хронической тазовой боли и как правильно действовать.",
+      "url": "https://medportal.ru/mednovosti/eto-ne-prostatit-kak-muzhchine-raspoznat-sindrom-hronicheskoy/",
+      "time": "03.12.2026",
+      "published": "2026-12-03T08:55:00+00:00"
+    },
+    {
+      "id": "rss-9eeae587d0cdc73d84a8b61d",
+      "source": "N + 1",
+      "category": "Медицина и здоровье",
+      "title": "Врачи описали вторую смерть от аллергии на мясо после укуса клеща",
+      "image": "https://minio.nplus1.ru/app-images/media-revisions/1162029/2d376583-8907-41d8-89cf-8e9a5341b893/6b1578a8a0f3f_cover-share.png",
+      "summary": "Врачи описали вторую смерть от аллергии на мясо после укуса клеща",
+      "url": "https://nplus1.ru/news/2026/12/07/second-death-after-beef",
+      "time": "07.12.2026",
+      "published": "2026-12-07T06:40:00+00:00"
+    },
+    {
+      "id": "rss-21e982446b8521fb3b0de477",
+      "source": "Naked Science",
+      "category": "Биология",
+      "title": "Ламантин и морская свинья независимо приобрели жесткую спину и подвижный хвост",
+      "image": "",
+      "summary": "У ламантина хвост похож на весло, у морской свиньи он заканчивается двумя лопастями. Но позвоночник у этих далеких родственников работает сходным образом: туловище сгибается мало, а при взмахе вверх или вниз сильнее всего изгибается хвост. У выдры и бобра, которые тоже хорошо плавают, биологи обнаружили совсем другую картину.",
+      "url": "https://naked-science.ru/article/biology/pozvonochnik-lamantina",
+      "time": "07.12.2026",
+      "published": "2026-12-07T04:31:00+00:00"
+    },
+    {
+      "id": "rss-db34ee3ec8eae73555d7db82",
+      "source": "Hi-News",
+      "category": "Биология",
+      "title": "Режим 90 градусов в стиральной машине: зачем он, если вещи отстирываются при 40",
+      "image": "",
+      "summary": "Стирка при 90 градусах кажется надежным способом избавиться от грязи и бактерий, но иногда она приносит больше вреда, чем пользы. Даже прочная на вид одежда может пострадать от высокой температуры, а некоторые пятна после такой обработки становится значительно труднее вывести. Рассказываем, зачем производители оставляют в стиральных машинах режим 90 градусов, когда он действительно полезен и какие ошибки лучше не совершать.",
+      "url": "https://hi-news.ru/eto-interesno/dlya-chego-v-stiralke-nuzhna-stirka-pri-90-gradusah.html",
+      "time": "05.12.2026",
+      "published": "2026-12-05T08:00:43+00:00"
+    },
+    {
+      "id": "rss-0e9cf901ebb9da30d438fa01",
+      "source": "Naked Science",
+      "category": "Биология",
+      "title": "Тихоходки пережили обезвоживание благодаря особой организации клеток",
+      "image": "",
+      "summary": "Обезвоживание — серьезное испытание для клетки: по мере потери воды меняются свойства ее внутренней среды и нарушается работа молекулярных механизмов. Однако у тихоходок некоторые клеточные процессы еще до высыхания находятся в необычном состоянии. Новое исследование показало, как эта особенность помогает клеткам сохраняться при почти полной потере воды.",
+      "url": "https://naked-science.ru/article/biology/tihohodki-perezhili-obezvozhivanie",
+      "time": "07.12.2026",
+      "published": "2026-12-07T03:47:00+00:00"
+    },
+    {
+      "id": "rss-cce4b688f46fa16f37faffab",
+      "source": "Hi-Tech Mail",
+      "category": "Научные исследования",
+      "title": "Эксперт рассказал, можно ли запрограммировать урожай",
+      "image": "https://resizer.mail.ru/p/c596034d-5bdd-526b-b633-83458469ffaa/AQAK4c2soMTONYsmyig5aP5xM4P3yhHmsh9iF6QEf0uKd-RE5VOi9_H4QWiVTw4rRdgblmOctBwZVBWiDdvQQM2gpg8.jpg",
+      "summary": "Алгоритмы уже подсказывают, когда собирать зелень и что не так с листьями, но гарантировать результат заранее пока не может никто. Эксперт рассказал, где заканчивается власть технологий и начинается биология. Искусственный интеллект уже умеет рассчитывать сроки созревания и замечать, что с растением что-то идет не так, но запрограммировать плоды с заранее заданными характеристиками пока не способен даже он. Об этом сообщил Никита Румянцев, основатель и генеральный директор AgTech-компании SkyFarm, в рамках беседы с Hi-Tech Mail. По словам эксперта, раньше на хороший урожай рассчитывали с помощью бабушкиной мудрости и внимательного…",
+      "url": "https://hi-tech.mail.ru/news/162630-ekspert-rasskazal-mozhno-li-zaprogrammirovat-urozhaj/",
+      "time": "07.12.2026",
+      "published": "2026-12-07T06:16:28+00:00"
+    },
+    {
+      "id": "rss-fa015087a688b74d395b637f",
+      "source": "Элементы",
+      "category": "Научные исследования",
+      "title": "Как красные гиганты помогают искать новые элементарные частицы",
+      "image": "",
+      "summary": "Сопоставив наблюдения шаровых звёздных скоплений с расчётами эволюции красных гигантов, российские исследователи получили самое строгое на сегодняшний день ограничение на константу взаимодействия лёгких аксионоподобных частиц с электронами, основанное на звёздной эволюции. Интересен не только сам предел, но и то, как изучение света далёких звёзд позволило физикам судить о столь слабом взаимодействии.",
+      "url": "https://elementy.ru/novosti_nauki/434445/Kak_krasnye_giganty_pomogayut_iskat_novye_elementarnye_chastitsy",
+      "time": "30.11.2026",
+      "published": "2026-11-30T05:34:00+00:00"
+    },
+    {
+      "id": "rss-a47a5b01bff814cb98b747ea",
+      "source": "Hi-Tech Mail",
+      "category": "Научные исследования",
+      "title": "Сбой интернета Мегафон сегодня, 7 декабря: почему не работает и что делать",
+      "image": "https://resizer.mail.ru/p/d416a453-2605-59ff-b4d9-e5e828153562/AQAKWtC9zXKc-Fjj3Z1MrzsTb2zmfvPRVpiza4NF9PlsEryw-m-7flePmFNWZY_yduM5mkLLc9_GkUVi7ug4gf9LymA.jpg",
+      "summary": "7 декабря в сети Мегафон зафиксированы сбои: у абонентов отсутствует мобильный интернет и не проходят звонки. Разбираемся, почему возникли проблемы и что с этим можно сделать. Где не работает Мегафон сегодня По данным сервиса мониторинга detector404, жалобы на сеть Мегафон поступают из следующих регионов: Региональных данных о сбоях Мегафон не получено. Наиболее частые неполадки в сети МегаФона Общий сбой — 94%Сбой сайта — 2%Сбой мобильного приложения — 2% График сбоев в работе сети МегаФона Мониторинг фиксирует жалобы в течение всего дня. Абоненты чаще всего сообщают о нестабильном мобильном интернете и проблемах со звонками. Жалоб –…",
+      "url": "https://hi-tech.mail.ru/news/145607-chto-segodnya-s-megafon/",
+      "time": "07.12.2026",
+      "published": "2026-12-07T04:30:25+00:00"
+    },
+    {
+      "id": "rss-5f5ac46ba1eb952d78a0ab40",
+      "source": "Правила жизни",
+      "category": "История и биографии",
+      "title": "«Comedy Club обойдется без шуток о насилии»: директор ТНТ Тина Канделаки отреагировала на скандал с Джараховым",
+      "image": "https://www.pravilamag.ru/upload/img_cache/61f/61f2b06327e1d7c7927ef124ad2d8a85_ce_4789x3193x180x141.jpg",
+      "summary": "Блогеров Эльдара Джарахова и Амирана Сардарова отменяют после их историй о сексуализированном насилии.",
+      "url": "https://www.pravilamag.ru/news/society-news/05-12-2026/783629-comedy-club-oboidetsya-bez-shutok-o-nasilii-direktor-tnt-tina-kandelaki-otreagirovala-na-skandal-s-djarahovym/",
+      "time": "05.12.2026",
+      "published": "2026-12-05T11:39:00+00:00"
+    },
+    {
+      "id": "rss-d2532198f141b1c1e3afadf7",
+      "source": "ТехИнсайдер",
+      "category": "История и биографии",
+      "title": "Зачем авиадиспетчеров в СССР отправляли на европейские чемпионаты по футболу",
+      "image": "",
+      "summary": "Редакция приготовила челлендж для тех, кто увлечен историей отечественной авиации и любит интеллектуальные викторины в стиле \"Что? Где? Когда\".",
+      "url": "https://www.techinsider.ru/popmem/1750989-zachem-aviadispetcherov-v-sssr-otpravlyali-na-evropeiskie-chempionaty-po-futbolu/",
+      "time": "07.12.2026",
+      "published": "2026-12-07T02:43:00+00:00"
+    },
+    {
+      "id": "rss-a48fe6f2981e1f35fbf00315",
+      "source": "Горящая изба",
+      "category": "История и биографии",
+      "title": "Не только «Гипотеза любви»: 12 фильмов и сериалов, которые родились из фанфиков и историй с Wattpad",
+      "image": "",
+      "summary": "В этом непостоянном мире, где мировое хранилище фанфиков АО3 в любой момент могут заблокировать на неопределённое время, душа просит наивных историй про подростковую…",
+      "url": "https://burninghut.ru/filmy-i-serialy-iz-fanfikov/",
+      "time": "06.12.2026",
+      "published": "2026-12-06T10:00:00+00:00"
+    },
+    {
+      "id": "rss-ecd04f64fefbc1b4b80661cc",
+      "source": "ADME",
+      "category": "Юмор и необычные события",
+      "title": "20 историй о папах, у которых всегда есть время для безусловной заботы и милого озорства",
+      "image": "https://wl-adme.cf.tsp.li/resize/336x177/jpg/bdc/df4/913f9e5167b2f86bb6b20fd0f3.jpg",
+      "summary": "Отцы могут все: заплести косичку, смастерить за ночь поделку в школу, приготовить суши, объяснить домашку и даже научить добру. Конечно, иногда и они выкидывают финты: отправить ребенка в школу в выходной или придумать оригинальный подарок? Да не вопрос — ведь это папы! Самое главное, что, сколько бы нам ни было лет, мы всегда чувствуем их поддержку и заботу, а еще восхищаемся их непосредственностью, фантазией и чувством юмора. А папы просто рады быть рядом.",
+      "url": "https://adme.media/articles/20-istorij-o-papah-u-kotoryh-vsegda-est-vremya-dlya-bezuslovnoj-zaboty-i-milogo-ozorstva-2559243/",
+      "time": "06.12.2026",
+      "published": "2026-12-06T08:30:00+00:00"
+    },
+    {
+      "id": "rss-1e7b6b531a56bfb7d2208763",
+      "source": "ADME",
+      "category": "Юмор и необычные события",
+      "title": "10 традиционных костюмов, где каждая строчка и бусинка имеют свое значение",
+      "image": "https://wl-adme.cf.tsp.li/resize/336x177/jpg/fc6/d81/bf26a35a4289cc725217ac3e72.jpg",
+      "summary": "Женщины всегда и везде ценили красивые и изысканные наряды: в Башкирии они носили нагрудники из кораллов, марийки славились своей вышивкой, а в Карелии примеряли венцы из жемчуга. Причем некоторые детали одежды стоили дороже, чем породистые скакуны. Но самое замечательное то, что некоторые женщины до сих пор хранят и носят традиционные костюмы. А в качестве бонуса расскажу смешную историю про то, как я явилась на школьный праздник в народном сарафане.",
+      "url": "https://adme.media/articles/10-tradicionnyh-kostyumov-gde-kazhdaya-strochka-i-businka-imeyut-svoe-znachenie-2559231/",
+      "time": "05.12.2026",
+      "published": "2026-12-05T17:30:00+00:00"
+    },
+    {
+      "id": "rss-c3ab5a68abdc454f84853634",
+      "source": "N + 1",
+      "category": "Животные и природа",
+      "title": "На остатках шелка из жертвенных ям Саньсиндуя нашли следы краски",
+      "image": "https://minio.nplus1.ru/app-images/media-revisions/1162115/65324874-736b-4569-960c-241b9b4dfdf5/6b162b339fb59_cover-share.png",
+      "summary": "Китайские ученые обнаружили на фрагментах древнего шелка из жертвенных ям Саньсиндуя остатки красителей, которыми пользовались жители государства Шу приблизительно три тысячи лет назад. Исследователи выявили два минеральных пигмента: красную охру и кальцит, а также один органический, однако точное происхождение последнего определить пока не вышло. Об этом сообщается в статье, которую опубликовали в журнале Antiquity.",
+      "url": "https://nplus1.ru/news/2026/12/07/pigments-on-ancient-silk",
+      "time": "07.12.2026",
+      "published": "2026-12-07T06:30:00+00:00"
+    },
+    {
+      "id": "rss-d02d691ec98d57c90a4c5ef8",
+      "source": "Hi-Tech Mail",
+      "category": "Космос",
+      "title": "Моделирование рассказало о возможной судьбе древней оболочки Меркурия",
+      "image": "https://resizer.mail.ru/p/4da3ad44-a90a-56f5-b43f-5ed96bf6065d/AQAK3-cM5qiQc-pJ-iFPXfRDr0dDneJfxhnhb87grJ2MdDnMcnbHHeIXh9B3Hq40BN1-q73-kLcjH5HOhBN-0YRwcHM.png",
+      "summary": "Меркурий оказался настоящим космическим худышкой. Ученые выяснили, куда могла исчезнуть значительная часть его оболочки. Меркурий изначально мог быть совсем не таким, каким мы привыкли его видеть. В далеком прошлом ближайшая к Солнцу планета, вероятно, была гораздо массивнее, но затем пережила мощнейшее столкновение с другим небесным телом. Удар мог буквально сорвать с нее значительную часть внешних каменных слоев. Исследователи предложили объяснение, почему выброшенное вещество не вернулось обратно на поверхность планеты. К такому выводу ученые пришли благодаря компьютерному моделированию. Исследованием руководил Тухин Гхош (Tuhin Ghosh)…",
+      "url": "https://hi-tech.mail.ru/news/162622-modelirovanie-rasskazalo-o-vozmozhnoj-sudbe-drevnej-obolochki-merkuriya/",
+      "time": "06.12.2026",
+      "published": "2026-12-06T14:27:49+00:00"
+    },
+    {
+      "id": "rss-673a4fd4556474c2e289bc3f",
+      "source": "NEWS.am",
+      "category": "Армения",
+      "title": "Мэр Еревана: Супермаркеты не могут привозить мусор и тайком выбрасывать его в общие контейнеры",
+      "image": "https://news.am/storage/media/26/12/07/fkLnpnI19GW830jU.webp",
+      "summary": "За прошедшую неделю в Ереване было обслужено в общей сложности 11 039 мусорных контейнеров. Ежедневно обслуживались 264 контейнера, предоставленных на условиях аренды. В настоящее время идет процесс заключения договоров на предоставление в аренду еще 32 контейнеров. Об этом заявил во время селекторного совещания в мэрии Еревана 7 декабря директор организации «Вывоз мусора и санитарная очистка Еревана» Романос Сафарян. «Уборку улиц столицы осуществляли 318 сотрудников санитарной очистки. С помощью 10 самосвалов и 7 подметально-пылесосных машин были убраны улицы...",
+      "url": "https://news.am/ru/news/1079499",
+      "time": "07.12.2026",
+      "published": "2026-12-07T06:04:00+00:00"
     }
   ]
 }

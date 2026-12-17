@@ -1,22 +1,36 @@
 name: Daily news
+
 on:
   workflow_dispatch:
   schedule:
-    - cron: '17 3 * * *'
+    # GitHub Actions cron is UTC: 06:00 UTC = 09:00 Moscow time.
+    - cron: '0 6 * * *'
+
 permissions:
   contents: write
-concurrency: daily-news
+
+concurrency:
+  group: daily-news
+  cancel-in-progress: false
+
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v5
+
       - uses: actions/setup-python@v6
         with:
           python-version: '3.11'
-      - run: python3 tools/news.py
-      - run: |
+
+      - name: Refresh news with a new daily selection
+        env:
+          FORCE_REFRESH: '1'
+        run: python3 tools/news.py
+
+      - name: Publish updated news.json
+        run: |
           git config user.name 'news-bot'
           git config user.email 'news-bot@users.noreply.github.com'
           git add news.json

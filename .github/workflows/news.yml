@@ -1,15 +1,23 @@
 name: Daily news
+
 on:
   workflow_dispatch:
   schedule:
-    - cron: '0 6 * * *'
+    # 09:07 Moscow time; a few minutes after the hour reduces GitHub schedule congestion.
+    - cron: '7 9 * * *'
+      timezone: "Europe/Moscow"
+
 permissions:
   contents: write
-concurrency: daily-news
+
+concurrency:
+  group: daily-news
+  cancel-in-progress: false
+
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6

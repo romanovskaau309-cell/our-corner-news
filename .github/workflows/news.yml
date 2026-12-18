@@ -3,8 +3,8 @@ name: Daily news
 on:
   workflow_dispatch:
   schedule:
-    # 09:07 Moscow time; a few minutes after the hour reduces GitHub schedule congestion.
-    - cron: '7 9 * * *'
+    # Daily at 09:00 Moscow time.
+    - cron: '0 9 * * *'
       timezone: "Europe/Moscow"
 
 permissions:

@@ -9,7 +9,7 @@ from concurrent.futures import ThreadPoolExecutor
 from urllib.parse import urlsplit, urlunsplit, urljoin
 from zoneinfo import ZoneInfo
 
-QUOTAS = {'Психология':3,'Отношения':2,'Тесты и викторины':5,
+QUOTAS = {'Психология':3,'Отношения':2,'Тесты и викторины':7,
  'Медицина и здоровье':4,'Биология':3,'Научные исследования':3,
  'История и биографии':3,'Интересные факты':2,'Юмор и необычные события':2,
  'Кино и сериалы':2,'Культура':1,'Животные и природа':2,'Технологии':1,
@@ -20,6 +20,8 @@ SOURCES = [
  ('Лайфхакер','https://lifehacker.ru/feed/',(P,R,V,F,Q),None),
  ('Лайфхакер','https://lifehacker.ru/topics/relax/testy/feed/',(Q,),None),
  ('Psychologies','https://www.psychologies.ru/rss/',(P,R,Q,M),None),
+ ('PsyJournals','https://psyjournals.ru/rss/news.rss',(P,S,H),P),
+ ('PsyJournals: Психология и образование','https://psyjournals.ru/rss/journals/psyedu.rss',(P,S,H),P),
  ('Горящая изба','https://burninghut.ru/feed/',(P,R,K,Q,H,F),None),
  ('Нож','https://knife.media/feed/',(P,C,H,F,S),None),
  ('Кино-Театр.Ру','https://www.kino-teatr.ru/rss/news.xml',(K,),None),
@@ -63,6 +65,59 @@ DISCOVER = [
  ('Кинопоиск Медиа','https://www.kinopoisk.ru/media/',(K,H),None),
  ('Psychologies','https://www.psychologies.ru/tests/',(Q,),None),
 ]
+
+# Public listing pages for new quizzes/tests. We collect only the title and link.
+# The page path prefixes keep navigation links and unrelated articles out.
+QUIZ_PAGES = [
+ ('Psychologies — тесты','https://www.psychologies.ru/tests/','/tests/'),
+ ('QuizzClub','https://ru.quizzclub.com/quizzes/','/quizzes/'),
+ ('Factologist','https://factologist.ru/challenge','/challenge/'),
+ ('Кругозавр','https://krugozavr.ru/all-tests/s/1','/all-tests/'),
+]
+
+class QuizPageParser(HTMLParser):
+ def __init__(self):
+  super().__init__(); self.href=None; self.parts=[]; self.links=[]
+ def handle_starttag(self,tag,attrs):
+  if tag.lower()=='a':
+   a=dict(attrs); self.href=a.get('href'); self.parts=[]
+ def handle_data(self,data):
+  if self.href is not None: self.parts.append(data)
+ def handle_endtag(self,tag):
+  if tag.lower()=='a' and self.href is not None:
+   title=clean(' '.join(self.parts))
+   self.links.append((self.href,title))
+   self.href=None; self.parts=[]
+
+def get_quiz_page(spec):
+ source,url,path_prefix=spec
+ try:
+  data,base=fetch(url)
+  parser=QuizPageParser(); parser.feed(data.decode('utf-8','replace'))
+  found=[]; seen=set()
+  host=urlsplit(base).netloc.lower()
+  for href,title in parser.links:
+   if not title or len(title)<12 or len(title)>180: continue
+   full=urljoin(base,href); parts=urlsplit(full)
+   if parts.scheme!='https' or parts.netloc.lower()!=host: continue
+   if not parts.path.startswith(path_prefix) or parts.path.rstrip('/')==path_prefix.rstrip('/'): continue
+   canonical=urlunsplit((parts.scheme,parts.netloc,parts.path,'',''))
+   if canonical in seen: continue
+   seen.add(canonical)
+   # Exclude navigation labels and obvious non-quiz destinations.
+   if re.search(r'^(?:войти|регистрация|подписаться|след\\.?|назад|главная|все тесты|каталог викторин)$',title,re.I): continue
+   found.append(dict(
+    id='html-'+hashlib.sha256(canonical.encode()).hexdigest()[:24],
+    source=source,category=Q,title=title,image='',
+    summary=f'Материал найден в актуальном списке тестов сайта «{source}». Дата публикации на странице не указана; откройте источник, чтобы пройти тест.',
+    url=canonical,time=NOW.astimezone(MOSCOW).strftime('%d.%m.%Y'),
+    published=NOW.isoformat()))
+  print(f'QUIZ PAGE {source} | links={len(found)}',flush=True)
+  return found
+ except Exception as e:
+  print(f'QUIZ PAGE ERROR {source} | {e}',flush=True)
+  return []
+
 PATTERNS = {
  P:r'психолог|самооцен|эмоци|тревож|привычк|выгорани|мотивац|когнитив|психик|личност|стресс|мышлени',
  R:r'отношени|партн[её]р|любов|свидани|супруг|брак|влюбл|близост|семейн',
@@ -216,6 +271,7 @@ def select(candidates,current):
  return sorted(chosen,key=lambda x:list(QUOTAS).index(x['category']))
 
 def main():
+ print(f'RUN UTC={NOW.isoformat()} | Moscow={NOW.astimezone(MOSCOW).isoformat()}',flush=True)
  p=Path('news.json'); old=json.loads(p.read_text(encoding='utf-8')) if p.exists() else {}
  previous=old.get('archive',[])+old.get('items',[])
  force_refresh = os.getenv('FORCE_REFRESH', '').lower() in ('1', 'true', 'yes')
@@ -234,7 +290,8 @@ def main():
     _,_,oldcats,oldtrust=merged[key]; cats=tuple(dict.fromkeys(oldcats+cats)); trust=oldtrust or trust
    merged[key]=(source,url,cats,trust)
   groups=list(pool.map(get,merged.values()))
- candidates=sorted([x for g in groups for x in g if allowed(x) and x['id'] not in seen and norm(x) not in seen_titles],key=lambda x:(x['published'],x['id']),reverse=True)
+  quiz_groups=list(pool.map(get_quiz_page,QUIZ_PAGES))
+ candidates=sorted([x for g in (groups+quiz_groups) for x in g if allowed(x) and x['id'] not in seen and norm(x) not in seen_titles],key=lambda x:(x['published'],x['id']),reverse=True)
  chosen=select(candidates,current)
  for c in QUOTAS: print(f'CATEGORY {c}: {sum(x["category"]==c for x in chosen)}/{QUOTAS[c]}',flush=True)
  if not chosen: raise SystemExit('No matching articles; previous file preserved')
@@ -242,6 +299,9 @@ def main():
  archive={x['id']:x for x in previous+chosen if allowed(x)}
  result={'updated':NOW.isoformat(),'items':chosen,'archive':list(archive.values())}
  tmp=p.with_suffix('.tmp'); tmp.write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding='utf-8'); tmp.replace(p)
- print(f'Selected {len(chosen)} articles; {len(archive)} archived; {len(merged)} feed URLs',flush=True)
+ source_counts={}
+ for x in chosen: source_counts[x['source']]=source_counts.get(x['source'],0)+1
+ print('SOURCES '+json.dumps(source_counts,ensure_ascii=False,sort_keys=True),flush=True)
+ print(f'Selected {len(chosen)} articles; {len(archive)} archived; {len(merged)} feed URLs; {len(QUIZ_PAGES)} quiz pages',flush=True)
 
 if __name__=='__main__': main()
